@@ -4,6 +4,7 @@ namespace Domain.Modeli
 {
     public class Parfem
     {
+        public Guid Id { get; set; }
         public string Naziv { get; set; } = string.Empty;
         public TipParfema TipParfema { get; set; }
         public int NetoKolicina { get; set; }
