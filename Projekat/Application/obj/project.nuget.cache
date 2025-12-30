@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "1RJInSpqjtU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Miki\\Desktop\\ERS\\ERS_Projekat_Template\\ERS_Projekat_Template\\Application\\Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Miki\\.nuget\\packages\\newtonsoft.json\\13.0.4\\newtonsoft.json.13.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}
