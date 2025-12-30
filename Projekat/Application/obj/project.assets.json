@@ -135,11 +135,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Miki\\Desktop\\ERS\\ERS_Projekat_Template\\ERS_Projekat_Template\\Application\\Application.csproj",
+      "projectUniqueName": "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Application\\Application.csproj",
       "projectName": "Application",
-      "projectPath": "C:\\Users\\Miki\\Desktop\\ERS\\ERS_Projekat_Template\\ERS_Projekat_Template\\Application\\Application.csproj",
+      "projectPath": "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Application\\Application.csproj",
       "packagesPath": "C:\\Users\\Miki\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Miki\\Desktop\\ERS\\ERS_Projekat_Template\\ERS_Projekat_Template\\Application\\obj\\",
+      "outputPath": "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Application\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -160,17 +160,17 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Users\\Miki\\Desktop\\ERS\\ERS_Projekat_Template\\ERS_Projekat_Template\\Database\\Database.csproj": {
-              "projectPath": "C:\\Users\\Miki\\Desktop\\ERS\\ERS_Projekat_Template\\ERS_Projekat_Template\\Database\\Database.csproj"
+            "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Database\\Database.csproj": {
+              "projectPath": "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Database\\Database.csproj"
             },
-            "C:\\Users\\Miki\\Desktop\\ERS\\ERS_Projekat_Template\\ERS_Projekat_Template\\Domain\\Domain.csproj": {
-              "projectPath": "C:\\Users\\Miki\\Desktop\\ERS\\ERS_Projekat_Template\\ERS_Projekat_Template\\Domain\\Domain.csproj"
+            "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Domain\\Domain.csproj": {
+              "projectPath": "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Domain\\Domain.csproj"
             },
-            "C:\\Users\\Miki\\Desktop\\ERS\\ERS_Projekat_Template\\ERS_Projekat_Template\\Presentation\\Presentation.csproj": {
-              "projectPath": "C:\\Users\\Miki\\Desktop\\ERS\\ERS_Projekat_Template\\ERS_Projekat_Template\\Presentation\\Presentation.csproj"
+            "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Presentation\\Presentation.csproj": {
+              "projectPath": "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Presentation\\Presentation.csproj"
             },
-            "C:\\Users\\Miki\\Desktop\\ERS\\ERS_Projekat_Template\\ERS_Projekat_Template\\Services\\Services.csproj": {
-              "projectPath": "C:\\Users\\Miki\\Desktop\\ERS\\ERS_Projekat_Template\\ERS_Projekat_Template\\Services\\Services.csproj"
+            "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Services\\Services.csproj": {
+              "projectPath": "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Services\\Services.csproj"
             }
           }
         }

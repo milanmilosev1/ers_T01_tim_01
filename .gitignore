@@ -34,3 +34,9 @@
 /Projekat/Tests/obj/Debug/net8.0/Tests.GeneratedMSBuildEditorConfig.editorconfig
 /Projekat/.vs/ERS_PROJEKAT/FileContentIndex/db60a103-cabc-475f-a0bb-8d11f0f31d4e.vsidx
 /Projekat/.vs/
+/Projekat/Application/bin/
+/Projekat/Database/bin/
+/Projekat/Domain/bin/
+/Projekat/Presentation/bin/
+/Projekat/Services/bin/
+/Projekat/Tests/bin/
