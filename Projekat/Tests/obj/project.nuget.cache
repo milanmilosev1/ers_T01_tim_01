@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "t7XEU772sDI=",
+  "dgSpecHash": "aJzIkmR3ufk=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Miki\\Desktop\\ERS\\ERS_Projekat_Template\\ERS_Projekat_Template\\Tests\\Tests.csproj",
+  "projectFilePath": "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Tests\\Tests.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Miki\\.nuget\\packages\\castle.core\\5.1.1\\castle.core.5.1.1.nupkg.sha512",
     "C:\\Users\\Miki\\.nuget\\packages\\microsoft.applicationinsights\\2.23.0\\microsoft.applicationinsights.2.23.0.nupkg.sha512",

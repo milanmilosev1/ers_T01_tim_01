@@ -77,11 +77,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Miki\\Desktop\\ERS\\ERS_Projekat_Template\\ERS_Projekat_Template\\Database\\Database.csproj",
+      "projectUniqueName": "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Database\\Database.csproj",
       "projectName": "Database",
-      "projectPath": "C:\\Users\\Miki\\Desktop\\ERS\\ERS_Projekat_Template\\ERS_Projekat_Template\\Database\\Database.csproj",
+      "projectPath": "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Database\\Database.csproj",
       "packagesPath": "C:\\Users\\Miki\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Miki\\Desktop\\ERS\\ERS_Projekat_Template\\ERS_Projekat_Template\\Database\\obj\\",
+      "outputPath": "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Database\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -102,8 +102,8 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Users\\Miki\\Desktop\\ERS\\ERS_Projekat_Template\\ERS_Projekat_Template\\Domain\\Domain.csproj": {
-              "projectPath": "C:\\Users\\Miki\\Desktop\\ERS\\ERS_Projekat_Template\\ERS_Projekat_Template\\Domain\\Domain.csproj"
+            "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Domain\\Domain.csproj": {
+              "projectPath": "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Domain\\Domain.csproj"
             }
           }
         }
