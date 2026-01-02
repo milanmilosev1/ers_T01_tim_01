@@ -36,8 +36,9 @@ namespace Database.Repozitorijumi
             Biljka pronadjena = PronadjiPoId(biljka.Id);
             if (biljka.Id == pronadjena.Id)
             {
-                Console.WriteLine("Biljka uspesno ubrana!");
                 _bazaPodataka.Tabele.Biljke.Remove(biljka);
+                Console.WriteLine("Biljka uspesno ubrana!");
+                return;
             }
             Console.WriteLine($"Biljka sa ID-jem {biljka.Id} nije pronadjena!");
         }
