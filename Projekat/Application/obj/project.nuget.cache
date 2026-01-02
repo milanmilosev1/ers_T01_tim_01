@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "WiiDguULI1Q=",
+  "dgSpecHash": "pLyzOhejZiM=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Application\\Application.csproj",
+  "projectFilePath": "C:\\Users\\Nemanja\\Source\\Repos\\ers_T01_tim_01\\Projekat\\Application\\Application.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\Miki\\.nuget\\packages\\newtonsoft.json\\13.0.4\\newtonsoft.json.13.0.4.nupkg.sha512"
+    "C:\\Users\\Nemanja\\.nuget\\packages\\newtonsoft.json\\13.0.4\\newtonsoft.json.13.0.4.nupkg.sha512"
   ],
   "logs": []
 }

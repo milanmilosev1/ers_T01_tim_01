@@ -1,4 +1,5 @@
-﻿using Domain.Modeli;
+﻿using Domain.Enumeracije;
+using Domain.Modeli;
 using Domain.Servisi;
 
 namespace Presentation.Authentifikacija
@@ -14,19 +15,60 @@ namespace Presentation.Authentifikacija
 
         public bool TryLogin(out Korisnik korisnik)
         {
-            korisnik = new Korisnik();
-            bool uspesnaPrijava = false;
-            string? korisnickoIme = "", lozinka = "";
+            korisnik = null;
+
+            Console.WriteLine("\n=== PRIJAVA ===");
 
             Console.Write("Korisničko ime: ");
-            korisnickoIme = Console.ReadLine() ?? "";
+            string korisnickoIme = Console.ReadLine()?.Trim() ?? "";
 
             Console.Write("Lozinka: ");
-            lozinka = Console.ReadLine() ?? "";
+            string lozinka = Console.ReadLine()?.Trim() ?? "";
 
-            (uspesnaPrijava, korisnik) = autentifikacijaServis.Prijava(korisnickoIme.Trim(), lozinka.Trim());
+            var (uspesnaPrijava, prijavljen) =
+                autentifikacijaServis.Prijava(korisnickoIme, lozinka);
 
-            return uspesnaPrijava;
+            if (!uspesnaPrijava)
+            {
+                Console.WriteLine("Pogrešno korisničko ime ili lozinka.");
+                return false;
+            }
+
+            korisnik = prijavljen;
+            return true;
+        }
+
+        
+        public void Registracija()
+        {
+            Console.WriteLine("\n=== REGISTRACIJA ===");
+
+            Console.Write("Korisničko ime: ");
+            string korisnickoIme = Console.ReadLine()?.Trim() ?? "";
+
+            Console.Write("Lozinka: ");
+            string lozinka = Console.ReadLine()?.Trim() ?? "";
+
+            Console.Write("Ime i prezime: ");
+            string imePrezime = Console.ReadLine()?.Trim() ?? "";
+
+            Console.Write("Uloga (0 - Prodavac, 1 - Menadžer): ");
+            TipKorisnika uloga =
+                (TipKorisnika)int.Parse(Console.ReadLine() ?? "0");
+
+            Korisnik novi = new Korisnik(
+                korisnickoIme,
+                lozinka,
+                imePrezime,
+                uloga
+            );
+
+            bool uspesno = autentifikacijaServis.Registracija(novi);
+
+            if (uspesno)
+                Console.WriteLine("Registracija uspešna. Možete se prijaviti.");
+            else
+                Console.WriteLine("Korisničko ime već postoji.");
         }
     }
 }

@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Application\\Application.csproj": {}
+    "C:\\Users\\Nemanja\\Source\\Repos\\ers_T01_tim_01\\Projekat\\Application\\Application.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Application\\Application.csproj": {
+    "C:\\Users\\Nemanja\\Source\\Repos\\ers_T01_tim_01\\Projekat\\Application\\Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Application\\Application.csproj",
+        "projectUniqueName": "C:\\Users\\Nemanja\\Source\\Repos\\ers_T01_tim_01\\Projekat\\Application\\Application.csproj",
         "projectName": "Application",
-        "projectPath": "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Application\\Application.csproj",
-        "packagesPath": "C:\\Users\\Miki\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Application\\obj\\",
+        "projectPath": "C:\\Users\\Nemanja\\Source\\Repos\\ers_T01_tim_01\\Projekat\\Application\\Application.csproj",
+        "packagesPath": "C:\\Users\\Nemanja\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Nemanja\\Source\\Repos\\ers_T01_tim_01\\Projekat\\Application\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Miki\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Nemanja\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -32,17 +32,17 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Database\\Database.csproj": {
-                "projectPath": "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Database\\Database.csproj"
+              "C:\\Users\\Nemanja\\Source\\Repos\\ers_T01_tim_01\\Projekat\\Database\\Database.csproj": {
+                "projectPath": "C:\\Users\\Nemanja\\Source\\Repos\\ers_T01_tim_01\\Projekat\\Database\\Database.csproj"
               },
-              "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Domain\\Domain.csproj": {
-                "projectPath": "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Domain\\Domain.csproj"
+              "C:\\Users\\Nemanja\\Source\\Repos\\ers_T01_tim_01\\Projekat\\Domain\\Domain.csproj": {
+                "projectPath": "C:\\Users\\Nemanja\\Source\\Repos\\ers_T01_tim_01\\Projekat\\Domain\\Domain.csproj"
               },
-              "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Presentation\\Presentation.csproj": {
-                "projectPath": "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Presentation\\Presentation.csproj"
+              "C:\\Users\\Nemanja\\Source\\Repos\\ers_T01_tim_01\\Projekat\\Presentation\\Presentation.csproj": {
+                "projectPath": "C:\\Users\\Nemanja\\Source\\Repos\\ers_T01_tim_01\\Projekat\\Presentation\\Presentation.csproj"
               },
-              "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Services\\Services.csproj": {
-                "projectPath": "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Services\\Services.csproj"
+              "C:\\Users\\Nemanja\\Source\\Repos\\ers_T01_tim_01\\Projekat\\Services\\Services.csproj": {
+                "projectPath": "C:\\Users\\Nemanja\\Source\\Repos\\ers_T01_tim_01\\Projekat\\Services\\Services.csproj"
               }
             }
           }
@@ -82,20 +82,20 @@
         }
       }
     },
-    "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Database\\Database.csproj": {
+    "C:\\Users\\Nemanja\\Source\\Repos\\ers_T01_tim_01\\Projekat\\Database\\Database.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Database\\Database.csproj",
+        "projectUniqueName": "C:\\Users\\Nemanja\\Source\\Repos\\ers_T01_tim_01\\Projekat\\Database\\Database.csproj",
         "projectName": "Database",
-        "projectPath": "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Database\\Database.csproj",
-        "packagesPath": "C:\\Users\\Miki\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Database\\obj\\",
+        "projectPath": "C:\\Users\\Nemanja\\Source\\Repos\\ers_T01_tim_01\\Projekat\\Database\\Database.csproj",
+        "packagesPath": "C:\\Users\\Nemanja\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Nemanja\\Source\\Repos\\ers_T01_tim_01\\Projekat\\Database\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Miki\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Nemanja\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -110,8 +110,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Domain\\Domain.csproj": {
-                "projectPath": "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Domain\\Domain.csproj"
+              "C:\\Users\\Nemanja\\Source\\Repos\\ers_T01_tim_01\\Projekat\\Domain\\Domain.csproj": {
+                "projectPath": "C:\\Users\\Nemanja\\Source\\Repos\\ers_T01_tim_01\\Projekat\\Domain\\Domain.csproj"
               }
             }
           }
@@ -157,20 +157,20 @@
         }
       }
     },
-    "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Domain\\Domain.csproj": {
+    "C:\\Users\\Nemanja\\Source\\Repos\\ers_T01_tim_01\\Projekat\\Domain\\Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Domain\\Domain.csproj",
+        "projectUniqueName": "C:\\Users\\Nemanja\\Source\\Repos\\ers_T01_tim_01\\Projekat\\Domain\\Domain.csproj",
         "projectName": "Domain",
-        "projectPath": "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Domain\\Domain.csproj",
-        "packagesPath": "C:\\Users\\Miki\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Domain\\obj\\",
+        "projectPath": "C:\\Users\\Nemanja\\Source\\Repos\\ers_T01_tim_01\\Projekat\\Domain\\Domain.csproj",
+        "packagesPath": "C:\\Users\\Nemanja\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Nemanja\\Source\\Repos\\ers_T01_tim_01\\Projekat\\Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Miki\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Nemanja\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -222,20 +222,20 @@
         }
       }
     },
-    "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Presentation\\Presentation.csproj": {
+    "C:\\Users\\Nemanja\\Source\\Repos\\ers_T01_tim_01\\Projekat\\Presentation\\Presentation.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Presentation\\Presentation.csproj",
+        "projectUniqueName": "C:\\Users\\Nemanja\\Source\\Repos\\ers_T01_tim_01\\Projekat\\Presentation\\Presentation.csproj",
         "projectName": "Presentation",
-        "projectPath": "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Presentation\\Presentation.csproj",
-        "packagesPath": "C:\\Users\\Miki\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Presentation\\obj\\",
+        "projectPath": "C:\\Users\\Nemanja\\Source\\Repos\\ers_T01_tim_01\\Projekat\\Presentation\\Presentation.csproj",
+        "packagesPath": "C:\\Users\\Nemanja\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Nemanja\\Source\\Repos\\ers_T01_tim_01\\Projekat\\Presentation\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Miki\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Nemanja\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -250,11 +250,11 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Domain\\Domain.csproj": {
-                "projectPath": "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Domain\\Domain.csproj"
+              "C:\\Users\\Nemanja\\Source\\Repos\\ers_T01_tim_01\\Projekat\\Domain\\Domain.csproj": {
+                "projectPath": "C:\\Users\\Nemanja\\Source\\Repos\\ers_T01_tim_01\\Projekat\\Domain\\Domain.csproj"
               },
-              "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Services\\Services.csproj": {
-                "projectPath": "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Services\\Services.csproj"
+              "C:\\Users\\Nemanja\\Source\\Repos\\ers_T01_tim_01\\Projekat\\Services\\Services.csproj": {
+                "projectPath": "C:\\Users\\Nemanja\\Source\\Repos\\ers_T01_tim_01\\Projekat\\Services\\Services.csproj"
               }
             }
           }
@@ -294,20 +294,20 @@
         }
       }
     },
-    "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Services\\Services.csproj": {
+    "C:\\Users\\Nemanja\\Source\\Repos\\ers_T01_tim_01\\Projekat\\Services\\Services.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Services\\Services.csproj",
+        "projectUniqueName": "C:\\Users\\Nemanja\\Source\\Repos\\ers_T01_tim_01\\Projekat\\Services\\Services.csproj",
         "projectName": "Services",
-        "projectPath": "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Services\\Services.csproj",
-        "packagesPath": "C:\\Users\\Miki\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Services\\obj\\",
+        "projectPath": "C:\\Users\\Nemanja\\Source\\Repos\\ers_T01_tim_01\\Projekat\\Services\\Services.csproj",
+        "packagesPath": "C:\\Users\\Nemanja\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Nemanja\\Source\\Repos\\ers_T01_tim_01\\Projekat\\Services\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Miki\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Nemanja\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -322,8 +322,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Domain\\Domain.csproj": {
-                "projectPath": "C:\\Users\\Miki\\Desktop\\ERS\\ers_T01_tim_01\\Projekat\\Domain\\Domain.csproj"
+              "C:\\Users\\Nemanja\\Source\\Repos\\ers_T01_tim_01\\Projekat\\Domain\\Domain.csproj": {
+                "projectPath": "C:\\Users\\Nemanja\\Source\\Repos\\ers_T01_tim_01\\Projekat\\Domain\\Domain.csproj"
               }
             }
           }
