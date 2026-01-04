@@ -48,12 +48,14 @@ namespace Database.Repozitorijumi
 
         public Biljka? PronadjiPoId(Guid id)
         {
-            return _bazaPodataka.Tabele.Biljke.FirstOrDefault(x => x.Id == id);
+            return _bazaPodataka.Tabele.Biljke
+                .FirstOrDefault(x => x.Id == id);
         }
 
         public ICollection<Biljka> PronadjiSve()
         {
-            return _bazaPodataka.Tabele.Biljke.ToList() ?? [];
+            return _bazaPodataka.Tabele.Biljke
+                .ToList();
         }
     }
 }
