@@ -5,9 +5,9 @@ using Domain.Repozitorijumi;
 
 namespace Database.Repozitorijumi
 {
-    public class BiljkaRepozitorijum(JsonBazaPodataka jsonBazaPodataka) : IBiljkaRepozitorijum
+    public class BiljkaRepozitorijum(IBazaPodataka bazaPodataka) : IBiljkaRepozitorijum
     {
-        private readonly IBazaPodataka _bazaPodataka = jsonBazaPodataka;
+        private readonly IBazaPodataka _bazaPodataka = bazaPodataka;
         
         public void DodajBiljku(Biljka biljka)
         {
