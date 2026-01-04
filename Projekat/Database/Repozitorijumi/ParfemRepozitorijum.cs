@@ -1,5 +1,4 @@
-﻿using Database.BazaPodataka;
-using Domain.BazaPodataka;
+﻿using Domain.BazaPodataka;
 using Domain.Modeli;
 using Domain.Repozitorijumi;
 
@@ -36,6 +35,16 @@ namespace Database.Repozitorijumi
             _bazaPodataka.SacuvajPromene();
             return true; 
         }
+        public bool UkloniParfem(Parfem parfem)
+        {
+            if (PronadjiPoId(parfem.Id) is null)
+            {
+                return false;
+            }
+            _bazaPodataka.Tabele.Parfemi.Remove(parfem);
+            _bazaPodataka.SacuvajPromene();
+            return true;
+        }
 
         public Parfem? PronadjiPoId(Guid id)
         {
@@ -50,17 +59,6 @@ namespace Database.Repozitorijumi
         public ICollection<Parfem> PronadjiSve()
         {
             return _bazaPodataka.Tabele.Parfemi.ToList() ?? []; 
-        }
-
-        public bool UkloniParfem(Parfem parfem)
-        {
-            if (PronadjiPoId(parfem.Id) is null)
-            {
-                return false;
-            }
-            _bazaPodataka.Tabele.Parfemi.Remove(parfem);
-            _bazaPodataka.SacuvajPromene();
-            return true;
         }
     }
 }
