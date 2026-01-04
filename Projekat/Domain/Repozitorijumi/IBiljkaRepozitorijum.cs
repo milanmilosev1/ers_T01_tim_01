@@ -4,9 +4,10 @@ namespace Domain.Repozitorijumi
 {
     public interface IBiljkaRepozitorijum
     {
-        void DodajBiljku(Biljka biljka);
-        Biljka PronadjiPoId(Guid id);
-        void PromeniJacinuAromaticnihUlja(Biljka biljka, float procenat);
-        void UberiBiljku(Biljka biljka);
+        bool Dodaj(Biljka biljka);
+        bool Ukloni(Biljka biljka);
+        bool Izmeni(Biljka izmenjenaBiljka);
+        Biljka? PronadjiPoId(Guid id);
+        ICollection<Biljka> PronadjiSve();
     }
 }

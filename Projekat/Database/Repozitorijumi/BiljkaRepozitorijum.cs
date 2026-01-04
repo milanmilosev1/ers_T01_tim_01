@@ -1,46 +1,61 @@
-﻿using Database.BazaPodataka;
-using Domain.BazaPodataka;
+﻿using Domain.BazaPodataka;
 using Domain.Modeli;
 using Domain.Repozitorijumi;
 
 namespace Database.Repozitorijumi
 {
-    public class BiljkaRepozitorijum(JsonBazaPodataka jsonBazaPodataka) : IBiljkaRepozitorijum
+    public class BiljkaRepozitorijum(IBazaPodataka bazaPodataka) : IBiljkaRepozitorijum
     {
-        private readonly IBazaPodataka _bazaPodataka = jsonBazaPodataka;
+        private readonly IBazaPodataka _bazaPodataka = bazaPodataka;
         
-        public void DodajBiljku(Biljka biljka)
+        public bool Dodaj(Biljka biljka)
         {
-            Biljka pronadjena = PronadjiPoId(biljka.Id);
-            if(biljka.Id == pronadjena.Id)
+            if (PronadjiPoId(biljka.Id) is null)
             {
-                Console.WriteLine("Biljka sa istim ID-jem vec postoji!");
-                return;
+                return false;
             }
             _bazaPodataka.Tabele.Biljke.Add(biljka);
-            Console.WriteLine($"Biljka uspesno dodata! ID: {biljka.Id}");
+            _bazaPodataka.SacuvajPromene();
+            return true;
         }
 
-        public Biljka PronadjiPoId(Guid id)
+        public bool Izmeni(Biljka izmenjenaBiljka)
         {
-            return _bazaPodataka.Tabele.Biljke.FirstOrDefault(x => x.Id == id) ?? new Biljka();
-        }
-
-        public void PromeniJacinuAromaticnihUlja(Biljka biljka, float procenat)
-        {
-            biljka.JacinaUlja *= procenat;
-        }
-
-        public void UberiBiljku(Biljka biljka)
-        {
-            Biljka pronadjena = PronadjiPoId(biljka.Id);
-            if (biljka.Id == pronadjena.Id)
+            var postojeca = PronadjiPoId(izmenjenaBiljka.Id);
+            if (postojeca is null)
             {
-                _bazaPodataka.Tabele.Biljke.Remove(biljka);
-                Console.WriteLine("Biljka uspesno ubrana!");
-                return;
+                return false;
             }
-            Console.WriteLine($"Biljka sa ID-jem {biljka.Id} nije pronadjena!");
+            postojeca.OpstiNaziv = izmenjenaBiljka.OpstiNaziv;
+            postojeca.JacinaUlja = izmenjenaBiljka.JacinaUlja;
+            postojeca.LatinskiNaziv = izmenjenaBiljka.LatinskiNaziv;
+            postojeca.ZemljaOriginalnogPorekla = izmenjenaBiljka.ZemljaOriginalnogPorekla;
+            postojeca.StanjeBiljke = izmenjenaBiljka.StanjeBiljke;
+            _bazaPodataka.SacuvajPromene();
+            return true;
+        }
+
+        public bool Ukloni(Biljka biljka)
+        {
+            if (PronadjiPoId(biljka.Id) is null)
+            {
+                return false;
+            }
+            _bazaPodataka.Tabele.Biljke.Remove(biljka);
+            _bazaPodataka.SacuvajPromene();
+            return true;
+        }
+
+        public Biljka? PronadjiPoId(Guid id)
+        {
+            return _bazaPodataka.Tabele.Biljke
+                .FirstOrDefault(x => x.Id == id);
+        }
+
+        public ICollection<Biljka> PronadjiSve()
+        {
+            return _bazaPodataka.Tabele.Biljke
+                .ToList();
         }
     }
 }
