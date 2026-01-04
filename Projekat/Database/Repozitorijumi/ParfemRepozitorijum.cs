@@ -48,17 +48,20 @@ namespace Database.Repozitorijumi
 
         public Parfem? PronadjiPoId(Guid id)
         {
-            return _bazaPodataka.Tabele.Parfemi.FirstOrDefault(x => x.Id == id);
+            return _bazaPodataka.Tabele.Parfemi
+                .FirstOrDefault(x => x.Id == id);
         }
 
         public Parfem? PronadjiPoSerijskomBroju(string serijskiBroj)
         {
-            return _bazaPodataka.Tabele.Parfemi.FirstOrDefault(x => x.SerijskiBroj == serijskiBroj);
+            return _bazaPodataka.Tabele.Parfemi
+                .FirstOrDefault(x => x.SerijskiBroj == serijskiBroj);
         }
 
         public ICollection<Parfem> PronadjiSve()
         {
-            return _bazaPodataka.Tabele.Parfemi.ToList() ?? []; 
+            return _bazaPodataka.Tabele.Parfemi
+                .ToList(); 
         }
     }
 }
