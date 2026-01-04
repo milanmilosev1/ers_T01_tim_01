@@ -8,7 +8,6 @@ using Database.Repozitorijumi;
 
 using Services.AutenftikacioniServisi;
 using Presentation.Authentifikacija;
-using Presentation.Meni;
 
 namespace Loger_Bloger
 {

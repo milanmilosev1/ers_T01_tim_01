@@ -9,7 +9,7 @@ namespace Domain.BazaPodataka
         public List<Biljka> Biljke { get; set; } = [];
         public List<Parfem> Parfemi { get; set; } = [];
         public List<Skladiste> Skladista { get; set; } = [];
-        public List<FiskalniRacun> Fiskalniracuni { get; set; } = [];
+        public List<FiskalniRacun> FiskalniRacuni { get; set; } = [];
         public TabeleBazaPodataka() { }
     }
 }
