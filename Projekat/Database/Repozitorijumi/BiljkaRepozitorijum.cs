@@ -21,7 +21,7 @@ namespace Database.Repozitorijumi
 
         public bool Izmeni(Biljka izmenjenaBiljka)
         {
-            Biljka? postojeca = PronadjiPoId(izmenjenaBiljka.Id);
+            var postojeca = PronadjiPoId(izmenjenaBiljka.Id);
             if (postojeca is null)
             {
                 return false;

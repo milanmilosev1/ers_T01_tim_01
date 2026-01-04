@@ -6,9 +6,9 @@ namespace Domain.Repozitorijumi
     {
         Parfem? PronadjiPoId(Guid id);
         ICollection<Parfem> PronadjiSve();
-        bool DodajParfem(Parfem parfem);
-        bool UkloniParfem(Parfem parfem);
-        bool IzmeniParfem(Parfem izmenjenParfem);
+        bool Dodaj(Parfem parfem);
+        bool Ukloni(Parfem parfem);
+        bool Izmeni(Parfem izmenjenParfem);
         Parfem? PronadjiPoSerijskomBroju(string serijskiBroj);
     }
 }
