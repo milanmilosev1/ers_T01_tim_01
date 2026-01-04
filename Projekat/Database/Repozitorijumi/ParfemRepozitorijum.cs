@@ -8,7 +8,7 @@ namespace Database.Repozitorijumi
     {
         private readonly IBazaPodataka _bazaPodataka = bazaPodataka;
 
-        public bool DodajParfem(Parfem parfem)
+        public bool Dodaj(Parfem parfem)
         {
             if(PronadjiPoId(parfem.Id) is null)
             {
@@ -19,9 +19,9 @@ namespace Database.Repozitorijumi
             return true;
         }
 
-        public bool IzmeniParfem(Parfem izmenjenParfem)
+        public bool Izmeni(Parfem izmenjenParfem)
         {
-            Parfem? postojeci = PronadjiPoId(izmenjenParfem.Id);
+            var postojeci = PronadjiPoId(izmenjenParfem.Id);
             if (postojeci is null)
             {
                 return false;
@@ -35,7 +35,7 @@ namespace Database.Repozitorijumi
             _bazaPodataka.SacuvajPromene();
             return true; 
         }
-        public bool UkloniParfem(Parfem parfem)
+        public bool Ukloni(Parfem parfem)
         {
             if (PronadjiPoId(parfem.Id) is null)
             {
