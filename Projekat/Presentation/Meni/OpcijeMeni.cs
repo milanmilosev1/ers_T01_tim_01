@@ -11,6 +11,9 @@
             while (!kraj)
             {
                 // TODO: Prikaz opcija menija
+
+                //kako ide
+                Console.WriteLine("Rad je u toku.");
             }
         }
     }
