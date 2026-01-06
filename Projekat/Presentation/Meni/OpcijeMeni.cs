@@ -10,7 +10,6 @@
             bool kraj = false;
             while (!kraj)
             {
-                // TODO: Prikaz opcija menija
                 //Radjeno tako da pri odabiru zeljene sekcije zavrsi sa radom.
                 Console.WriteLine("\nIzaberite deo koji Vas zanima.");
                 Console.WriteLine("Broj 1. za 'Proizvodju'.");
