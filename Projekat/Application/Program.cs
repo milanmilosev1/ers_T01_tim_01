@@ -9,6 +9,9 @@ using Database.Repozitorijumi;
 using Services.AutenftikacioniServisi;
 using Presentation.Authentifikacija;
 
+using Presentation.Meni;
+
+
 namespace Loger_Bloger
 {
     public class Program
@@ -72,8 +75,8 @@ namespace Loger_Bloger
             );
 
             
-            /*OpcijeMeni meni = new OpcijeMeni();
-            meni.PrikaziMeni();*/
+            OpcijeMeni meni = new OpcijeMeni();
+            meni.PrikaziMeni();
         }
     }
 }
