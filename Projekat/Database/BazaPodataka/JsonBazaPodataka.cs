@@ -1,4 +1,5 @@
 ﻿using Domain.BazaPodataka;
+using Domain.Konstante;
 using Newtonsoft.Json;
 
 namespace Database.BazaPodataka
@@ -9,23 +10,18 @@ namespace Database.BazaPodataka
 
         public JsonBazaPodataka()
         {
-            try
+            if (File.Exists(Konstante.DbFileName))
             {
-                if (File.Exists("db.json"))
-                {
-                    using StreamReader sr = new("db.json");
-                    string json = sr.ReadToEnd();
-                    Tabele = JsonConvert.DeserializeObject<TabeleBazaPodataka>(json) ?? new();
-                }
-                else
-                    Tabele = new();
+                using StreamReader sr = new(Konstante.DbFileName);
+                string json = sr.ReadToEnd();
+                Tabele = JsonConvert.DeserializeObject<TabeleBazaPodataka>(json) ?? new();
             }
-            catch
+            else
             {
                 Tabele = new();
+                SacuvajPromene();
             }
         }
-
 
         public bool SacuvajPromene()
         {
@@ -37,7 +33,7 @@ namespace Database.BazaPodataka
                                   ReferenceLoopHandling = ReferenceLoopHandling.Ignore,
                                   Formatting = Formatting.Indented
                               });
-                using StreamWriter sw = new("db.json");
+                using StreamWriter sw = new(Konstante.DbFileName);
                 sw.Write(json);
 
                 return true;
