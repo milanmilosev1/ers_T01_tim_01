@@ -1,0 +1,81 @@
+{
+  "Korisnici": [
+    {
+      "Id": 1,
+      "KorisnickoIme": "igorcizik",
+      "Lozinka": "igor123",
+      "ImePrezime": "Igor Cizik",
+      "Uloga": 1
+    },
+    {
+      "Id": 2,
+      "KorisnickoIme": "milanmilosev",
+      "Lozinka": "milan123",
+      "ImePrezime": "Milan Milosev",
+      "Uloga": 1
+    },
+    {
+      "Id": 3,
+      "KorisnickoIme": "nemanjavuksa",
+      "Lozinka": "nemanja123",
+      "ImePrezime": "Nemanja Vuksa",
+      "Uloga": 0
+    },
+    {
+      "Id": 4,
+      "KorisnickoIme": "nikolakrsmanovic",
+      "Lozinka": "nikola123",
+      "ImePrezime": "Nikola Krsmanovic",
+      "Uloga": 0
+    }
+  ],
+  "Ambalaze": [
+    {
+      "Id": "49e0a1ed-8739-42d4-9367-df86d5e4975b",
+      "NazivAmbalaze": "naziv111",
+      "AdresaPosiljaoca": "adresa123",
+      "IdSkladista": "3e8b2a9f-5c6d-4f1a-9e2b-7d4a6c8f1b23",
+      "StatusPosiljke": 0,
+      "IDParfemaLista": ["random1", "random2"]
+    }
+  ],
+  "Biljke": [
+    {
+      "Id": "f2c9b4c7-3d6a-4a2c-9e61-8b0c6f1e2a91",
+      "OpstiNaziv": "Lavanda",
+      "JacinaUlja": 0.75,
+      "LatinskiNaziv": "Lavandula angustifolia",
+      "ZemljaOriginalnogPorekla": "Francuska",
+      "StanjeBiljke": 0
+    }
+  ],
+  "Parfemi": [
+    {
+      "Id": "9a1d7c4e-6c9f-4f42-8d7b-3f2c1a0e5b44",
+      "Naziv": "Lavender Essence",
+      "TipParfema": 0,
+      "NetoKolicina": 50,
+      "SerijskiBroj": "LV-2026-0001",
+      "IdBiljke": "f2c9b4c7-3d6a-4a2c-9e61-8b0c6f1e2a91",
+      "RokTrajanja": "2027-12-31"
+    }
+  ],
+  "Skladista": [
+    {
+      "Id": "3e8b2a9f-5c6d-4f1a-9e2b-7d4a6c8f1b23",
+      "Naziv": "Centralno skladište",
+      "Lokacija": "Novi Sad",
+      "MaksimalniBroj": 500
+    }
+  ],
+  "FiskalniRacuni": [
+    {
+      "Id": "6d2f9c44-8b3e-4e6a-9c1a-2b7e5a0f9d11",
+      "TipProdaje": 0,
+      "NacinPlacanja": 0,
+      "IdParfema": ["9a1d7c4e-6c9f-4f42-8d7b-3f2c1a0e5b44"],
+      "KolicinaParfema": 1,
+      "Iznos": 7500.0
+    }
+  ]
+}
