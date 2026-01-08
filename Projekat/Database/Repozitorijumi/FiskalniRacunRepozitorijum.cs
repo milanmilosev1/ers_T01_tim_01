@@ -27,7 +27,7 @@ namespace Database.Repozitorijumi
             }
             pronadjen.TipProdaje = izmenjenFiskalniRacun.TipProdaje;
             pronadjen.NacinPlacanja = izmenjenFiskalniRacun.NacinPlacanja;
-            pronadjen.Parfemi = izmenjenFiskalniRacun.Parfemi;
+            pronadjen.IdParfema = izmenjenFiskalniRacun.IdParfema;
             pronadjen.KolicinaParfema = izmenjenFiskalniRacun.KolicinaParfema;
             pronadjen.Iznos = izmenjenFiskalniRacun.Iznos;
             _bazaPodataka.SacuvajPromene();
