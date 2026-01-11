@@ -10,7 +10,7 @@ namespace Database.Repozitorijumi
         
         public bool Dodaj(Biljka biljka)
         {
-            if (PronadjiPoId(biljka.Id) is null)
+            if (PronadjiPoId(biljka.Id) is not null)
             {
                 return false;
             }
@@ -37,11 +37,14 @@ namespace Database.Repozitorijumi
 
         public bool Ukloni(Biljka biljka)
         {
-            if (PronadjiPoId(biljka.Id) is null)
+            Biljka? postojeca = PronadjiPoId(biljka.Id);
+
+            if (postojeca is null)
             {
                 return false;
             }
-            _bazaPodataka.Tabele.Biljke.Remove(biljka);
+
+            _bazaPodataka.Tabele.Biljke.Remove(postojeca);
             _bazaPodataka.SacuvajPromene();
             return true;
         }

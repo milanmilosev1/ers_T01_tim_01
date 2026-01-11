@@ -2,15 +2,12 @@
 using Domain.Servisi;
 using Domain.Repozitorijumi;
 using Domain.BazaPodataka;
-
 using Database.BazaPodataka;
 using Database.Repozitorijumi;
-
 using Services.AutenftikacioniServisi;
 using Presentation.Authentifikacija;
-
 using Presentation.Meni;
-
+using Services.ProizvodnjaServisi;
 
 namespace Loger_Bloger
 {
@@ -18,22 +15,13 @@ namespace Loger_Bloger
     {
         public static void Main()
         {
-            
             IBazaPodataka bazaPodataka = new JsonBazaPodataka();
-
-            
-            IKorisniciRepozitorijum korisniciRepo =
-                new KorisniciRepozitorijum(bazaPodataka);
-
-           
-            IAutentifikacijaServis autentifikacijaServis =
-                new AutentifikacijaServis(korisniciRepo);
-
-            
-            AutentifikacioniMeni authMeni =
-                new AutentifikacioniMeni(autentifikacijaServis);
-
-            Korisnik prijavljenKorisnik = null;
+            IKorisniciRepozitorijum korisniciRepo = new KorisniciRepozitorijum(bazaPodataka);
+            IAutentifikacijaServis autentifikacijaServis = new AutentifikacijaServis(korisniciRepo);
+            IBiljkaRepozitorijum biljkaRepozitorijum = new BiljkaRepozitorijum(bazaPodataka);
+            IProizvodnjaServis proizvodnjaServis = new ProizvodnjaServis(biljkaRepozitorijum);
+            AutentifikacioniMeni authMeni = new(autentifikacijaServis);
+            Korisnik prijavljenKorisnik = new();
             bool zavrsiProgram = false;
 
             while (!zavrsiProgram)
@@ -44,7 +32,7 @@ namespace Loger_Bloger
                 Console.WriteLine("0. Izlaz");
                 Console.Write("Izbor: ");
 
-                string izbor = Console.ReadLine();
+                string? izbor = Console.ReadLine();
 
                 switch (izbor)
                 {
@@ -55,7 +43,6 @@ namespace Loger_Bloger
                     case "2":
                         if (authMeni.TryLogin(out prijavljenKorisnik))
                         {
-                            
                             zavrsiProgram = true;
                         }
                         break;
@@ -68,14 +55,12 @@ namespace Loger_Bloger
                         break;
                 }
             }
-
             
             Console.WriteLine(
                 $"\nDobrodošli {prijavljenKorisnik.ImePrezime} ({prijavljenKorisnik.Uloga})"
             );
 
-            
-            OpcijeMeni meni = new OpcijeMeni();
+            OpcijeMeni meni = new(proizvodnjaServis);
             meni.PrikaziMeni();
         }
     }
