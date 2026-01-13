@@ -1,4 +1,5 @@
 ﻿using Domain.BazaPodataka;
+using Domain.Enumeracije;
 using Domain.Modeli;
 using Domain.Repozitorijumi;
 
@@ -62,6 +63,13 @@ namespace Database.Repozitorijumi
         {
             return _bazaPodataka.Tabele.Parfemi
                 .ToList(); 
+        }
+
+        public IList<Parfem> PronadjiPoTipu(TipParfema tip)
+        {
+            return _bazaPodataka.Tabele.Parfemi
+                .Where(x => x.TipParfema == tip)
+                .ToList();
         }
     }
 }
