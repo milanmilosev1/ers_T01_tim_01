@@ -1,4 +1,5 @@
-﻿using Domain.Modeli;
+﻿using Domain.Enumeracije;
+using Domain.Modeli;
 
 namespace Domain.Repozitorijumi
 {
@@ -10,5 +11,6 @@ namespace Domain.Repozitorijumi
         bool Ukloni(Parfem parfem);
         bool Izmeni(Parfem izmenjenParfem);
         Parfem? PronadjiPoSerijskomBroju(string serijskiBroj);
+        IList<Parfem> PronadjiPoTipu(TipParfema tip);
     }
 }

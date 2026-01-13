@@ -97,14 +97,14 @@ namespace Services
             for (int i = 0; i < brojBocica; i++)
             {
                 var biljka = biljke[i % biljke.Count];
-
+                var idParfema = Guid.NewGuid();
                 var parfem = new Parfem
                 {
-                    Id = Guid.NewGuid(),
+                    Id = idParfema,
                     Naziv = vrstaParfema,
                     TipParfema = TipParfema.PARFEM,
                     NetoKolicina = netoKolicina,
-                    SerijskiBroj = $"P-{Guid.NewGuid()}",
+                    SerijskiBroj = GenerisiSerijskiBroj(idParfema),
                     IdBiljke = biljka.Id,
                     RokTrajanja = DateOnly.FromDateTime(DateTime.Now.AddYears(3))
                 };
@@ -126,9 +126,9 @@ namespace Services
             }
         }
 
-        private string GenerisiSerijskiBroj()
+        private string GenerisiSerijskiBroj(Guid parfemId)
         {
-            throw new NotImplementedException();
+            return $"PP-2025-{parfemId}";
         }
     }
 }
