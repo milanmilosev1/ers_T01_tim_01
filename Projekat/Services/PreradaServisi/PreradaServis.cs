@@ -1,28 +1,20 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using Domain.Enumeracije;
+﻿using Domain.Enumeracije;
 using Domain.Modeli;
 using Domain.Repozitorijumi;
 using Domain.Servisi;
 
 namespace Services
 {
-    public class PreradaServis : IPreradaServis
+    public class PreradaServis(
+        IBiljkaRepozitorijum biljkaRepo,
+        IParfemRepozitorijum parfemRepo,
+        IProizvodnjaServis proizvodnjaServis,
+        ILoggerServis loggerServis) : IPreradaServis
     {
-        private readonly IBiljkaRepozitorijum _biljkaRepo;
-        private readonly IParfemRepozitorijum _parfemRepo;
-        private readonly IProizvodnjaServis _proizvodnjaServis;
-
-        public PreradaServis(
-            IBiljkaRepozitorijum biljkaRepo,
-            IParfemRepozitorijum parfemRepo,
-            IProizvodnjaServis proizvodnjaServis)
-        {
-            _biljkaRepo = biljkaRepo;
-            _parfemRepo = parfemRepo;
-            _proizvodnjaServis = proizvodnjaServis;
-        }
+        private readonly IBiljkaRepozitorijum _biljkaRepo = biljkaRepo;
+        private readonly IParfemRepozitorijum _parfemRepo = parfemRepo;
+        private readonly IProizvodnjaServis _proizvodnjaServis = proizvodnjaServis;
+        private readonly ILoggerServis _loggerServis = loggerServis;
 
         public ICollection<Parfem> ZapocniPreradu(string vrstaParfema, int brojBocica, int netoKolicina)
         {
@@ -49,13 +41,13 @@ namespace Services
         private void ValidirajUnos(string vrstaParfema, int brojBocica, int netoKolicina)
         {
             if (string.IsNullOrWhiteSpace(vrstaParfema))
-                throw new ArgumentException("Vrsta parfema je obavezna.");
+                _loggerServis.EvidentirajDogadjaj(TipEvidencije.ERROR, "Morate uneti vrstu parfema");
 
             if (brojBocica <= 0)
-                throw new ArgumentException("Broj bočica mora biti veći od 0.");
+                _loggerServis.EvidentirajDogadjaj(TipEvidencije.ERROR, "Broj bocica mora biti veci od 0");
 
             if (netoKolicina <= 0)
-                throw new ArgumentException("Količina mora biti veća od 0.");
+                _loggerServis.EvidentirajDogadjaj(TipEvidencije.ERROR, "Kolicina mora biti veca od 0");
         }
 
         private int IzracunajPotrebanBrojBiljaka(int brojBocica, int netoKolicina)
@@ -76,9 +68,8 @@ namespace Services
                 bool uspesno = _proizvodnjaServis.PosadiBiljku();
 
                 if (!uspesno)
-                    throw new Exception("Greška u sadnji biljke — proizvodnja nije uspela.");
+                    _loggerServis.EvidentirajDogadjaj(TipEvidencije.ERROR, "Greška u sadnji biljke — proizvodnja nije uspela.");
 
-                
                 sve = _biljkaRepo.PronadjiSve().ToList();
                 ubrano = sve.Where(b => b.StanjeBiljke == StanjeBiljke.UBRANA).ToList();
             }
@@ -135,7 +126,7 @@ namespace Services
             }
         }
 
-        private string GenerickiSerijskiBroj()
+        private string GenerisiSerijskiBroj()
         {
             throw new NotImplementedException();
         }
