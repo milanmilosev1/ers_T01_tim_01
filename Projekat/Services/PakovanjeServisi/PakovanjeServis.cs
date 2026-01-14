@@ -19,11 +19,7 @@ namespace Services.PakovanjeServisi
             var ambalaza = _ambalazaRepozitorijum.PronadjiSve()
                 .FirstOrDefault(x => x.StatusPosiljke == StatusPosiljke.SPAKOVANA);
 
-            if (ambalaza is null)
-            {
-                _loggerServis.EvidentirajDogadjaj(TipEvidencije.ERROR, "Nema spakovanih ambalaza");
-                return false;
-            }
+            if (ambalaza is null) return false;
             ambalaza.StatusPosiljke = StatusPosiljke.POSLATA;
             _loggerServis.EvidentirajDogadjaj(TipEvidencije.INFO, "Ambalaza uspesno spakovana");
             return true;
@@ -37,13 +33,19 @@ namespace Services.PakovanjeServisi
 
             if (dostupniParfemi.Count == 0)
             {
-                _loggerServis.EvidentirajDogadjaj(TipEvidencije.ERROR, "Nema dostupnih (nespakovanih) parfema ovog tipa");
+                _loggerServis.EvidentirajDogadjaj(
+                    TipEvidencije.ERROR,
+                    "Nema dostupnih (nespakovanih) parfema ovog tipa"
+                );
                 return false;
             }
 
             if (dostupniParfemi.Count < kolicina)
             {
-                _loggerServis.EvidentirajDogadjaj(TipEvidencije.ERROR, "Nema dovoljno dostupnih parfema za pakovanje");
+                _loggerServis.EvidentirajDogadjaj(
+                    TipEvidencije.ERROR,
+                    "Nema dovoljno dostupnih parfema za pakovanje"
+                );
                 return false;
             }
 
@@ -59,5 +61,6 @@ namespace Services.PakovanjeServisi
 
             return true;
         }
+
     }
 }

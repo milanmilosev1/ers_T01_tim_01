@@ -4,9 +4,14 @@ using Domain.Repozitorijumi;
 
 namespace Services.AutenftikacioniServisi
 {
-    public class AutentifikacijaServis(IKorisniciRepozitorijum korisnikRepozitorijum) : IAutentifikacijaServis
+    public class AutentifikacijaServis : IAutentifikacijaServis
     {
-        private readonly IKorisniciRepozitorijum _korisnikRepozitorijum = korisnikRepozitorijum;
+        private readonly IKorisniciRepozitorijum _korisnikRepozitorijum;
+
+        public AutentifikacijaServis(IKorisniciRepozitorijum korisnikRepozitorijum)
+        {
+            _korisnikRepozitorijum = korisnikRepozitorijum;
+        }
 
         public (bool, Korisnik) Prijava(string korisnickoIme, string lozinka)
         {

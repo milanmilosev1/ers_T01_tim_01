@@ -153,7 +153,7 @@ namespace Tests.Services.AutenftikacioniServisi
         public void Prijava_VracaFalse_KadaSuParametriNull()
         {
             // Arrange
-            
+
             // Act
             var (uspesno, korisnik) = _servis.Prijava(null, null);
 

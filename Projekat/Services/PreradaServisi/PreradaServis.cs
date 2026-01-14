@@ -3,7 +3,7 @@ using Domain.Modeli;
 using Domain.Repozitorijumi;
 using Domain.Servisi;
 
-namespace Services.PreradaServisi
+namespace Services
 {
     public class PreradaServis(
         IBiljkaRepozitorijum biljkaRepo,
@@ -52,7 +52,7 @@ namespace Services.PreradaServisi
 
         private int IzracunajPotrebanBrojBiljaka(int brojBocica, int netoKolicina)
         {
-            return brojBocica * netoKolicina / 50;
+            return (brojBocica * netoKolicina) / 50;
         }
 
         private List<Biljka> PronadjiUbraneBiljke(int potrebne)

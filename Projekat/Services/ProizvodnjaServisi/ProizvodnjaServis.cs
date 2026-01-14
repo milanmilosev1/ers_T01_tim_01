@@ -16,28 +16,21 @@ namespace Services.ProizvodnjaServisi
             var biljka = NasumicnaBiljkaHelper.GenerisiNasumicnuBiljku();
             if(!_biljkaRepozitorijum.Dodaj(biljka))
             {
-                _loggerServis.EvidentirajDogadjaj(Domain.Enumeracije.TipEvidencije.ERROR, "Greska prilikom sadjenja biljke: Biljka je vec posadjena");
+                _loggerServis.EvidentirajDogadjaj(Domain.Enumeracije.TipEvidencije.ERROR, "Neuspesno sadjenje biljke");
                 return false;
             }
             _loggerServis.EvidentirajDogadjaj(Domain.Enumeracije.TipEvidencije.INFO, $"Biljka ID: {biljka.Id}, Naziv {biljka.OpstiNaziv} uspesno posadjena");
             return true;
         }
 
+
         public bool PromeniJacinuUlja(Guid id, float procenat)
         {
             Biljka? biljka = _biljkaRepozitorijum.PronadjiPoId(id);
 
-            if (biljka is null)
-            {
-                _loggerServis.EvidentirajDogadjaj(Domain.Enumeracije.TipEvidencije.ERROR, "Biljka nije pronadjena");
-                return false;
-            }
+            if (biljka is null) return false;
 
-            if (procenat <= 0)
-            {
-                _loggerServis.EvidentirajDogadjaj(Domain.Enumeracije.TipEvidencije.ERROR, "Nevalidan procenat");
-                return false;
-            }
+            if (procenat <= 0) return false;
 
             //nema provere da li je jacina ulja > 5 ili < 1 jer se to nikad nece desiti (osim ako neko manuelno ne promeni)
             
@@ -50,11 +43,7 @@ namespace Services.ProizvodnjaServisi
         {
             Biljka? biljka = _biljkaRepozitorijum.PronadjiPoId(id);
 
-            if (biljka is null)
-            {
-                _loggerServis.EvidentirajDogadjaj(Domain.Enumeracije.TipEvidencije.ERROR, "Ne postoji biljka za ubrati");
-                return false;
-            }
+            if (biljka is null) return false;
 
             _loggerServis.EvidentirajDogadjaj(Domain.Enumeracije.TipEvidencije.INFO, "Biljka uspesno ubrana");
             return _biljkaRepozitorijum.Ukloni(biljka);

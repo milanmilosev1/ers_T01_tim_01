@@ -1,11 +1,10 @@
 ﻿using Domain.Enumeracije;
 using Domain.Konstante;
-using Domain.Servisi;
 using System.Globalization;
 
 namespace Services.LoggerServisi
 {
-    public class FileLoggerServis : ILoggerServis
+    public class FileLoggerServis
     {
         private string _putanja = Konstante.LogFilePutanja;
 
