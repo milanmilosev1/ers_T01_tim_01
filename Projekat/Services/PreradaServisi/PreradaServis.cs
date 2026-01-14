@@ -3,7 +3,7 @@ using Domain.Modeli;
 using Domain.Repozitorijumi;
 using Domain.Servisi;
 
-namespace Services
+namespace Services.PreradaServisi
 {
     public class PreradaServis(
         IBiljkaRepozitorijum biljkaRepo,
@@ -52,7 +52,7 @@ namespace Services
 
         private int IzracunajPotrebanBrojBiljaka(int brojBocica, int netoKolicina)
         {
-            return (brojBocica * netoKolicina) / 50;
+            return brojBocica * netoKolicina / 50;
         }
 
         private List<Biljka> PronadjiUbraneBiljke(int potrebne)
@@ -68,7 +68,10 @@ namespace Services
                 bool uspesno = _proizvodnjaServis.PosadiBiljku();
 
                 if (!uspesno)
+                {
                     _loggerServis.EvidentirajDogadjaj(TipEvidencije.ERROR, "Greška u sadnji biljke — proizvodnja nije uspela.");
+                    continue;
+                }
 
                 sve = _biljkaRepo.PronadjiSve().ToList();
                 ubrano = sve.Where(b => b.StanjeBiljke == StanjeBiljke.UBRANA).ToList();
@@ -109,6 +112,7 @@ namespace Services
                     RokTrajanja = DateOnly.FromDateTime(DateTime.Now.AddYears(3))
                 };
 
+                _loggerServis.EvidentirajDogadjaj(TipEvidencije.INFO, "Parfem uspesno kreiran");
                 lista.Add(parfem);
 
                 biljka.StanjeBiljke = StanjeBiljke.PRERADJENA;
