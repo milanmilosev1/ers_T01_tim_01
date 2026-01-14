@@ -65,5 +65,11 @@ namespace Database.Repozitorijumi
                 .ToList();
         }
 
+        public bool ParfemJeVecSpakovan(string serijskiBroj)
+        {
+            return _bazaPodataka.Tabele.Ambalaze
+               .Any(a => a.IDParfemaLista.Contains(serijskiBroj));
+        }
+
     }
 }
