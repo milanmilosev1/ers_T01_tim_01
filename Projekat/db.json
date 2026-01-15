@@ -43,7 +43,7 @@
       "AdresaPosiljaoca": "adresa123",
       "IdSkladista": "3e8b2a9f-5c6d-4f1a-9e2b-7d4a6c8f1b23",
       "StatusPosiljke": 0,
-      "IDParfemaLista": ["random1", "random2"]
+      "IDParfemaLista": []
     }
   ],
   "Biljke": [
@@ -88,7 +88,13 @@
   "Skladista": [
     {
       "Id": "3e8b2a9f-5c6d-4f1a-9e2b-7d4a6c8f1b23",
-      "Naziv": "Centralno skladište",
+      "Naziv": "Distributivni centar",
+      "Lokacija": "Novi Sad",
+      "MaksimalniBroj": 500
+    },
+    {
+      "Id": "277a3178-d6c3-48e4-9a4a-1a4250a45fd8",
+      "Naziv": "Magacinski centar",
       "Lokacija": "Novi Sad",
       "MaksimalniBroj": 500
     }

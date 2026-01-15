@@ -9,56 +9,87 @@ namespace Presentation.Meni
         private readonly IProizvodnjaServis _proizvodnjaServis = proizvodnjaServis;
         private readonly IProdajaServis _prodajaServis = prodajaServis;
 
+        private static int UcitajOpciju(int min, int max)
+        {
+            while (true)
+            {
+                var input = Console.ReadLine();
+
+                if (!int.TryParse(input, out int opcija))
+                {
+                    Console.WriteLine("Morate uneti broj.");
+                    continue;
+                }
+
+                if (opcija < min || opcija > max)
+                {
+                    Console.WriteLine($"Izaberite opciju između {min} i {max}.");
+                    continue;
+                }
+
+                return opcija;
+            }
+        }
+
+        private static void PrikaziListu<T>(IEnumerable<T> lista, Func<T, string> format)
+        {
+            int i = 1;
+            foreach (var item in lista)
+            {
+                Console.WriteLine($"{i++}. {format(item)}");
+            }
+        }
+
         public void PrikaziMeni()
         {
-            bool kraj = false;
-            while (!kraj)
+            while (true)
             {
-                Console.WriteLine("\n============================================ Meni ===========================================");
-                Console.WriteLine("\n1. Prodaja parfema\n2. Pregled prodatih parfema\n3. Pregled trenutnog stanja biljaka\n4. Odjava");
+                Console.WriteLine("\n================ MENI ================");
+                Console.WriteLine("1. Prodaja parfema");
+                Console.WriteLine("2. Pregled kataloga parfema");
+                Console.WriteLine("3. Pregled trenutnog stanja biljaka");
+                Console.WriteLine("4. Odjava");
 
-                string? broj = Console.ReadLine();
-
-                if (!int.TryParse(broj, out int opcija))
-                {
-                    Console.WriteLine("\nMorate uneti broj.");
-                }
-
-                if (opcija < 1 || opcija > 3)
-                {
-                    Console.WriteLine("Izabrali ste opciju koja nije dostupna. Trenutno su dostupne opcije izmedju 1 - 5.");
-                }
+                int opcija = UcitajOpciju(1, 4);
 
                 switch (opcija)
                 {
                     case 1:
-                        Console.WriteLine("\nPokrenuta prodaja, trenutno ne radi nista");
+                        PokreniProdaju();
                         break;
 
                     case 2:
-                        var dostupni = _prodajaServis.PrikaziKatalogParfema();
-                        if(dostupni.Count == 0)
-                        {
-                            Console.WriteLine("Nema parfema za prikazivanje");
-                            break;
-                        }
-                        
-                        Console.WriteLine(Parfem.Header());
-                        int brojac = 0;
-                        foreach (var item in dostupni)
-                        {
-                            Console.WriteLine($"{++brojac}. " + item.ToString());
-                        }
+                        PrikaziKatalog();
                         break;
 
                     case 3:
                         PregledStanjaBiljaka();
                         break;
+
                     case 4:
-                        Console.WriteLine("\nOdjavili ste se");
+                        Console.WriteLine("Odjavili ste se.");
                         return;
                 }
             }
+        }
+
+        private void PrikaziKatalog()
+        {
+            var parfemi = _prodajaServis.PrikaziKatalogParfema();
+
+            if (parfemi.Count == 0)
+            {
+                Console.WriteLine("Nema parfema za prikaz.");
+                return;
+            }
+
+            Console.WriteLine(Parfem.Header());
+            PrikaziListu(parfemi, p => p.ToString());
+        }
+
+        private void PokreniProdaju()
+        {
+            Console.WriteLine("Prodaja još nije implementirana.");
         }
 
         private void PregledStanjaBiljaka()
