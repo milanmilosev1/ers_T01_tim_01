@@ -27,6 +27,13 @@
       "Lozinka": "nikola123",
       "ImePrezime": "Nikola Krsmanovic",
       "Uloga": 0
+    },
+    {
+      "Id": 1768471078,
+      "KorisnickoIme": "milan",
+      "Lozinka": "milan",
+      "ImePrezime": "milan",
+      "Uloga": 0
     }
   ],
   "Ambalaze": [
@@ -50,6 +57,24 @@
     }
   ],
   "Parfemi": [
+    {
+      "Id": "9a1d7c4e-6c9f-4f42-8d7b-3f2c1a0e5b44",
+      "Naziv": "Lavender Essence",
+      "TipParfema": 0,
+      "NetoKolicina": 50,
+      "SerijskiBroj": "LV-2026-0001",
+      "IdBiljke": "f2c9b4c7-3d6a-4a2c-9e61-8b0c6f1e2a91",
+      "RokTrajanja": "2027-12-31"
+    },
+    {
+      "Id": "9a1d7c4e-6c9f-4f42-8d7b-3f2c1a0e5b44",
+      "Naziv": "Lavender Essence",
+      "TipParfema": 0,
+      "NetoKolicina": 50,
+      "SerijskiBroj": "LV-2026-0001",
+      "IdBiljke": "f2c9b4c7-3d6a-4a2c-9e61-8b0c6f1e2a91",
+      "RokTrajanja": "2027-12-31"
+    },
     {
       "Id": "9a1d7c4e-6c9f-4f42-8d7b-3f2c1a0e5b44",
       "Naziv": "Lavender Essence",

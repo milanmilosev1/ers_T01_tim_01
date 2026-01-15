@@ -13,7 +13,6 @@ namespace Services.PakovanjeServisi
         private readonly IParfemRepozitorijum _parfemRepozitorijum = parfemRepozitorijum;
         private readonly ILoggerServis _loggerServis = loggerServis;
 
-        //proveriti kasnije kada se implementira skladiste servis da li je dobro
         public bool PosaljiAmbalazuUSkladiste(Guid id)
         {
             var ambalaza = _ambalazaRepozitorijum.PronadjiSve()
@@ -24,7 +23,14 @@ namespace Services.PakovanjeServisi
                 _loggerServis.EvidentirajDogadjaj(TipEvidencije.ERROR, "Nema spakovanih ambalaza");
                 return false;
             }
+            if(ambalaza.IdSkladista == id)
+            {
+                _loggerServis.EvidentirajDogadjaj(TipEvidencije.ERROR, $"Ambalaza {ambalaza.Id} se vec nalazi u skladistu");
+                return false;
+            }
+
             ambalaza.StatusPosiljke = StatusPosiljke.POSLATA;
+            ambalaza.IdSkladista = id;
             return true;
         }
         public bool SpakujParfeme(TipParfema tip, int kolicina)

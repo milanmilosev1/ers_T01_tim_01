@@ -8,6 +8,8 @@ using Services.AutenftikacioniServisi;
 using Presentation.Authentifikacija;
 using Presentation.Meni;
 using Services.ProizvodnjaServisi;
+using Services.LoggerServisi;
+using Services.ProdajaServisi;
 
 namespace Loger_Bloger
 {
@@ -15,11 +17,14 @@ namespace Loger_Bloger
     {
         public static void Main()
         {
+            ILoggerServis loggerServis = new FileLoggerServis();
             IBazaPodataka bazaPodataka = new JsonBazaPodataka();
             IKorisniciRepozitorijum korisniciRepo = new KorisniciRepozitorijum(bazaPodataka);
             IAutentifikacijaServis autentifikacijaServis = new AutentifikacijaServis(korisniciRepo);
             IBiljkaRepozitorijum biljkaRepozitorijum = new BiljkaRepozitorijum(bazaPodataka);
-            IProizvodnjaServis proizvodnjaServis = new ProizvodnjaServis(biljkaRepozitorijum);
+            IParfemRepozitorijum parfemRepozitorijum = new ParfemRepozitorijum(bazaPodataka);
+            IProizvodnjaServis proizvodnjaServis = new ProizvodnjaServis(biljkaRepozitorijum, loggerServis);
+            IProdajaServis prodajaServis = new ProdajaServis(parfemRepozitorijum, loggerServis);
             AutentifikacioniMeni authMeni = new(autentifikacijaServis);
             Korisnik prijavljenKorisnik = new();
             bool zavrsiProgram = false;
@@ -60,7 +65,7 @@ namespace Loger_Bloger
                 $"\nDobrodošli {prijavljenKorisnik.ImePrezime} ({prijavljenKorisnik.Uloga})"
             );
 
-            OpcijeMeni meni = new(proizvodnjaServis);
+            OpcijeMeni meni = new(proizvodnjaServis, prodajaServis);
             meni.PrikaziMeni();
         }
     }
