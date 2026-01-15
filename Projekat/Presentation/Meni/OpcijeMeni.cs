@@ -3,9 +3,11 @@ using Domain.Servisi;
 
 namespace Presentation.Meni
 {
-    public class OpcijeMeni(IProizvodnjaServis proizvodnjaServis)
+    public class OpcijeMeni(IProizvodnjaServis proizvodnjaServis,
+        IProdajaServis prodajaServis)
     {
-        IProizvodnjaServis _proizvodnjaServis = proizvodnjaServis;
+        private readonly IProizvodnjaServis _proizvodnjaServis = proizvodnjaServis;
+        private readonly IProdajaServis _prodajaServis = prodajaServis;
 
         public void PrikaziMeni()
         {
@@ -13,7 +15,6 @@ namespace Presentation.Meni
             while (!kraj)
             {
                 Console.WriteLine("\n============================================ Meni ===========================================");
-                //Radjeno tako da pri odabiru zeljene sekcije zavrsi sa radom.
                 Console.WriteLine("\n1. Prodaja parfema\n2. Pregled prodatih parfema\n3. Pregled trenutnog stanja biljaka\n4. Odjava");
 
                 string? broj = Console.ReadLine();
@@ -35,7 +36,17 @@ namespace Presentation.Meni
                         break;
 
                     case 2:
-                        Console.WriteLine("\nSvi prodati, nema nijedan za sad");
+                        var dostupni = _prodajaServis.PrikaziKatalogParfema();
+                        if(dostupni.Count == 0)
+                        {
+                            Console.WriteLine("Nema parfema za prikazivanje");
+                            break;
+                        }
+                        Console.WriteLine(Parfem.Header());
+                        foreach (var item in dostupni)
+                        {
+                            Console.WriteLine(item.ToString());
+                        }
                         break;
 
                     case 3:
