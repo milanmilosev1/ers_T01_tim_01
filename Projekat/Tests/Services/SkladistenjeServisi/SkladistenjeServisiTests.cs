@@ -26,23 +26,23 @@ namespace Tests.Services.SkladistenjeServisi
         {
             // ARRANGE
             var ambalaze = new List<Ambalaza>
-        {
-        new Ambalaza
-        {
-            IdSkladista = Konstante.IdDistributivnogCentra,
-            StatusPosiljke = StatusPosiljke.SPAKOVANA
-        },
-        new Ambalaza
-        {
-            IdSkladista = Guid.NewGuid(), 
-            StatusPosiljke = StatusPosiljke.SPAKOVANA
-        },
-        new Ambalaza
-        {
-            IdSkladista = Konstante.IdDistributivnogCentra,
-            StatusPosiljke = StatusPosiljke.POSLATA
-        }
-        };
+            {
+            new Ambalaza
+                {
+                    IdSkladista = Konstante.IdDistributivnogCentra,
+                    StatusPosiljke = StatusPosiljke.SPAKOVANA
+                },
+            new Ambalaza
+                {
+                    IdSkladista = Guid.NewGuid(), 
+                    StatusPosiljke = StatusPosiljke.SPAKOVANA
+                },
+            new Ambalaza
+                {
+                    IdSkladista = Konstante.IdDistributivnogCentra,
+                    StatusPosiljke = StatusPosiljke.POSLATA
+                }
+            };
 
             _ambalazaRepoMock.Setup(r => r.PronadjiSve())
                              .Returns(ambalaze);
@@ -80,7 +80,6 @@ namespace Tests.Services.SkladistenjeServisi
             Assert.That(rezultat.Count, Is.EqualTo(Konstante.MaxAmbalazaDistributivnogCentra));
         }
 
-
         [Test]
         public void PosaljiAmbalaze_MenjaStatusIUpozivaIzmeniZaSvakuAmbalazu()
         {
@@ -105,11 +104,6 @@ namespace Tests.Services.SkladistenjeServisi
                 Times.Once
             );
         }
-
-
-
-
-
     }
 }
 

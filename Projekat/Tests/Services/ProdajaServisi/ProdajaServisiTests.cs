@@ -95,10 +95,10 @@ namespace Tests.Services.ProdajaServisi
             var ambalaza = new Ambalaza
             {
                 IDParfemaLista = new List<Guid>
-        {
-            parfemId,
-            parfemId 
-        }
+                {
+                    parfemId,
+                    parfemId 
+                }
             };
 
             var parfemRepoMock = new Mock<IParfemRepozitorijum>();
