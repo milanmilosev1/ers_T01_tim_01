@@ -36,8 +36,11 @@ namespace Services.ProdajaServisi
         {
             Parfem parfem = _parfemRepozitorijum.PronadjiPoId(parfemId);
 
-            List<Ambalaza> ambalaze = _skladistenjeServis.PosaljiAmbalaze(kolicina);
+            List<Ambalaza> ambalaze = _skladistenjeServis.PosaljiAmbalaze();
 
+            //dodaj neki while koji ce pozivati PosaljiAmbalaze dogod je kolicina -= ambalaze.Count > 0
+
+            
             List<Guid> isporuceniParfemiId = ambalaze
             .SelectMany(a => a.IDParfemaLista)
             .Where(id => id == parfemId)

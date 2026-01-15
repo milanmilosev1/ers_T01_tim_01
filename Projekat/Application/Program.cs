@@ -9,6 +9,7 @@ using Presentation.Authentifikacija;
 using Presentation.Meni;
 using Services.ProizvodnjaServisi;
 using Services.LoggerServisi;
+using Services.SkladistenjeServisi;
 using Services.ProdajaServisi;
 
 namespace Loger_Bloger
@@ -17,17 +18,23 @@ namespace Loger_Bloger
     {
         public static void Main()
         {
-            ILoggerServis loggerServis = new FileLoggerServis();
+            //Baza
             IBazaPodataka bazaPodataka = new JsonBazaPodataka();
+            
+            //Repozitorijumi
             IKorisniciRepozitorijum korisniciRepo = new KorisniciRepozitorijum(bazaPodataka);
-            IAutentifikacijaServis autentifikacijaServis = new AutentifikacijaServis(korisniciRepo);
             IBiljkaRepozitorijum biljkaRepozitorijum = new BiljkaRepozitorijum(bazaPodataka);
             IParfemRepozitorijum parfemRepozitorijum = new ParfemRepozitorijum(bazaPodataka);
             IFiskalniRacunRepozitorijum racunRepozitorijum = new FiskalniRacunRepozitorijum(bazaPodataka);
-            //resiti posle implementacije sktadistenje servisa
-            //ISkladistenjeServis skladistenjeServis = new SladistenjeServis();
+            IAmbalazaRepozitorijum ambalazaRepozitorijum = new AmbalazaRepozitorijum(bazaPodataka);
+            
+            //Servisi
+            ILoggerServis loggerServis = new FileLoggerServis();
+            ISkladistenjeServis skladistenjeServis = new DistributivniCentarServis(ambalazaRepozitorijum);
             IProizvodnjaServis proizvodnjaServis = new ProizvodnjaServis(biljkaRepozitorijum, loggerServis);
-            //IProdajaServis prodajaServis = new ProdajaServis(parfemRepozitorijum, loggerServis, racunRepozitorijum,skladistenjeServis);
+            IProdajaServis prodajaServis = new ProdajaServis(parfemRepozitorijum, loggerServis, racunRepozitorijum, skladistenjeServis);
+            IAutentifikacijaServis autentifikacijaServis = new AutentifikacijaServis(korisniciRepo);
+            
             AutentifikacioniMeni authMeni = new(autentifikacijaServis);
             Korisnik prijavljenKorisnik = new();
             bool zavrsiProgram = false;
