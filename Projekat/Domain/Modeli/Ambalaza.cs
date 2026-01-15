@@ -9,6 +9,6 @@ namespace Domain.Modeli
         public string AdresaPosiljaoca { get; set; } = string.Empty;
         public Guid IdSkladista { get; set; }
         public StatusPosiljke StatusPosiljke { get; set; }
-        public ICollection<string> IDParfemaLista { get; set; }
+        public ICollection<Guid> IDParfemaLista { get; set; }
     }
 }

@@ -23,8 +23,11 @@ namespace Loger_Bloger
             IAutentifikacijaServis autentifikacijaServis = new AutentifikacijaServis(korisniciRepo);
             IBiljkaRepozitorijum biljkaRepozitorijum = new BiljkaRepozitorijum(bazaPodataka);
             IParfemRepozitorijum parfemRepozitorijum = new ParfemRepozitorijum(bazaPodataka);
+            IFiskalniRacunRepozitorijum racunRepozitorijum = new FiskalniRacunRepozitorijum(bazaPodataka);
+            //resiti posle implementacije sktadistenje servisa
+            //ISkladistenjeServis skladistenjeServis = new SladistenjeServis();
             IProizvodnjaServis proizvodnjaServis = new ProizvodnjaServis(biljkaRepozitorijum, loggerServis);
-            IProdajaServis prodajaServis = new ProdajaServis(parfemRepozitorijum, loggerServis);
+            //IProdajaServis prodajaServis = new ProdajaServis(parfemRepozitorijum, loggerServis, racunRepozitorijum,skladistenjeServis);
             AutentifikacioniMeni authMeni = new(autentifikacijaServis);
             Korisnik prijavljenKorisnik = new();
             bool zavrsiProgram = false;

@@ -1,7 +1,9 @@
-﻿namespace Domain.Servisi
+﻿using Domain.Modeli;
+
+namespace Domain.Servisi
 {
     public interface ISkladistenjeServis
     {
-        bool PosaljiAmbalaze(int brojAmbalaza);
+        List<Ambalaza> PosaljiAmbalaze(int brojAmbalaza);
     }
 }
