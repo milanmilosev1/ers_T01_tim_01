@@ -37,7 +37,7 @@ namespace Services.PakovanjeServisi
         {
             var dostupniParfemi = _parfemRepozitorijum
                 .PronadjiPoTipu(tip)
-                .Where(p => !_ambalazaRepozitorijum.ParfemJeVecSpakovan(p.SerijskiBroj))
+                .Where(p => !_ambalazaRepozitorijum.ParfemJeVecSpakovan(p.Id))
                 .ToList();
 
             if (dostupniParfemi.Count == 0)
@@ -57,7 +57,7 @@ namespace Services.PakovanjeServisi
                 {
                     Id = Guid.NewGuid(),
                     StatusPosiljke = StatusPosiljke.SPAKOVANA,
-                    IDParfemaLista = [parfem.SerijskiBroj]
+                    IDParfemaLista = [parfem.Id]
                 });
             }
 

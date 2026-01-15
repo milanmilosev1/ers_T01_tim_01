@@ -42,10 +42,12 @@ namespace Presentation.Meni
                             Console.WriteLine("Nema parfema za prikazivanje");
                             break;
                         }
+                        
                         Console.WriteLine(Parfem.Header());
+                        int brojac = 0;
                         foreach (var item in dostupni)
                         {
-                            Console.WriteLine(item.ToString());
+                            Console.WriteLine($"{++brojac}. " + item.ToString());
                         }
                         break;
 
