@@ -6,7 +6,6 @@ using Domain.Servisi;
 
 namespace Services.SkladistenjeServisi
 {
-
     public class DistributivniCentarServis(IAmbalazaRepozitorijum ambalazaRepozitorijum) : ISkladistenjeServis
     {
         private readonly IAmbalazaRepozitorijum _ambalazaRepozitorijum = ambalazaRepozitorijum;
