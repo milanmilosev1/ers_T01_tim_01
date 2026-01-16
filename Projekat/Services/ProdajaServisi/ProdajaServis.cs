@@ -1,117 +1,105 @@
 ﻿using Domain.Enumeracije;
+using Domain.Factory;
 using Domain.Modeli;
+using Domain.PomocneMetode.Prodaja;
 using Domain.Repozitorijumi;
 using Domain.Servisi;
-using Domain.Konstante;
 
 namespace Services.ProdajaServisi
 {
-    public class ProdajaServis(IParfemRepozitorijum parfemRepozitorijum,
-        ILoggerServis loggerServis, IFiskalniRacunRepozitorijum racunRepozitorijum, 
-        ISkladistenjeServis skladistenjeServis) : IProdajaServis
-
+    public class ProdajaServis : IProdajaServis
     {
-        private readonly IParfemRepozitorijum _parfemRepozitorijum = parfemRepozitorijum;
-        private readonly ILoggerServis _loggerServis = loggerServis;
-        private readonly IFiskalniRacunRepozitorijum _racunRepozitorijum = racunRepozitorijum;
-        private readonly ISkladistenjeServis _skladistenjeServis = skladistenjeServis;
+        private readonly IParfemRepozitorijum _repoParfema;
+        private readonly ILoggerServis _logger;
+        private readonly IProdajaValidacija _validator;
+        private readonly IIzvlacenjeParfema _extractor;
+        private readonly IUkupnaCena _cena;
+        private readonly IFiskalniRacunRepozitorijum _repoRacuna;
+        private readonly IFiskalniRacunFactory _factory;
+
+        public ProdajaServis(
+            IParfemRepozitorijum repoParfema,
+            ILoggerServis logger,
+            IProdajaValidacija validator,
+            IIzvlacenjeParfema extractor,
+            IUkupnaCena cena,
+            IFiskalniRacunRepozitorijum repoRacuna,
+            IFiskalniRacunFactory factory)
+        {
+            _repoParfema = repoParfema;
+            _logger = logger;
+            _validator = validator;
+            _extractor = extractor;
+            _cena = cena;
+            _repoRacuna = repoRacuna;
+            _factory = factory;
+        }
+
         public ICollection<Parfem> PrikaziKatalogParfema()
         {
-            var parfemi = _parfemRepozitorijum.PronadjiSve();
-            if(parfemi.Count == 0)
+            var parfemi = _repoParfema.PronadjiSve();
+
+            if (parfemi is null || parfemi.Count == 0)
             {
-                _loggerServis.EvidentirajDogadjaj(Domain.Enumeracije.TipEvidencije.ERROR, "Nema parfema za prikazivanje");
+                _logger.EvidentirajDogadjaj(TipEvidencije.WARNING,
+                    "Katalog parfema je prazan.");
                 return [];
             }
-            _loggerServis.EvidentirajDogadjaj(Domain.Enumeracije.TipEvidencije.INFO, "Prikazani parfemi");
+
+            _logger.EvidentirajDogadjaj(TipEvidencije.INFO,
+                "Katalog parfema uspešno prikazan.");
+
             return parfemi;
         }
 
-        public List<FiskalniRacun> PrikazSvihRacuna()
+        public FiskalniRacun ProdajParfem(Guid parfemId, int kolicina, TipProdaje tip, NacinPlacanja placanje)
         {
-            return (List<FiskalniRacun>)_racunRepozitorijum.PronadjiSve();
-        }
+            var parfem = _repoParfema.PronadjiPoId(parfemId);
 
-        public FiskalniRacun ProdajParfem(Guid parfemId, int kolicina, TipProdaje tipProdaje, NacinPlacanja nacinPlacanja)
-        {
-            Parfem trazeniParfem = _parfemRepozitorijum.PronadjiPoId(parfemId);
-
-            if (trazeniParfem == null)
+            if (!_validator.ValidirajProdaju(parfem, kolicina, out var poruka))
             {
-                _loggerServis.EvidentirajDogadjaj(TipEvidencije.ERROR, "Pokušana prodaja nepostojećeg parfema.");
-                
+                _logger.EvidentirajDogadjaj(TipEvidencije.ERROR, poruka);
+                return null;
             }
 
-            List<Guid> isporuceniParfemi = new List<Guid>();
-            List<Ambalaza> preuzeteAmbalaze = new List<Ambalaza>();
+            var parfemi = _extractor.IzvuciParfeme(parfemId, kolicina);
 
-            
-            while (isporuceniParfemi.Count < kolicina)
+            if (parfemi.Count < kolicina)
             {
-                var ambalaze = _skladistenjeServis.PosaljiAmbalaze();
-
-                if (ambalaze == null || ambalaze.Count == 0)
-                {
-                    _loggerServis.EvidentirajDogadjaj(TipEvidencije.WARNING, "Nema dostupnih ambalaža u skladištu.");
-                    break;
-                }
-
-                preuzeteAmbalaze.AddRange(ambalaze);
-
-                //raspakivanje
-                List<Guid> samoTrazeneBocice = new List<Guid>();
-
-                foreach (var amb in ambalaze)
-                {
-                    foreach (var id in amb.IDParfemaLista)
-                    {
-                        if (id == parfemId)
-                            samoTrazeneBocice.Add(id);
-                    }
-                }
-
-                isporuceniParfemi.AddRange(samoTrazeneBocice);
+                _logger.EvidentirajDogadjaj(TipEvidencije.ERROR,
+                    $"Nema dovoljno parfema (treba {kolicina}, dostupno {parfemi.Count})");
+                return null;
             }
 
-            
-            if (isporuceniParfemi.Count < kolicina)
-            {
-                _loggerServis.EvidentirajDogadjaj(TipEvidencije.ERROR,$"Nema dovoljno parfema. Traženo: {kolicina}, dostupno: {isporuceniParfemi.Count}");
-                
-            }
+            parfemi = parfemi.Take(kolicina).ToList();
 
-            
-            isporuceniParfemi = isporuceniParfemi.Take(kolicina).ToList();
+            var racun = _factory.Kreiraj(parfemi, kolicina, tip, placanje);
 
-            
-            int ukupnaCena = 0;
+            racun.Iznos = _cena.IzracunajUkupnuCenu(parfem, kolicina);
 
-            for (int i = 0; i < isporuceniParfemi.Count; i++)
-            {
-                if (trazeniParfem.NetoKolicina == 150)
-                    ukupnaCena += Konstante.CenaManjegPakovanja;
-                else if (trazeniParfem.NetoKolicina == 250)
-                    ukupnaCena += Konstante.CenaVecegPakovanja;
-            }
+            _repoRacuna.Dodaj(racun);
 
-            
-            FiskalniRacun racun = new FiskalniRacun
-            {
-                Id = Guid.NewGuid(),
-                TipProdaje = tipProdaje,
-                NacinPlacanja = nacinPlacanja,
-                IdParfema = isporuceniParfemi,
-                KolicinaParfema = kolicina,
-                Iznos = ukupnaCena
-            };
-
-            _racunRepozitorijum.Dodaj(racun);
-
-            _loggerServis.EvidentirajDogadjaj(TipEvidencije.INFO, $"Kreiran fiskalni račun {racun.Id}");
+            _logger.EvidentirajDogadjaj(TipEvidencije.INFO, $"Kreiran fiskalni račun {racun.Id}");
 
             return racun;
         }
 
+        public List<FiskalniRacun> PrikazSvihRacuna()
+        {
+            var racuni = _repoRacuna.PronadjiSve().ToList();
 
+            if (racuni.Count == 0)
+            {
+                _logger.EvidentirajDogadjaj(TipEvidencije.WARNING,
+                    "Nema fiskalnih računa za prikaz.");
+            }
+            else
+            {
+                _logger.EvidentirajDogadjaj(TipEvidencije.INFO,
+                    $"Prikazano {racuni.Count} fiskalnih računa.");
+            }
+
+            return racuni;
+        }
     }
 }

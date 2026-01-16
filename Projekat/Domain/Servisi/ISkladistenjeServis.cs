@@ -4,6 +4,6 @@ namespace Domain.Servisi
 {
     public interface ISkladistenjeServis
     {
-        List<Ambalaza> PosaljiAmbalaze();
+        List<Ambalaza> PosaljiAmbalaze(int kolicina);
     }
 }
