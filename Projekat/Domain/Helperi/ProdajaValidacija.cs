@@ -5,7 +5,7 @@ namespace Domain.Helperi
 {
     public class ProdajaValidacija : IProdajaValidacija
     {
-        public bool ValidirajProdaju(Parfem parfem, int kolicina, out string poruka)
+        public bool ValidirajProdaju(Parfem? parfem, int kolicina, out string poruka)
         {
             if (parfem == null)
             {

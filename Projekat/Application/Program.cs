@@ -12,16 +12,21 @@ using Presentation.Meni;
 using Services.AutenftikacioniServisi;
 using Services.FiskalniRacunFactory;
 using Services.LoggerServisi;
+using Services.PakovanjeServisi;
+using Services.PreradaServisi;
 using Services.ProdajaServisi;
 using Services.ProizvodnjaServisi;
 using Services.SkladistenjeServisi;
+using System.Net;
 
 namespace Loger_Bloger
 {
     public class Program
     {
         public static void Main()
-        {
+        { 
+            
+
             //Baza
             IBazaPodataka bazaPodataka = new JsonBazaPodataka();
             
@@ -38,16 +43,18 @@ namespace Loger_Bloger
             IFiskalniRacunFactory fiskalniRacunFactory = new FiskalniRacunFactory();
 
             //Helperi
-            ISkladistenjeServis skladistenjeServis = new DistributivniCentarServis(ambalazaRepozitorijum);
+            IProizvodnjaServis proizvodnjaServis = new ProizvodnjaServis(biljkaRepozitorijum, loggerServis);
+            IPreradaServis preradaServis = new PreradaServis(biljkaRepozitorijum, parfemRepozitorijum, proizvodnjaServis, loggerServis);
+            IPakovanjeServis pakovanjeServis = new PakovanjeServis(ambalazaRepozitorijum, parfemRepozitorijum, loggerServis, preradaServis);
+            ISkladistenjeServis skladistenjeServis = new DistributivniCentarServis(ambalazaRepozitorijum, pakovanjeServis);
             IIzvlacenjeParfema izvlacenjeParfema = new IzvlacenjeParfema(skladistenjeServis, loggerServis);
             IProdajaValidacija prodajaValidacija = new ProdajaValidacija();
             IUkupnaCena ukupnaCena = new UkupnaCena();
             IProdajaValidacija validacija = new ProdajaValidacija();
-
-            //Servisi
-            IProizvodnjaServis proizvodnjaServis = new ProizvodnjaServis(biljkaRepozitorijum, loggerServis);
             IProdajaServis prodajaServis = new ProdajaServis(parfemRepozitorijum, loggerServis, validacija, izvlacenjeParfema, ukupnaCena, racunRepozitorijum, fiskalniRacunFactory);
             IAutentifikacijaServis autentifikacijaServis = new AutentifikacijaServis(korisniciRepo);
+
+            //Servisi
             
             AutentifikacioniMeni authMeni = new(autentifikacijaServis);
             Korisnik prijavljenKorisnik = new();

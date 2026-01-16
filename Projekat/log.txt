@@ -4,3 +4,5 @@
 [INFO]: 15.01.2026 22:05 - Prikazani parfemi
 [INFO]: 16.01.2026 13:27 - Prikazani parfemi
 [INFO]: 16.01.2026 14:55 - Katalog parfema uspešno prikazan.
+[INFO]: 16.01.2026 16:02 - Katalog parfema uspešno prikazan.
+[INFO]: 16.01.2026 16:30 - Katalog parfema uspešno prikazan.

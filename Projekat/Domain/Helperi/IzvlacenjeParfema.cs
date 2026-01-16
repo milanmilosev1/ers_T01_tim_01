@@ -4,16 +4,11 @@ using Domain.Servisi;
 
 namespace Domain.Helperi
 {
-    public class IzvlacenjeParfema : IIzvlacenjeParfema
+    public class IzvlacenjeParfema(ISkladistenjeServis skladiste, ILoggerServis logger) : IIzvlacenjeParfema
     {
-        private readonly ISkladistenjeServis _skladiste;
-        private readonly ILoggerServis _logger;
+        private readonly ISkladistenjeServis _skladiste = skladiste;
+        private readonly ILoggerServis _logger = logger;
 
-        public IzvlacenjeParfema(ISkladistenjeServis skladiste, ILoggerServis logger)
-        {
-            _skladiste = skladiste;
-            _logger = logger;
-        }
         public List<Guid> IzvuciParfeme(Guid parfemId, int kolicina)
         {
             List<Guid> prikupljeni = new();

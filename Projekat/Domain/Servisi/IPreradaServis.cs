@@ -1,5 +1,4 @@
 ﻿using Domain.Modeli;
-using System.Collections.Generic;
 
 namespace Domain.Servisi
 {
