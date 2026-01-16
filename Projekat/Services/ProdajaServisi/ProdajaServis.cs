@@ -14,7 +14,8 @@ namespace Services.ProdajaServisi
         IIzvlacenjeParfema extractor,
         IUkupnaCena cena,
         IFiskalniRacunRepozitorijum repoRacuna,
-        IFiskalniRacunFactory factory) : IProdajaServis
+        IFiskalniRacunFactory factory,
+        ISkladistenjeServis skladistenjeServis) : IProdajaServis
     {
         private readonly IParfemRepozitorijum _repoParfema = repoParfema;
         private readonly ILoggerServis _logger = logger;
@@ -23,6 +24,7 @@ namespace Services.ProdajaServisi
         private readonly IUkupnaCena _cena = cena;
         private readonly IFiskalniRacunRepozitorijum _repoRacuna = repoRacuna;
         private readonly IFiskalniRacunFactory _factory = factory;
+        private readonly ISkladistenjeServis _skladistenjeServis = skladistenjeServis;
 
         public ICollection<Parfem> PrikaziKatalogParfema()
         {
@@ -55,10 +57,8 @@ namespace Services.ProdajaServisi
 
             if (parfemi.Count < kolicina)
             {
-                _logger.EvidentirajDogadjaj(
-                    TipEvidencije.WARNING,
-                    $"Traženo {kolicina}, isporučuje se {parfemi.Count} parfema."
-                );
+                _logger.EvidentirajDogadjaj(TipEvidencije.INFO, $"Traženo {kolicina}, poziva se slanje ambalaze");
+                _skladistenjeServis.PosaljiAmbalaze(kolicina - parfemi.Count);
             }
 
             int isporucenaKolicina = Math.Min(kolicina, parfemi.Count);

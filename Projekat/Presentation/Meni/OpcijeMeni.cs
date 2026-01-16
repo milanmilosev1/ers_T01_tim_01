@@ -1,4 +1,5 @@
-﻿using Domain.Modeli;
+﻿using System.Threading.Channels;
+using Domain.Modeli;
 using Domain.Servisi;
 
 namespace Presentation.Meni
@@ -45,37 +46,32 @@ namespace Presentation.Meni
             while (true)
             {
                 Console.WriteLine("\n================ MENI ================");
-                Console.WriteLine("1. Prodaja parfema");
-                Console.WriteLine("2. Pregled kataloga parfema");
-                Console.WriteLine("3. Pregled trenutnog stanja biljaka");
-                Console.WriteLine("4. Odjava");
+                Console.WriteLine("1. Pregled kataloga parfema");
+                Console.WriteLine("2. Pregled trenutnog stanja biljaka");
+                Console.WriteLine("3. Odjava");
 
                 int opcija = UcitajOpciju(1, 4);
 
                 switch (opcija)
                 {
                     case 1:
-                        PokreniProdaju();
-                        break;
-
-                    case 2:
                         PrikaziKatalog();
                         break;
 
-                    case 3:
+                    case 2:
                         PregledStanjaBiljaka();
                         break;
 
-                    case 4:
+                    case 3:
                         Console.WriteLine("Odjavili ste se.");
-                        return;
+                        return;                
                 }
             }
         }
 
         private void PrikaziKatalog()
         {
-            var parfemi = _prodajaServis.PrikaziKatalogParfema();
+            var parfemi = (List<Parfem>)_prodajaServis.PrikaziKatalogParfema();
 
             if (parfemi.Count == 0)
             {
@@ -84,13 +80,40 @@ namespace Presentation.Meni
             }
 
             Console.WriteLine(Parfem.Header());
-            PrikaziListu(parfemi, p => p.ToString());
-            
+
+            for (int i = 0; i < parfemi.Count; i++)
+            {
+                Console.WriteLine($"{i + 1}. {parfemi[i]}");
+            }
+
+            Console.Write("Izaberite parfem: ");
+
+            int izbor = UcitajOpciju(1, parfemi.Count);
+
+            var parfem = parfemi[izbor - 1];
+
+            if(izbor <= 0 || izbor > parfemi.Count)
+            {
+                Console.WriteLine("Uneli ste pogresan broj!");
+                return;
+            }
+            Console.Write("Unesite kolicinu: ");
+            int kolicina = UcitajOpciju(1, int.MaxValue);
+
+            var fiskalniRacun = PokreniProdaju(parfem, kolicina);
+
+            var racuni = _prodajaServis.PrikazSvihRacuna();
+
+            foreach (var item in racuni)
+            {
+                Console.WriteLine(item.Id);
+            }
+
         }
 
-        private void PokreniProdaju()
+        private FiskalniRacun PokreniProdaju(Parfem parfem, int kolicina)
         {
-            Console.WriteLine("Prodaja još nije implementirana.");
+            return _prodajaServis.ProdajParfem(parfem.Id, kolicina, Domain.Enumeracije.TipProdaje.MALOPRODAJA, Domain.Enumeracije.NacinPlacanja.GOTOVINA);
         }
 
         private void PregledStanjaBiljaka()

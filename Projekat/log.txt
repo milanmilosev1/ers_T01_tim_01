@@ -6,3 +6,49 @@
 [INFO]: 16.01.2026 14:55 - Katalog parfema uspešno prikazan.
 [INFO]: 16.01.2026 16:02 - Katalog parfema uspešno prikazan.
 [INFO]: 16.01.2026 16:30 - Katalog parfema uspešno prikazan.
+[INFO]: 16.01.2026 23:25 - Katalog parfema uspešno prikazan.
+[INFO]: 17.01.2026 00:41 - Katalog parfema uspešno prikazan.
+[ERROR]: 17.01.2026 00:41 - Nema spakovanih ambalaza
+[WARNING]: 17.01.2026 00:41 - Nema više ambalaža.
+[INFO]: 17.01.2026 00:41 - Traženo 2, poziva se slanje ambalaze
+[ERROR]: 17.01.2026 00:41 - Nema spakovanih ambalaza
+[INFO]: 17.01.2026 00:41 - Kreiran fiskalni račun 0d4ce411-16a2-4623-8110-62d9740fbf52 za 0 parfema
+[INFO]: 17.01.2026 00:41 - Katalog parfema uspešno prikazan.
+[ERROR]: 17.01.2026 00:42 - Nema spakovanih ambalaza
+[WARNING]: 17.01.2026 00:42 - Nema više ambalaža.
+[INFO]: 17.01.2026 00:42 - Traženo 3, poziva se slanje ambalaze
+[ERROR]: 17.01.2026 00:42 - Nema spakovanih ambalaza
+[INFO]: 17.01.2026 00:42 - Kreiran fiskalni račun 3bb1e5d7-5bb8-4da0-ba20-6f92f81e2f06 za 0 parfema
+[INFO]: 17.01.2026 00:42 - Katalog parfema uspešno prikazan.
+[ERROR]: 17.01.2026 00:42 - Nema spakovanih ambalaza
+[WARNING]: 17.01.2026 00:42 - Nema više ambalaža.
+[INFO]: 17.01.2026 00:42 - Traženo 2, poziva se slanje ambalaze
+[ERROR]: 17.01.2026 00:42 - Nema spakovanih ambalaza
+[INFO]: 17.01.2026 00:42 - Kreiran fiskalni račun dc93ad4f-48a3-447f-96e6-e9537c756c1f za 0 parfema
+[INFO]: 17.01.2026 00:42 - Katalog parfema uspešno prikazan.
+[INFO]: 17.01.2026 00:43 - Katalog parfema uspešno prikazan.
+[INFO]: 17.01.2026 00:44 - Katalog parfema uspešno prikazan.
+[INFO]: 17.01.2026 00:45 - Katalog parfema uspešno prikazan.
+[INFO]: 17.01.2026 00:46 - Katalog parfema uspešno prikazan.
+[ERROR]: 17.01.2026 00:46 - Nema spakovanih ambalaza
+[WARNING]: 17.01.2026 00:46 - Nema više ambalaža.
+[INFO]: 17.01.2026 00:46 - Traženo 1, poziva se slanje ambalaze
+[ERROR]: 17.01.2026 00:46 - Nema spakovanih ambalaza
+[INFO]: 17.01.2026 00:46 - Kreiran fiskalni račun 85f108d7-1139-4795-b27c-ec72f8007505 za 0 parfema
+[WARNING]: 17.01.2026 00:48 - Katalog parfema je prazan.
+[WARNING]: 17.01.2026 00:48 - Katalog parfema je prazan.
+[WARNING]: 17.01.2026 00:51 - Katalog parfema je prazan.
+[INFO]: 17.01.2026 00:53 - Katalog parfema uspešno prikazan.
+[ERROR]: 17.01.2026 00:53 - Nema spakovanih ambalaza
+[WARNING]: 17.01.2026 00:53 - Nema više ambalaža.
+[INFO]: 17.01.2026 00:53 - Traženo 1, poziva se slanje ambalaze
+[ERROR]: 17.01.2026 00:53 - Nema spakovanih ambalaza
+[INFO]: 17.01.2026 00:53 - Kreiran fiskalni račun 531c5dcc-169f-4ac2-8717-f46a1426c05b za 0 parfema
+[INFO]: 17.01.2026 00:53 - Prikazano 1 fiskalnih računa.
+[INFO]: 17.01.2026 00:53 - Katalog parfema uspešno prikazan.
+[ERROR]: 17.01.2026 00:53 - Nema spakovanih ambalaza
+[WARNING]: 17.01.2026 00:53 - Nema više ambalaža.
+[INFO]: 17.01.2026 00:53 - Traženo 4, poziva se slanje ambalaze
+[ERROR]: 17.01.2026 00:53 - Nema spakovanih ambalaza
+[INFO]: 17.01.2026 00:53 - Kreiran fiskalni račun 63f2c6ec-139c-4d34-a3f5-cc6a24577cc7 za 0 parfema
+[INFO]: 17.01.2026 00:53 - Prikazano 1 fiskalnih računa.

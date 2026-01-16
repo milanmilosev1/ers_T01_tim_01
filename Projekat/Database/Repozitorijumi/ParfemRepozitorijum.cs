@@ -62,14 +62,14 @@ namespace Database.Repozitorijumi
         public ICollection<Parfem> PronadjiSve()
         {
             return _bazaPodataka.Tabele.Parfemi
-                .ToList(); 
+                .ToList() ?? []; 
         }
 
         public IList<Parfem> PronadjiPoTipu(TipParfema tip)
         {
             return _bazaPodataka.Tabele.Parfemi
                 .Where(x => x.TipParfema == tip)
-                .ToList();
+                .ToList() ?? [];
         }
     }
 }

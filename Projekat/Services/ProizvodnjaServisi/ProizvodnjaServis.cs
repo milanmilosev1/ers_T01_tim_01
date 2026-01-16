@@ -19,6 +19,9 @@ namespace Services.ProizvodnjaServisi
                 _loggerServis.EvidentirajDogadjaj(Domain.Enumeracije.TipEvidencije.ERROR, "Neuspesno sadjenje biljke");
                 return false;
             }
+
+            biljka.StanjeBiljke = Domain.Enumeracije.StanjeBiljke.POSADJENA;
+            _biljkaRepozitorijum.Izmeni(biljka);
             _loggerServis.EvidentirajDogadjaj(Domain.Enumeracije.TipEvidencije.INFO, $"Biljka ID: {biljka.Id}, Naziv {biljka.OpstiNaziv} uspesno posadjena");
             return true;
         }
@@ -26,7 +29,7 @@ namespace Services.ProizvodnjaServisi
 
         public bool PromeniJacinuUlja(Guid id, float procenat)
         {
-            Biljka? biljka = _biljkaRepozitorijum.PronadjiPoId(id);
+            var biljka = _biljkaRepozitorijum.PronadjiPoId(id);
 
             if (biljka is null) return false;
 
@@ -41,7 +44,7 @@ namespace Services.ProizvodnjaServisi
 
         public bool UberiBiljku(Guid id)
         {
-            Biljka? biljka = _biljkaRepozitorijum.PronadjiPoId(id);
+            var biljka = _biljkaRepozitorijum.PronadjiPoId(id);
 
             if (biljka is null) return false;
 

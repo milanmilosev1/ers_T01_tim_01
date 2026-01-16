@@ -32,6 +32,7 @@ namespace Services.SkladistenjeServisi
                     .Take(maxZaSlanje)
                     .ToList();
             }
+
             if (dostupne.Count == 0)
                 return [];
 

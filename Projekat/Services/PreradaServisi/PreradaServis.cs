@@ -1,5 +1,6 @@
 ﻿using Domain.Enumeracije;
 using Domain.Modeli;
+using Domain.PomocneMetode.Parfemi;
 using Domain.Repozitorijumi;
 using Domain.Servisi;
 
@@ -58,7 +59,7 @@ namespace Services.PreradaServisi
         private List<Biljka> PronadjiUbraneBiljke(int potrebne)
         {
 
-            var sve = _biljkaRepo.PronadjiSve().ToList();
+            var sve = _biljkaRepo.PronadjiSve();
 
             var ubrano = sve.Where(b => b.StanjeBiljke == StanjeBiljke.UBRANA).ToList();
 
@@ -69,15 +70,20 @@ namespace Services.PreradaServisi
 
                 if (!uspesno)
                 {
-                    _loggerServis.EvidentirajDogadjaj(TipEvidencije.ERROR, "Greška u sadnji biljke — proizvodnja nije uspela.");
+                    _loggerServis.EvidentirajDogadjaj(TipEvidencije.ERROR, "Greska u sadnji biljke — proizvodnja nije uspela.");
                     continue;
                 }
 
-                sve = _biljkaRepo.PronadjiSve().ToList();
-                ubrano = sve.Where(b => b.StanjeBiljke == StanjeBiljke.UBRANA).ToList();
+                foreach (var item in sve.Where(x => x.StanjeBiljke == StanjeBiljke.POSADJENA))
+                {
+                    item.StanjeBiljke = StanjeBiljke.UBRANA;
+                }
+
+                sve = _biljkaRepo.PronadjiSve();
+                ubrano = sve.Where(b => b.StanjeBiljke == StanjeBiljke.UBRANA).ToList() ?? [];
             }
 
-            return ubrano.Take(potrebne).ToList();
+            return ubrano.Take(potrebne).ToList() ?? [];
         }
 
         private void BalansirajJacinuUlja(List<Biljka> biljke)
@@ -100,17 +106,8 @@ namespace Services.PreradaServisi
             for (int i = 0; i < brojBocica; i++)
             {
                 var biljka = biljke[i % biljke.Count];
-                var idParfema = Guid.NewGuid();
-                var parfem = new Parfem
-                {
-                    Id = idParfema,
-                    Naziv = vrstaParfema,
-                    TipParfema = TipParfema.PARFEM,
-                    NetoKolicina = netoKolicina,
-                    SerijskiBroj = GenerisiSerijskiBroj(idParfema),
-                    IdBiljke = biljka.Id,
-                    RokTrajanja = DateOnly.FromDateTime(DateTime.Now.AddYears(3))
-                };
+
+                var parfem = NasumicniParfemHelper.GenerisiNasumicniParfem(biljka.Id);
 
                 _loggerServis.EvidentirajDogadjaj(TipEvidencije.INFO, "Parfem uspesno kreiran");
                 lista.Add(parfem);
@@ -130,9 +127,6 @@ namespace Services.PreradaServisi
             }
         }
 
-        private string GenerisiSerijskiBroj(Guid parfemId)
-        {
-            return $"PP-2025-{parfemId}";
-        }
+       
     }
 }

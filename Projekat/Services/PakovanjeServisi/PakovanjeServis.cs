@@ -36,32 +36,46 @@ namespace Services.PakovanjeServisi
             return true;
         }
 
-        public bool SpakujParfeme(TipParfema tip, int kolicina)
+        public bool SpakujParfeme(string vrstaParfema, int kolicina, int kolicinaUml)
         {
-            var dostupniParfemi = _preradaServis.PreuzmiGotoveParfeme();
+            var parfemi = DohvatiIliProizvediParfeme(vrstaParfema, kolicina, kolicinaUml);
 
-            if (!dostupniParfemi.Any() || dostupniParfemi is null)
+            if (parfemi.Count < kolicina)
             {
-                _loggerServis.EvidentirajDogadjaj(TipEvidencije.ERROR, "Nema dostupnih (nespakovanih) parfema ovog tipa");
-                return false;
-            }
-            if (dostupniParfemi.Count() < kolicina)
-            {
-                _loggerServis.EvidentirajDogadjaj(TipEvidencije.ERROR, "Nema dovoljno dostupnih parfema za pakovanje");
+                _loggerServis.EvidentirajDogadjaj(TipEvidencije.ERROR, "Nije moguce obezbediti trazenu kolicinu parfema");
                 return false;
             }
 
-            foreach (var parfem in dostupniParfemi.Take(kolicina))
+            var zaPakovanje = parfemi.Take(kolicina).ToList();
+            Ambalaza ambalaza = new()
             {
-                _ambalazaRepozitorijum.Dodaj(new Ambalaza
-                {
-                    Id = Guid.NewGuid(),
-                    StatusPosiljke = StatusPosiljke.SPAKOVANA,
-                    IDParfemaLista = [parfem.Id]
-                });
+                Id = Guid.NewGuid(),
+                StatusPosiljke = StatusPosiljke.SPAKOVANA,
+                IDParfemaLista = []
+            };
+
+            foreach (var parfem in zaPakovanje)
+            {
+                ambalaza.IDParfemaLista.Add(parfem.Id);
             }
 
+            _ambalazaRepozitorijum.Dodaj(ambalaza);
             return true;
         }
+
+        private List<Parfem> DohvatiIliProizvediParfeme(string vrstaParfema, int kolicina, int kolicinaUml)
+        {
+            var dostupniParfemi = _preradaServis.PreuzmiGotoveParfeme().ToList() ?? [];
+
+            if (dostupniParfemi.Count < kolicina)
+            {
+                _loggerServis.EvidentirajDogadjaj(TipEvidencije.ERROR, "Nema dovoljno parfema ovog tipa, zapocinjem preradu");
+                _preradaServis.ZapocniPreradu(vrstaParfema, kolicina, kolicinaUml);
+                dostupniParfemi = _preradaServis.PreuzmiGotoveParfeme().ToList() ?? [];
+            }
+
+            return dostupniParfemi;
+        }
+
     }
 }
