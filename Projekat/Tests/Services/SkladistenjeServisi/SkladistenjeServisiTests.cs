@@ -2,8 +2,10 @@
 using Domain.Konstante;
 using Domain.Modeli;
 using Domain.Repozitorijumi;
+using Domain.Servisi;
 using Moq;
 using NUnit.Framework;
+using Services.PakovanjeServisi;
 using Services.SkladistenjeServisi;
 
 namespace Tests.Services.SkladistenjeServisi
@@ -13,12 +15,14 @@ namespace Tests.Services.SkladistenjeServisi
     {
         private Mock<IAmbalazaRepozitorijum> _ambalazaRepoMock;
         private DistributivniCentarServis _servis;
+        private Mock<IPakovanjeServis> _pakovanjeServisMock;
 
         [SetUp]
         public void SetUp()
         {
             _ambalazaRepoMock = new Mock<IAmbalazaRepozitorijum>();
-            _servis = new DistributivniCentarServis(_ambalazaRepoMock.Object);
+            _pakovanjeServisMock = new Mock<IPakovanjeServis>();
+            _servis = new DistributivniCentarServis(_ambalazaRepoMock.Object, _pakovanjeServisMock.Object);
         }
 
         [Test]
@@ -48,7 +52,7 @@ namespace Tests.Services.SkladistenjeServisi
                              .Returns(ambalaze);
 
             // ACT
-            var rezultat = _servis.PosaljiAmbalaze();
+            var rezultat = _servis.PosaljiAmbalaze(4);
 
             // ASSERT
             Assert.That(rezultat.Count, Is.EqualTo(1));
@@ -74,7 +78,7 @@ namespace Tests.Services.SkladistenjeServisi
                              .Returns(ambalaze);
 
             // ACT
-            var rezultat = _servis.PosaljiAmbalaze();
+            var rezultat = _servis.PosaljiAmbalaze(Konstante.MaxAmbalazaDistributivnogCentra);
 
             // ASSERT
             Assert.That(rezultat.Count, Is.EqualTo(Konstante.MaxAmbalazaDistributivnogCentra));
@@ -94,7 +98,7 @@ namespace Tests.Services.SkladistenjeServisi
                              .Returns(new List<Ambalaza> { ambalaza });
 
             // ACT
-            var rezultat = _servis.PosaljiAmbalaze();
+            var rezultat = _servis.PosaljiAmbalaze(2);
 
             // ASSERT
             Assert.That(ambalaza.StatusPosiljke, Is.EqualTo(StatusPosiljke.POSLATA));

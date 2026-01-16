@@ -7,11 +7,13 @@ namespace Services.PakovanjeServisi
 {
     public class PakovanjeServis(IAmbalazaRepozitorijum ambalazaRepozitorijum,
         IParfemRepozitorijum parfemRepozitorijum,
-        ILoggerServis loggerServis) : IPakovanjeServis
+        ILoggerServis loggerServis,
+        IPreradaServis preradaServis) : IPakovanjeServis
     {
         private readonly IAmbalazaRepozitorijum _ambalazaRepozitorijum = ambalazaRepozitorijum;
         private readonly IParfemRepozitorijum _parfemRepozitorijum = parfemRepozitorijum;
         private readonly ILoggerServis _loggerServis = loggerServis;
+        private readonly IPreradaServis _preradaServis = preradaServis;
 
         public bool PosaljiAmbalazuUSkladiste(Guid id)
         {
@@ -23,7 +25,7 @@ namespace Services.PakovanjeServisi
                 _loggerServis.EvidentirajDogadjaj(TipEvidencije.ERROR, "Nema spakovanih ambalaza");
                 return false;
             }
-            if(ambalaza.IdSkladista == id)
+            if (ambalaza.IdSkladista == id)
             {
                 _loggerServis.EvidentirajDogadjaj(TipEvidencije.ERROR, $"Ambalaza {ambalaza.Id} se vec nalazi u skladistu");
                 return false;
@@ -36,17 +38,14 @@ namespace Services.PakovanjeServisi
 
         public bool SpakujParfeme(TipParfema tip, int kolicina)
         {
-            var dostupniParfemi = _parfemRepozitorijum
-                .PronadjiPoTipu(tip)
-                .Where(p => !_ambalazaRepozitorijum.ParfemJeVecSpakovan(p.Id))
-                .ToList();
+            var dostupniParfemi = _preradaServis.PreuzmiGotoveParfeme();
 
-            if (dostupniParfemi.Count == 0)
+            if (!dostupniParfemi.Any() || dostupniParfemi is null)
             {
                 _loggerServis.EvidentirajDogadjaj(TipEvidencije.ERROR, "Nema dostupnih (nespakovanih) parfema ovog tipa");
                 return false;
             }
-            if (dostupniParfemi.Count < kolicina)
+            if (dostupniParfemi.Count() < kolicina)
             {
                 _loggerServis.EvidentirajDogadjaj(TipEvidencije.ERROR, "Nema dovoljno dostupnih parfema za pakovanje");
                 return false;

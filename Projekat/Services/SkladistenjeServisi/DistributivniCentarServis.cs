@@ -6,22 +6,34 @@ using Domain.Servisi;
 
 namespace Services.SkladistenjeServisi
 {
-    public class DistributivniCentarServis(IAmbalazaRepozitorijum ambalazaRepozitorijum) : ISkladistenjeServis
+    public class DistributivniCentarServis(IAmbalazaRepozitorijum ambalazaRepozitorijum,
+        IPakovanjeServis pakovanjeServis) : ISkladistenjeServis
     {
         private readonly IAmbalazaRepozitorijum _ambalazaRepozitorijum = ambalazaRepozitorijum;
+        private readonly IPakovanjeServis _pakovanjeServis = pakovanjeServis;
 
         public List<Ambalaza> PosaljiAmbalaze(int kolicina)
         {
             int maxZaSlanje = Math.Min(kolicina, Konstante.MaxAmbalazaDistributivnogCentra);
 
             var dostupne = _ambalazaRepozitorijum.PronadjiSve()
-                .Where(a => a.IdSkladista == Konstante.IdMagacinskogCentra &&
+                .Where(a => a.IdSkladista == Konstante.IdDistributivnogCentra &&
                             a.StatusPosiljke == StatusPosiljke.SPAKOVANA)
                 .Take(maxZaSlanje)
                 .ToList();
 
             if (dostupne.Count == 0)
-                return new List<Ambalaza>();
+            {
+                _pakovanjeServis.PosaljiAmbalazuUSkladiste(Konstante.IdDistributivnogCentra);
+
+                dostupne = _ambalazaRepozitorijum.PronadjiSve()
+                    .Where(a => a.IdSkladista == Konstante.IdMagacinskogCentra &&
+                                a.StatusPosiljke == StatusPosiljke.SPAKOVANA)
+                    .Take(maxZaSlanje)
+                    .ToList();
+            }
+            if (dostupne.Count == 0)
+                return [];
 
             foreach (var amb in dostupne)
             {

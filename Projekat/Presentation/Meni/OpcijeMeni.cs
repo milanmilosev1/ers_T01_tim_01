@@ -85,6 +85,7 @@ namespace Presentation.Meni
 
             Console.WriteLine(Parfem.Header());
             PrikaziListu(parfemi, p => p.ToString());
+            
         }
 
         private void PokreniProdaju()

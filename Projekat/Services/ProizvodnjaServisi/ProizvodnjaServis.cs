@@ -45,8 +45,10 @@ namespace Services.ProizvodnjaServisi
 
             if (biljka is null) return false;
 
+            biljka.StanjeBiljke = Domain.Enumeracije.StanjeBiljke.UBRANA;
+
             _loggerServis.EvidentirajDogadjaj(Domain.Enumeracije.TipEvidencije.INFO, "Biljka uspesno ubrana");
-            return _biljkaRepozitorijum.Ukloni(biljka);
+            return _biljkaRepozitorijum.Izmeni(biljka);
         }
         public ICollection<Biljka> PregledStanjaBiljaka()
         {

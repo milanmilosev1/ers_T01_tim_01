@@ -7,33 +7,22 @@ using Domain.Servisi;
 
 namespace Services.ProdajaServisi
 {
-    public class ProdajaServis : IProdajaServis
+    public class ProdajaServis(
+        IParfemRepozitorijum repoParfema,
+        ILoggerServis logger,
+        IProdajaValidacija validator,
+        IIzvlacenjeParfema extractor,
+        IUkupnaCena cena,
+        IFiskalniRacunRepozitorijum repoRacuna,
+        IFiskalniRacunFactory factory) : IProdajaServis
     {
-        private readonly IParfemRepozitorijum _repoParfema;
-        private readonly ILoggerServis _logger;
-        private readonly IProdajaValidacija _validator;
-        private readonly IIzvlacenjeParfema _extractor;
-        private readonly IUkupnaCena _cena;
-        private readonly IFiskalniRacunRepozitorijum _repoRacuna;
-        private readonly IFiskalniRacunFactory _factory;
-
-        public ProdajaServis(
-            IParfemRepozitorijum repoParfema,
-            ILoggerServis logger,
-            IProdajaValidacija validator,
-            IIzvlacenjeParfema extractor,
-            IUkupnaCena cena,
-            IFiskalniRacunRepozitorijum repoRacuna,
-            IFiskalniRacunFactory factory)
-        {
-            _repoParfema = repoParfema;
-            _logger = logger;
-            _validator = validator;
-            _extractor = extractor;
-            _cena = cena;
-            _repoRacuna = repoRacuna;
-            _factory = factory;
-        }
+        private readonly IParfemRepozitorijum _repoParfema = repoParfema;
+        private readonly ILoggerServis _logger = logger;
+        private readonly IProdajaValidacija _validator = validator;
+        private readonly IIzvlacenjeParfema _extractor = extractor;
+        private readonly IUkupnaCena _cena = cena;
+        private readonly IFiskalniRacunRepozitorijum _repoRacuna = repoRacuna;
+        private readonly IFiskalniRacunFactory _factory = factory;
 
         public ICollection<Parfem> PrikaziKatalogParfema()
         {
@@ -59,27 +48,32 @@ namespace Services.ProdajaServisi
             if (!_validator.ValidirajProdaju(parfem, kolicina, out var poruka))
             {
                 _logger.EvidentirajDogadjaj(TipEvidencije.ERROR, poruka);
-                return null;
+                return new();
             }
 
             var parfemi = _extractor.IzvuciParfeme(parfemId, kolicina);
 
             if (parfemi.Count < kolicina)
             {
-                _logger.EvidentirajDogadjaj(TipEvidencije.ERROR,
-                    $"Nema dovoljno parfema (treba {kolicina}, dostupno {parfemi.Count})");
-                return null;
+                _logger.EvidentirajDogadjaj(
+                    TipEvidencije.WARNING,
+                    $"Traženo {kolicina}, isporučuje se {parfemi.Count} parfema."
+                );
             }
 
-            parfemi = parfemi.Take(kolicina).ToList();
+            int isporucenaKolicina = Math.Min(kolicina, parfemi.Count);
+            parfemi = parfemi.Take(isporucenaKolicina).ToList();
 
-            var racun = _factory.Kreiraj(parfemi, kolicina, tip, placanje);
+            var racun = _factory.Kreiraj(parfemi, isporucenaKolicina, tip, placanje);
 
-            racun.Iznos = _cena.IzracunajUkupnuCenu(parfem, kolicina);
+            racun.Iznos = _cena.IzracunajUkupnuCenu(parfem, isporucenaKolicina);
 
             _repoRacuna.Dodaj(racun);
 
-            _logger.EvidentirajDogadjaj(TipEvidencije.INFO, $"Kreiran fiskalni račun {racun.Id}");
+            _logger.EvidentirajDogadjaj(
+                TipEvidencije.INFO,
+                $"Kreiran fiskalni račun {racun.Id} za {isporucenaKolicina} parfema"
+            );
 
             return racun;
         }
