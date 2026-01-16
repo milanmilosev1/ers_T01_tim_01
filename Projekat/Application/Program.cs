@@ -51,7 +51,7 @@ namespace Loger_Bloger
             IProdajaValidacija prodajaValidacija = new ProdajaValidacija();
             IUkupnaCena ukupnaCena = new UkupnaCena();
             IProdajaValidacija validacija = new ProdajaValidacija();
-            IProdajaServis prodajaServis = new ProdajaServis(parfemRepozitorijum, loggerServis, validacija, izvlacenjeParfema, ukupnaCena, racunRepozitorijum, fiskalniRacunFactory);
+            IProdajaServis prodajaServis = new ProdajaServis(parfemRepozitorijum, loggerServis, validacija, izvlacenjeParfema, ukupnaCena, racunRepozitorijum, fiskalniRacunFactory, skladistenjeServis);
             IAutentifikacijaServis autentifikacijaServis = new AutentifikacijaServis(korisniciRepo);
 
             //Servisi

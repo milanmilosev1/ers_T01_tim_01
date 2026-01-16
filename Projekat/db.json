@@ -42,7 +42,7 @@
       "NazivAmbalaze": "naziv111",
       "AdresaPosiljaoca": "adresa123",
       "IdSkladista": "3e8b2a9f-5c6d-4f1a-9e2b-7d4a6c8f1b23",
-      "StatusPosiljke": 0,
+      "StatusPosiljke": 1,
       "IDParfemaLista": []
     }
   ],
@@ -58,31 +58,13 @@
   ],
   "Parfemi": [
     {
-      "Id": "9a1d7c4e-6c9f-4f42-8d7b-3f2c1a0e5b44",
-      "Naziv": "Lavender Essence",
-      "TipParfema": 0,
-      "NetoKolicina": 50,
-      "SerijskiBroj": "LV-2026-0001",
-      "IdBiljke": "f2c9b4c7-3d6a-4a2c-9e61-8b0c6f1e2a91",
-      "RokTrajanja": "2027-12-31"
-    },
-    {
-      "Id": "9a1d7c4e-6c9f-4f42-8d7b-3f2c1a0e5b44",
-      "Naziv": "Lavender Essence",
-      "TipParfema": 0,
-      "NetoKolicina": 50,
-      "SerijskiBroj": "LV-2026-0001",
-      "IdBiljke": "f2c9b4c7-3d6a-4a2c-9e61-8b0c6f1e2a91",
-      "RokTrajanja": "2027-12-31"
-    },
-    {
-      "Id": "9a1d7c4e-6c9f-4f42-8d7b-3f2c1a0e5b44",
-      "Naziv": "Lavender Essence",
-      "TipParfema": 0,
-      "NetoKolicina": 50,
-      "SerijskiBroj": "LV-2026-0001",
-      "IdBiljke": "f2c9b4c7-3d6a-4a2c-9e61-8b0c6f1e2a91",
-      "RokTrajanja": "2027-12-31"
+      "Id": "3f2b1c7a-9c44-4c6a-bb7f-6e9f2a4c8e31",
+      "Naziv": "Lavanda",
+      "TipParfema": 1,
+      "NetoKolicina": 150,
+      "SerijskiBroj": "PP-2025-3f2b1c7a-9c44-4c6a-bb7f-6e9f2a4c8e31",
+      "IdBiljke": "a1d4c6e2-5b8f-4f3a-9e12-7c9a4b6d2f01",
+      "RokTrajanja": "2029-06-30"
     }
   ],
   "Skladista": [

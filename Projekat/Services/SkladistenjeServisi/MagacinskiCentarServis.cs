@@ -3,7 +3,6 @@ using Domain.Konstante;
 using Domain.Modeli;
 using Domain.Repozitorijumi;
 using Domain.Servisi;
-using Services.PakovanjeServisi;
 
 namespace Services.SkladistenjeServisi
 {
