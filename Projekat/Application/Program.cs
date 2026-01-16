@@ -1,16 +1,20 @@
-﻿using Domain.Modeli;
-using Domain.Servisi;
-using Domain.Repozitorijumi;
-using Domain.BazaPodataka;
-using Database.BazaPodataka;
+﻿using Database.BazaPodataka;
 using Database.Repozitorijumi;
-using Services.AutenftikacioniServisi;
+using Domain.BazaPodataka;
+using Domain.Factory;
+using Domain.Helperi;
+using Domain.Modeli;
+using Domain.PomocneMetode.Prodaja;
+using Domain.Repozitorijumi;
+using Domain.Servisi;
 using Presentation.Authentifikacija;
 using Presentation.Meni;
-using Services.ProizvodnjaServisi;
+using Services.AutenftikacioniServisi;
+using Services.FiskalniRacunFactory;
 using Services.LoggerServisi;
-using Services.SkladistenjeServisi;
 using Services.ProdajaServisi;
+using Services.ProizvodnjaServisi;
+using Services.SkladistenjeServisi;
 
 namespace Loger_Bloger
 {
@@ -28,11 +32,21 @@ namespace Loger_Bloger
             IFiskalniRacunRepozitorijum racunRepozitorijum = new FiskalniRacunRepozitorijum(bazaPodataka);
             IAmbalazaRepozitorijum ambalazaRepozitorijum = new AmbalazaRepozitorijum(bazaPodataka);
             
-            //Servisi
             ILoggerServis loggerServis = new FileLoggerServis();
+
+            //Factory
+            IFiskalniRacunFactory fiskalniRacunFactory = new FiskalniRacunFactory();
+
+            //Helperi
             ISkladistenjeServis skladistenjeServis = new DistributivniCentarServis(ambalazaRepozitorijum);
+            IIzvlacenjeParfema izvlacenjeParfema = new IzvlacenjeParfema(skladistenjeServis, loggerServis);
+            IProdajaValidacija prodajaValidacija = new ProdajaValidacija();
+            IUkupnaCena ukupnaCena = new UkupnaCena();
+            IProdajaValidacija validacija = new ProdajaValidacija();
+
+            //Servisi
             IProizvodnjaServis proizvodnjaServis = new ProizvodnjaServis(biljkaRepozitorijum, loggerServis);
-            IProdajaServis prodajaServis = new ProdajaServis(parfemRepozitorijum, loggerServis, racunRepozitorijum, skladistenjeServis);
+            IProdajaServis prodajaServis = new ProdajaServis(parfemRepozitorijum, loggerServis, validacija, izvlacenjeParfema, ukupnaCena, racunRepozitorijum, fiskalniRacunFactory);
             IAutentifikacijaServis autentifikacijaServis = new AutentifikacijaServis(korisniciRepo);
             
             AutentifikacioniMeni authMeni = new(autentifikacijaServis);

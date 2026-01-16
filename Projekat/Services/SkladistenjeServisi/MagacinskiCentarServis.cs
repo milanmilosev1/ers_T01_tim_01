@@ -10,23 +10,26 @@ namespace Services.SkladistenjeServisi
     {
         private readonly IAmbalazaRepozitorijum _ambalazaRepozitorijum = ambalazaRepozitorijum;
 
-        public List<Ambalaza> PosaljiAmbalaze()
+        public List<Ambalaza> PosaljiAmbalaze(int brojZahtjevanihAmbalaza)
         {
-            var ambalaze = _ambalazaRepozitorijum.PronadjiSve()
-                .Where(a => a.IdSkladista == Konstante.IdDistributivnogCentra
-                   && a.StatusPosiljke == StatusPosiljke.SPAKOVANA)
+            var dostupne = _ambalazaRepozitorijum.PronadjiSve()
+                .Where(a => a.IdSkladista == Konstante.IdMagacinskogCentra &&
+                            a.StatusPosiljke == StatusPosiljke.SPAKOVANA)
                 .Take(Konstante.MaxAmbalazaMagacinskogCentra)
                 .ToList();
 
-            foreach (var ambalaza in ambalaze)
+            if (dostupne.Count == 0)
+                return new List<Ambalaza>();
+
+            foreach (var amb in dostupne)
             {
-                ambalaza.StatusPosiljke = StatusPosiljke.POSLATA;
-                _ambalazaRepozitorijum.Izmeni(ambalaza);
+                amb.StatusPosiljke = StatusPosiljke.POSLATA;
+                _ambalazaRepozitorijum.Izmeni(amb);
             }
 
             Thread.Sleep(Konstante.MagacinskiCentarCooldown);
 
-            return ambalaze;
+            return dostupne;
         }
     }
 }
