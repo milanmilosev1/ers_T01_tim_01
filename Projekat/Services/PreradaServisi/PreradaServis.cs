@@ -20,17 +20,13 @@ namespace Services.PreradaServisi
         public ICollection<Parfem> ZapocniPreradu(string vrstaParfema, int brojBocica, int netoKolicina)
         {
             ValidirajUnos(vrstaParfema, brojBocica, netoKolicina);
-
             int potrebneBiljke = IzracunajPotrebanBrojBiljaka(brojBocica, netoKolicina);
-
             var biljke = PronadjiUbraneBiljke(potrebneBiljke);
-
             BalansirajJacinuUlja(biljke);
-
+            
             var parfemi = KreirajParfeme(biljke, vrstaParfema, brojBocica, netoKolicina);
-
+            
             SacuvajParfeme(parfemi);
-
             return parfemi;
         }
 

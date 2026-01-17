@@ -17,7 +17,6 @@ using Services.PreradaServisi;
 using Services.ProdajaServisi;
 using Services.ProizvodnjaServisi;
 using Services.SkladistenjeServisi;
-using System.Net;
 
 namespace Loger_Bloger
 {
@@ -46,12 +45,10 @@ namespace Loger_Bloger
             IProizvodnjaServis proizvodnjaServis = new ProizvodnjaServis(biljkaRepozitorijum, loggerServis);
             IPreradaServis preradaServis = new PreradaServis(biljkaRepozitorijum, parfemRepozitorijum, proizvodnjaServis, loggerServis);
             IPakovanjeServis pakovanjeServis = new PakovanjeServis(ambalazaRepozitorijum, parfemRepozitorijum, loggerServis, preradaServis);
-            ISkladistenjeServis skladistenjeServis = new DistributivniCentarServis(ambalazaRepozitorijum, pakovanjeServis);
-            IIzvlacenjeParfema izvlacenjeParfema = new IzvlacenjeParfema(skladistenjeServis, loggerServis);
+            ISkladistenjeServis skladistenjeServis;
             IProdajaValidacija prodajaValidacija = new ProdajaValidacija();
             IUkupnaCena ukupnaCena = new UkupnaCena();
             IProdajaValidacija validacija = new ProdajaValidacija();
-            IProdajaServis prodajaServis = new ProdajaServis(parfemRepozitorijum, loggerServis, validacija, izvlacenjeParfema, ukupnaCena, racunRepozitorijum, fiskalniRacunFactory, skladistenjeServis);
             IAutentifikacijaServis autentifikacijaServis = new AutentifikacijaServis(korisniciRepo);
 
             //Servisi
@@ -96,7 +93,20 @@ namespace Loger_Bloger
                 $"\nDobrodošli {prijavljenKorisnik.ImePrezime} ({prijavljenKorisnik.Uloga})"
             );
 
-            OpcijeMeni meni = new(proizvodnjaServis, prodajaServis);
+            if (prijavljenKorisnik.Uloga == Domain.Enumeracije.TipKorisnika.MenadzerProdaje)
+            {
+                skladistenjeServis = new DistributivniCentarServis(ambalazaRepozitorijum, pakovanjeServis);
+            }
+            else
+            {
+                skladistenjeServis = new MagacinskiCentarServis(ambalazaRepozitorijum, pakovanjeServis);
+            }
+
+            IIzvlacenjeParfema izvlacenjeParfema = new IzvlacenjeParfema(skladistenjeServis, loggerServis);
+            IProdajaServis prodajaServis = new ProdajaServis(parfemRepozitorijum, loggerServis, validacija, izvlacenjeParfema, ukupnaCena, racunRepozitorijum, fiskalniRacunFactory, skladistenjeServis, biljkaRepozitorijum);
+
+
+            OpcijeMeni meni = new(proizvodnjaServis, prodajaServis, prijavljenKorisnik);
             meni.PrikaziMeni();
         }
     }

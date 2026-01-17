@@ -1,6 +1,5 @@
 ﻿using Domain.Enumeracije;
 using Domain.Factory;
-using Domain.Helperi;
 using Domain.Konstante;
 using Domain.Modeli;
 using Domain.PomocneMetode.Prodaja;
@@ -9,7 +8,6 @@ using Domain.Servisi;
 using Moq;
 using NUnit.Framework;
 using Services.ProdajaServisi;
-using System.Runtime.InteropServices;
 
 namespace Tests.Services.ProdajaServisi
 {
@@ -47,7 +45,8 @@ namespace Tests.Services.ProdajaServisi
                 _izvlacenjeParfema.Object,
                 _ukupnaCena.Object,
                 _racunRepoMock.Object,
-                _fiskalniRacunFactory.Object
+                _fiskalniRacunFactory.Object,
+                _skladistenjeMock.Object
             );
         }
 
@@ -95,7 +94,6 @@ namespace Tests.Services.ProdajaServisi
             .Returns((List<Guid> p, int k, TipProdaje t, NacinPlacanja n) =>
                 new FiskalniRacun { IdParfema = p, KolicinaParfema = k });
 
-
             var servis = new ProdajaServis(
                 parfemRepoMock.Object,
                 loggerMock.Object,
@@ -103,7 +101,8 @@ namespace Tests.Services.ProdajaServisi
                 izvlacenje.Object,
                 ukupnaCena.Object,
                 racunRepoMock.Object,
-                racunFactory.Object
+                racunFactory.Object,
+                skladistenjeMock.Object
             );
 
             // ACT
@@ -202,7 +201,8 @@ namespace Tests.Services.ProdajaServisi
                 izvlacenje.Object,
                 ukupnaCena.Object,
                 racunRepoMock.Object,
-                racunFactory.Object
+                racunFactory.Object,
+                skladistenjeMock.Object
             );
 
             // ACT
