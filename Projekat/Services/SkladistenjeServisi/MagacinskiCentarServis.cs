@@ -12,27 +12,25 @@ namespace Services.SkladistenjeServisi
         private readonly IAmbalazaRepozitorijum _ambalazaRepozitorijum = ambalazaRepozitorijum;
         private readonly IPakovanjeServis _pakovanjeServis = pakovanjeServis;
 
-        public List<Ambalaza> PosaljiAmbalaze(int brojZahtjevanihAmbalaza)
+        public List<Ambalaza> PosaljiAmbalaze(string vrstaParfema, int kolicina, int kolicinaUml)
         {
             var dostupne = _ambalazaRepozitorijum.PronadjiSve()
-                .Where(a => a.IdSkladista == Konstante.IdMagacinskogCentra &&
-                            a.StatusPosiljke == StatusPosiljke.SPAKOVANA)
+                .Where(a => a.IdSkladista == Konstante.IdMagacinskogCentra && a.StatusPosiljke == StatusPosiljke.SPAKOVANA)
                 .Take(Konstante.MaxAmbalazaMagacinskogCentra)
-                .ToList();
+                .ToList() ?? [];
 
             if (dostupne.Count == 0)
             {
-                _pakovanjeServis.PosaljiAmbalazuUSkladiste(Konstante.IdMagacinskogCentra);
+                _pakovanjeServis.PosaljiAmbalazuUSkladiste(Konstante.IdMagacinskogCentra, vrstaParfema, kolicina, kolicinaUml);
 
                 dostupne = _ambalazaRepozitorijum.PronadjiSve()
-                    .Where(a => a.IdSkladista == Konstante.IdDistributivnogCentra &&
-                                a.StatusPosiljke == StatusPosiljke.SPAKOVANA)
+                    .Where(a => a.IdSkladista == Konstante.IdDistributivnogCentra && a.StatusPosiljke == StatusPosiljke.SPAKOVANA)
                     .Take(1)
                     .ToList();
             }
 
             if (dostupne.Count == 0)
-                return new List<Ambalaza>();
+                return [];
 
             foreach (var amb in dostupne)
             {

@@ -9,13 +9,13 @@ namespace Domain.Helperi
         private readonly ISkladistenjeServis _skladiste = skladiste;
         private readonly ILoggerServis _logger = logger;
 
-        public List<Guid> IzvuciParfeme(Guid parfemId, int kolicina)
+        public List<Guid> IzvuciParfeme(Guid parfemId, string vrstaParfema, int kolicina, int kolicinaUml)
         {
-            List<Guid> prikupljeni = new();
+            List<Guid> prikupljeni = [];
 
             while (prikupljeni.Count < kolicina)
             {
-                var ambalaze = _skladiste.PosaljiAmbalaze(1);
+                var ambalaze = _skladiste.PosaljiAmbalaze(vrstaParfema, kolicina, kolicinaUml);
 
                 if (ambalaze.Count == 0)
                 {
@@ -25,9 +25,7 @@ namespace Domain.Helperi
 
                 foreach (var amb in ambalaze)
                 {
-                    prikupljeni.AddRange(
-                        amb.IDParfemaLista.Where(id => id == parfemId)
-                    );
+                    prikupljeni.AddRange(amb.IDParfemaLista.Where(id => id == parfemId));
                 }
             }
 

@@ -15,7 +15,7 @@ namespace Services.PakovanjeServisi
         private readonly ILoggerServis _loggerServis = loggerServis;
         private readonly IPreradaServis _preradaServis = preradaServis;
 
-        public bool PosaljiAmbalazuUSkladiste(Guid id)
+        public bool PosaljiAmbalazuUSkladiste(Guid id, string vrstaParfema, int kolicina, int kolicinaUml)
         {
             var ambalaza = _ambalazaRepozitorijum.PronadjiSve()
                 .FirstOrDefault(x => x.StatusPosiljke == StatusPosiljke.SPAKOVANA);
@@ -23,12 +23,7 @@ namespace Services.PakovanjeServisi
             if (ambalaza is null)
             {
                 _loggerServis.EvidentirajDogadjaj(TipEvidencije.ERROR, "Nema spakovanih ambalaza");
-                return false;
-            }
-            if (ambalaza.IdSkladista == id)
-            {
-                _loggerServis.EvidentirajDogadjaj(TipEvidencije.ERROR, $"Ambalaza {ambalaza.Id} se vec nalazi u skladistu");
-                return false;
+                ambalaza = SpakujParfeme(vrstaParfema, kolicina, kolicinaUml);
             }
 
             ambalaza.StatusPosiljke = StatusPosiljke.POSLATA;
@@ -36,15 +31,9 @@ namespace Services.PakovanjeServisi
             return true;
         }
 
-        public bool SpakujParfeme(string vrstaParfema, int kolicina, int kolicinaUml)
+        public Ambalaza SpakujParfeme(string vrstaParfema, int kolicina, int kolicinaUml)
         {
             var parfemi = DohvatiIliProizvediParfeme(vrstaParfema, kolicina, kolicinaUml);
-
-            if (parfemi.Count < kolicina)
-            {
-                _loggerServis.EvidentirajDogadjaj(TipEvidencije.ERROR, "Nije moguce obezbediti trazenu kolicinu parfema");
-                return false;
-            }
 
             var zaPakovanje = parfemi.Take(kolicina).ToList();
             Ambalaza ambalaza = new()
@@ -60,7 +49,7 @@ namespace Services.PakovanjeServisi
             }
 
             _ambalazaRepozitorijum.Dodaj(ambalaza);
-            return true;
+            return ambalaza;
         }
 
         private List<Parfem> DohvatiIliProizvediParfeme(string vrstaParfema, int kolicina, int kolicinaUml)
@@ -76,6 +65,5 @@ namespace Services.PakovanjeServisi
 
             return dostupniParfemi;
         }
-
     }
 }

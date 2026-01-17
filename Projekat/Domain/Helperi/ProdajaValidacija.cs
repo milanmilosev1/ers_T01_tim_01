@@ -7,7 +7,7 @@ namespace Domain.Helperi
     {
         public bool ValidirajProdaju(Parfem? parfem, int kolicina, out string poruka)
         {
-            if (parfem == null)
+            if (parfem is null)
             {
                 poruka = "Parfem ne postoji.";
                 return false;

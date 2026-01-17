@@ -1,15 +1,16 @@
-﻿using System.Threading.Channels;
-using Domain.Modeli;
+﻿using Domain.Modeli;
 using Domain.Servisi;
 
 namespace Presentation.Meni
 {
     public class OpcijeMeni(IProizvodnjaServis proizvodnjaServis,
-        IProdajaServis prodajaServis)
+        IProdajaServis prodajaServis,
+        Korisnik korisnik)
     {
         private readonly IProizvodnjaServis _proizvodnjaServis = proizvodnjaServis;
         private readonly IProdajaServis _prodajaServis = prodajaServis;
-
+        private readonly Korisnik _korisnik = korisnik;
+        
         private static int UcitajOpciju(int min, int max)
         {
             while (true)
@@ -32,15 +33,6 @@ namespace Presentation.Meni
             }
         }
 
-        private static void PrikaziListu<T>(IEnumerable<T> lista, Func<T, string> format)
-        {
-            int i = 1;
-            foreach (var item in lista)
-            {
-                Console.WriteLine($"{i++}. {format(item)}");
-            }
-        }
-
         public void PrikaziMeni()
         {
             while (true)
@@ -48,9 +40,14 @@ namespace Presentation.Meni
                 Console.WriteLine("\n================ MENI ================");
                 Console.WriteLine("1. Pregled kataloga parfema");
                 Console.WriteLine("2. Pregled trenutnog stanja biljaka");
-                Console.WriteLine("3. Odjava");
 
-                int opcija = UcitajOpciju(1, 4);
+                if(_korisnik.Uloga == Domain.Enumeracije.TipKorisnika.MenadzerProdaje)
+                {
+                    Console.WriteLine("3. Pregled svih racuna");
+                }
+                Console.WriteLine("0. Odjava");
+
+                int opcija = UcitajOpciju(0, 3);
 
                 switch (opcija)
                 {
@@ -63,9 +60,30 @@ namespace Presentation.Meni
                         break;
 
                     case 3:
+                        if(_korisnik.Uloga != Domain.Enumeracije.TipKorisnika.MenadzerProdaje)
+                        {
+                            Console.WriteLine("Pogresan unos");
+                            break;
+                        }
+                        PrikaziSveFiskalneRacune();
+                        break;
+
+                    case 0:
                         Console.WriteLine("Odjavili ste se.");
                         return;                
                 }
+            }
+        }
+
+        private void PrikaziSveFiskalneRacune()
+        {
+            var racuni = _prodajaServis.PrikazSvihRacuna();
+
+            Console.WriteLine($"Broj racuna: {racuni.Count}");
+
+            foreach (var item in racuni)
+            {
+                Console.WriteLine(item);
             }
         }
 
@@ -78,6 +96,7 @@ namespace Presentation.Meni
                 Console.WriteLine("Nema parfema za prikaz.");
                 return;
             }
+
 
             Console.WriteLine(Parfem.Header());
 
@@ -102,12 +121,7 @@ namespace Presentation.Meni
 
             var fiskalniRacun = PokreniProdaju(parfem, kolicina);
 
-            var racuni = _prodajaServis.PrikazSvihRacuna();
-
-            foreach (var item in racuni)
-            {
-                Console.WriteLine(item.Id);
-            }
+            Console.WriteLine(fiskalniRacun);
 
         }
 

@@ -1,10 +1,10 @@
-﻿using Domain.Enumeracije;
+﻿using Domain.Modeli;
 
 namespace Domain.Servisi
 {
     public interface IPakovanjeServis
     { 
-        bool SpakujParfeme(string vrstaParfema, int kolicina, int kolicinaUml);
-        bool PosaljiAmbalazuUSkladiste(Guid id);
+        Ambalaza SpakujParfeme(string vrstaParfema, int kolicina, int kolicinaUml);
+        bool PosaljiAmbalazuUSkladiste(Guid id, string vrstaParfema, int kolicina, int kolicinaUml);
     }
 }
