@@ -28,6 +28,7 @@ namespace Services.PakovanjeServisi
 
             ambalaza.StatusPosiljke = StatusPosiljke.POSLATA;
             ambalaza.IdSkladista = id;
+            //ambalazarep.azurirarjamb
             return true;
         }
 

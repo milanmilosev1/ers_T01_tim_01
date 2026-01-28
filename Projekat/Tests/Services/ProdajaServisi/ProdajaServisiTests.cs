@@ -14,7 +14,7 @@ namespace Tests.Services.ProdajaServisi
     [TestFixture]
     public class ProdajaServisTests
     {
-        private Mock<IParfemRepozitorijum> _parfemRepoMock;
+        private Mock<IParfemRepozitorijum> _parfemRepoMock ;    //=null!
         private Mock<ILoggerServis> _loggerMock;
         private Mock<IFiskalniRacunRepozitorijum> _racunRepoMock;
         private Mock<ISkladistenjeServis> _skladistenjeMock;

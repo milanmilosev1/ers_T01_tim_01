@@ -35,7 +35,7 @@ namespace Services.PreradaServisi
             return _parfemRepo.PronadjiSve();
         }
 
-        private void ValidirajUnos(string vrstaParfema, int brojBocica, int netoKolicina)
+        private void ValidirajUnos(string vrstaParfema, int brojBocica, int netoKolicina)   //helper
         {
             if (string.IsNullOrWhiteSpace(vrstaParfema))
                 _loggerServis.EvidentirajDogadjaj(TipEvidencije.ERROR, "Morate uneti vrstu parfema");
@@ -47,7 +47,7 @@ namespace Services.PreradaServisi
                 _loggerServis.EvidentirajDogadjaj(TipEvidencije.ERROR, "Kolicina mora biti veca od 0");
         }
 
-        private int IzracunajPotrebanBrojBiljaka(int brojBocica, int netoKolicina)
+        private int IzracunajPotrebanBrojBiljaka(int brojBocica, int netoKolicina)  //helper
         {
             return brojBocica * netoKolicina / 50;
         }
@@ -82,7 +82,7 @@ namespace Services.PreradaServisi
             return ubrano.Take(potrebne).ToList() ?? [];
         }
 
-        private void BalansirajJacinuUlja(List<Biljka> biljke)
+        private void BalansirajJacinuUlja(List<Biljka> biljke)  //bool public
         {
             foreach (var biljka in biljke)
             {

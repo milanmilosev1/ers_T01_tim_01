@@ -31,8 +31,8 @@ namespace Database.Repozitorijumi
             pronadjena.IdSkladista = izmenjenaAmbalaza.IdSkladista;
             pronadjena.StatusPosiljke = izmenjenaAmbalaza.StatusPosiljke;
             pronadjena.IDParfemaLista = izmenjenaAmbalaza.IDParfemaLista;
-            _bazaPodataka.SacuvajPromene();
-            return true;
+            _bazaPodataka.SacuvajPromene();// return sacuvaj promene
+            return true;    //
         }
 
         public bool Ukloni(Ambalaza ambalaza)

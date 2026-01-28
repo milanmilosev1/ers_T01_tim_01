@@ -261,3 +261,78 @@
 [INFO]: 17.01.2026 19:47 - Parfem uspesno kreiran
 [INFO]: 17.01.2026 19:47 - Parfem uspesno kreiran
 [INFO]: 17.01.2026 19:47 - Kreiran fiskalni račun bbd07e36-3b66-4163-8488-285783097c46 za 0 parfema
+[INFO]: 18.01.2026 11:53 - Katalog parfema uspešno prikazan.
+[ERROR]: 18.01.2026 11:53 - Nema spakovanih ambalaza
+[ERROR]: 18.01.2026 11:53 - Nema dovoljno parfema ovog tipa, zapocinjem preradu
+[INFO]: 18.01.2026 11:53 - Biljka ID: cdf252ae-aefc-4aa8-bd79-1090cc5eb97c, Naziv Lavanda uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: b0ebaf3e-4b63-407e-8afc-fb4d3a3e4a33, Naziv Majčina dušica uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 04ef5d64-2e75-44a2-866a-bbf62d130608, Naziv Lavanda uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 1cd27de8-4205-4647-b741-761e23f31699, Naziv Neven uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 1f307bb0-25a6-4162-986c-43d784bb6158, Naziv Lavanda uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 0b7ffa07-490c-4255-b46d-af3a736a3a94, Naziv Žalfija uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 603d7d2e-285f-497e-90a7-6b683cfe8252, Naziv Lavanda uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 038f1955-e7b0-4242-b97e-4800d77ab0a2, Naziv Kantarion uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: a5b3bd81-5128-4445-a993-c768581a9250, Naziv Žalfija uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 0d3ff198-c71b-42a4-a51d-59eeea7a9ee8, Naziv Matičnjak uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: e2d4be60-fe19-44ac-a0bb-402f95e9d45a, Naziv Ruzmarin uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: ca39545b-261c-4888-8d22-c9dbf552057c, Naziv Matičnjak uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 5a421cb7-4f47-4cdb-a750-16d1431ddedf, Naziv Žalfija uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: f793706f-4cdc-4c50-b0da-bddff848b496, Naziv Majčina dušica uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 024fc776-7d05-4f5d-ad3f-b208b7f18ceb, Naziv Kamilica uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: f29f6b6a-ef51-4e44-beec-60ab14f75b64, Naziv Neven uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: fc510053-f8a1-4309-9d2c-30aa044ba2b3, Naziv Nana uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: b1df1e5c-4fd2-4446-9b7c-782b7e03a44e, Naziv Bosiljak uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 1eb1af8f-aecd-4eaf-881b-b9b1f77057ca, Naziv Neven uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 1c41313a-ed4b-4b2a-8c26-798fb0c3c39d, Naziv Matičnjak uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 3f1fa2f7-ebae-4a89-b7ca-6ddd4b0bae21, Naziv Nana uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: f6fe98f3-047a-46b7-8111-286775a2730a, Naziv Bosiljak uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: e68fae1e-d342-4295-844a-e3b7dfa5e156, Naziv Kamilica uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: efbaa6a9-3e5d-4fb9-a1ed-5e8447e56eb5, Naziv Kamilica uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 1cfb8b16-c53f-491c-b626-e6562dc68381, Naziv Kamilica uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 3c6d7f61-272e-481b-8cd0-b72891cf2dcf, Naziv Žalfija uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 6b4242b7-873d-4be3-9c53-cf40d960d227, Naziv Ruzmarin uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 17e44eb1-91e3-4034-806c-92060f4fe89a, Naziv Nana uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 98b9cadf-1fc7-4bd2-a9d8-47f5389cb86a, Naziv Bosiljak uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: aaf3701c-2421-4fec-b30d-9383ad399413, Naziv Nana uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: eb8a4ab5-e7c4-4085-bba3-6b3e9ad7b3ab, Naziv Matičnjak uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: b79b05dc-db85-4a8e-b4a9-2a0efed9fcab, Naziv Majčina dušica uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 80a7fbf9-afda-442b-af5e-b9c5b4330055, Naziv Lavanda uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 898ce723-6c5e-4285-8a3d-58f1c817842c, Naziv Majčina dušica uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: b6c43cb6-52f2-4f0f-a942-9508fb17f7fe, Naziv Ruzmarin uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 496b0404-cc77-46da-8aea-9600896ca512, Naziv Lavanda uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 4ec34303-88dc-4691-8c19-0aad5b73d351, Naziv Ruzmarin uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 3c519db1-faf4-4791-a9b8-936efd845277, Naziv Majčina dušica uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 313d270b-b981-40a1-90d0-9b535c13f02b, Naziv Žalfija uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 301e56a1-80ed-4aea-9582-61736096063f, Naziv Kantarion uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 879f42b2-1b9c-4b20-8281-427602de9608, Naziv Lavanda uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 73ebc29c-5ca8-48d6-961a-28d35072674a, Naziv Majčina dušica uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 34aa9d39-632a-4830-b74d-5dc0175b0b08, Naziv Kantarion uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 7eff7020-bcbc-4a3a-97d2-6543ce1e3515, Naziv Neven uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 3f0e2fbd-69dc-4698-9c94-d754e317b442, Naziv Bosiljak uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: a552ef71-047c-41da-ae23-e715a833202e, Naziv Lavanda uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: f5799369-e75c-4f45-9236-af2a64708f0c, Naziv Kamilica uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 825d9705-fa56-4528-9212-db28e0a24b97, Naziv Nana uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 2814a0cc-a0a8-4a02-bf07-9a6a8353414c, Naziv Žalfija uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 5ff7b62e-f043-4394-b49d-6938fe60fd8c, Naziv Neven uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 055a41d6-44fa-43dc-8472-e822235c0cfa, Naziv Nana uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 0fd03f9a-d448-40c2-ad05-1d14e54e370c, Naziv Kantarion uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 0b38635a-c7c5-4d32-8f6c-ab6a9f88eed8, Naziv Neven uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 2e482b67-c070-44b9-88ed-cb8921a79a46, Naziv Neven uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 1ab0c8b9-965c-47e1-83b2-683d854dd04e, Naziv Žalfija uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: c57fb459-b4e5-4bcb-97c2-531c45ca1c91, Naziv Nana uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 8ef67f78-c060-4d38-8605-cb15488d5a68, Naziv Žalfija uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: e96b614f-ad0f-4761-bb26-4843f7c8ddf3, Naziv Neven uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: efd42a34-c42d-4e59-b76c-d5d0304d0824, Naziv Lavanda uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: b9d21095-ace8-4830-9c84-88f105819e1d, Naziv Bosiljak uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 7b463a62-1fb8-429b-99b9-62960d13d2e7, Naziv Matičnjak uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 4c9a1241-84ce-429d-95a5-2e143fb772bb, Naziv Kamilica uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 0389114d-041b-410a-969c-039c91f3da36, Naziv Kamilica uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: d8b61d9b-10da-412a-946e-1e1a103ff235, Naziv Bosiljak uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 93c221fc-2d08-42d5-9de5-e194a27d1482, Naziv Ruzmarin uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 327fff4b-b14d-4962-8348-7451c8b4d429, Naziv Kamilica uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 94b68b31-44eb-4ee8-8222-029372b1175d, Naziv Neven uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 47a88fc6-aa4f-4118-a6d0-f4f8f6494013, Naziv Neven uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: ba94d59f-eb8a-4c8f-b66c-e910004b6e45, Naziv Matičnjak uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 9e2ef774-1839-4e2f-9efb-6ca8dde2eb73, Naziv Nana uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: 433da250-e677-43cb-880e-4e1338004d42, Naziv Majčina dušica uspesno posadjena
+[INFO]: 18.01.2026 11:53 - Biljka ID: abf2d85b-67ea-4f5a-9a60-48a212868476, Naziv Lavanda uspesno posadjena
