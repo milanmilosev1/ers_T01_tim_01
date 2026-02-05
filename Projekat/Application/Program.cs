@@ -44,7 +44,7 @@ namespace Loger_Bloger
             //Helperi
             IProizvodnjaServis proizvodnjaServis = new ProizvodnjaServis(biljkaRepozitorijum, loggerServis);
             IPreradaServis preradaServis = new PreradaServis(biljkaRepozitorijum, parfemRepozitorijum, proizvodnjaServis, loggerServis);
-            IPakovanjeServis pakovanjeServis = new PakovanjeServis(ambalazaRepozitorijum, parfemRepozitorijum, loggerServis, preradaServis);
+            IPakovanjeServis pakovanjeServis = new PakovanjeServis(ambalazaRepozitorijum, loggerServis, preradaServis);
             ISkladistenjeServis skladistenjeServis;
             IProdajaValidacija prodajaValidacija = new ProdajaValidacija();
             IUkupnaCena ukupnaCena = new UkupnaCena();

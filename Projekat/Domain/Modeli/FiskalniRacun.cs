@@ -10,6 +10,7 @@ namespace Domain.Modeli
         public ICollection<Guid> IdParfema { get; set; } = [];
         public int KolicinaParfema { get; set; }
         public float Iznos { get; set; }
+        public DateTime CreatedAt { get; set; } = DateTime.Now;
 
         public override string ToString()
         {

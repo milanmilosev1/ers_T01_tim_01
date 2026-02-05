@@ -14,8 +14,7 @@ namespace Database.Repozitorijumi
                 return false;
             }
             _bazaPodataka.Tabele.Skladista.Add(skladiste);
-            _bazaPodataka.SacuvajPromene();
-            return true;
+            return _bazaPodataka.SacuvajPromene();
         }
 
         public bool Izmeni(Skladiste izmenjenoSkladiste)
@@ -28,8 +27,7 @@ namespace Database.Repozitorijumi
             pronadjeno.Naziv = izmenjenoSkladiste.Naziv;
             pronadjeno.Lokacija = izmenjenoSkladiste.Lokacija;
             pronadjeno.MaksimalniBroj = izmenjenoSkladiste.MaksimalniBroj;
-            _bazaPodataka.SacuvajPromene();
-            return true;
+            return _bazaPodataka.SacuvajPromene();
         }
         public bool Ukloni(Skladiste skladiste)
         {
@@ -38,8 +36,7 @@ namespace Database.Repozitorijumi
                 return false;
             }
             _bazaPodataka.Tabele.Skladista.Remove(skladiste);
-            _bazaPodataka.SacuvajPromene();
-            return true;
+            return _bazaPodataka.SacuvajPromene();
         }
 
         public Skladiste? PronadjiPoId(Guid id)

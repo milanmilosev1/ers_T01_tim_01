@@ -14,8 +14,7 @@ namespace Database.Repozitorijumi
                 return false;
             }
             _bazaPodataka.Tabele.FiskalniRacuni.Add(fiskalniRacun);
-            _bazaPodataka.SacuvajPromene();
-            return true;
+            return _bazaPodataka.SacuvajPromene();
         }
 
         public bool Izmeni(FiskalniRacun izmenjenFiskalniRacun)
@@ -30,8 +29,7 @@ namespace Database.Repozitorijumi
             pronadjen.IdParfema = izmenjenFiskalniRacun.IdParfema;
             pronadjen.KolicinaParfema = izmenjenFiskalniRacun.KolicinaParfema;
             pronadjen.Iznos = izmenjenFiskalniRacun.Iznos;
-            _bazaPodataka.SacuvajPromene();
-            return true;
+            return _bazaPodataka.SacuvajPromene();
         }
         
         public bool Ukloni(FiskalniRacun fiskalniRacun)
@@ -41,8 +39,7 @@ namespace Database.Repozitorijumi
                 return false;
             }
             _bazaPodataka.Tabele.FiskalniRacuni.Remove(fiskalniRacun);
-            _bazaPodataka.SacuvajPromene();
-            return true;
+            return _bazaPodataka.SacuvajPromene();
         }
 
         public FiskalniRacun? PronadjiPoId(Guid id)

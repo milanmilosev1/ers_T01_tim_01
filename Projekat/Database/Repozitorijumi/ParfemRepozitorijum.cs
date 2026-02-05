@@ -16,8 +16,7 @@ namespace Database.Repozitorijumi
                 return false;
             }
             _bazaPodataka.Tabele.Parfemi.Add(parfem);
-            _bazaPodataka.SacuvajPromene();
-            return true;
+            return _bazaPodataka.SacuvajPromene();
         }
 
         public bool Izmeni(Parfem izmenjenParfem)
@@ -33,8 +32,7 @@ namespace Database.Repozitorijumi
             postojeci.SerijskiBroj = izmenjenParfem.SerijskiBroj;
             postojeci.IdBiljke = izmenjenParfem.IdBiljke;
             postojeci.RokTrajanja = izmenjenParfem.RokTrajanja;
-            _bazaPodataka.SacuvajPromene();
-            return true; 
+            return _bazaPodataka.SacuvajPromene();
         }
         public bool Ukloni(Parfem parfem)
         {
@@ -43,8 +41,7 @@ namespace Database.Repozitorijumi
                 return false;
             }
             _bazaPodataka.Tabele.Parfemi.Remove(parfem);
-            _bazaPodataka.SacuvajPromene();
-            return true;
+            return _bazaPodataka.SacuvajPromene();
         }
 
         public Parfem? PronadjiPoId(Guid id)
