@@ -6,12 +6,10 @@ using Domain.Servisi;
 namespace Services.PakovanjeServisi
 {
     public class PakovanjeServis(IAmbalazaRepozitorijum ambalazaRepozitorijum,
-        IParfemRepozitorijum parfemRepozitorijum,
         ILoggerServis loggerServis,
         IPreradaServis preradaServis) : IPakovanjeServis
     {
         private readonly IAmbalazaRepozitorijum _ambalazaRepozitorijum = ambalazaRepozitorijum;
-        private readonly IParfemRepozitorijum _parfemRepozitorijum = parfemRepozitorijum;
         private readonly ILoggerServis _loggerServis = loggerServis;
         private readonly IPreradaServis _preradaServis = preradaServis;
 
@@ -28,8 +26,7 @@ namespace Services.PakovanjeServisi
 
             ambalaza.StatusPosiljke = StatusPosiljke.POSLATA;
             ambalaza.IdSkladista = id;
-            //ambalazarep.azurirarjamb
-            return true;
+            return _ambalazaRepozitorijum.Izmeni(ambalaza);
         }
 
         public Ambalaza SpakujParfeme(string vrstaParfema, int kolicina, int kolicinaUml)
@@ -46,9 +43,11 @@ namespace Services.PakovanjeServisi
 
             foreach (var parfem in zaPakovanje)
             {
+                _loggerServis.EvidentirajDogadjaj(TipEvidencije.INFO, $"Pakujem {zaPakovanje.Count} parfema");
                 ambalaza.IDParfemaLista.Add(parfem.Id);
             }
 
+            _loggerServis.EvidentirajDogadjaj(TipEvidencije.INFO, $"Spakovao {ambalaza.IDParfemaLista.Count} parfema");
             _ambalazaRepozitorijum.Dodaj(ambalaza);
             return ambalaza;
         }

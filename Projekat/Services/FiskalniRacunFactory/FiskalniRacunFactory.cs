@@ -15,7 +15,8 @@ namespace Services.FiskalniRacunFactory
                 KolicinaParfema = kolicina,
                 TipProdaje = tip,
                 NacinPlacanja = placanje,
-                Iznos = 0
+                Iznos = 0,
+                CreatedAt = DateTime.Now,
             };
         }
     }

@@ -12,16 +12,16 @@ namespace Services.AutenftikacioniServisi
         {
 
             if (string.IsNullOrWhiteSpace(korisnickoIme) || string.IsNullOrWhiteSpace(lozinka))
-                return (false, null);
+                return (false, new());
 
             Korisnik korisnik =
                 _korisnikRepozitorijum.PronadjiKorisnikaPoKorisnickomImenu(korisnickoIme);
 
             if (korisnik.KorisnickoIme == string.Empty)
-                return (false, null);
+                return (false, new());
 
             if (korisnik.Lozinka != lozinka)
-                return (false, null);
+                return (false, new());
 
             return (true, korisnik);
         }

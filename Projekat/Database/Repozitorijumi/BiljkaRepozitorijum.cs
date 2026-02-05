@@ -15,8 +15,7 @@ namespace Database.Repozitorijumi
                 return false;
             }
             _bazaPodataka.Tabele.Biljke.Add(biljka);
-            _bazaPodataka.SacuvajPromene();
-            return true;
+            return _bazaPodataka.SacuvajPromene();
         }
 
         public bool Izmeni(Biljka izmenjenaBiljka)
@@ -32,7 +31,7 @@ namespace Database.Repozitorijumi
             postojeca.ZemljaOriginalnogPorekla = izmenjenaBiljka.ZemljaOriginalnogPorekla;
             postojeca.StanjeBiljke = izmenjenaBiljka.StanjeBiljke;
             _bazaPodataka.SacuvajPromene();
-            return true;
+            return _bazaPodataka.SacuvajPromene();
         }
 
         public bool Ukloni(Biljka biljka)
@@ -45,8 +44,7 @@ namespace Database.Repozitorijumi
             }
 
             _bazaPodataka.Tabele.Biljke.Remove(postojeca);
-            _bazaPodataka.SacuvajPromene();
-            return true;
+            return _bazaPodataka.SacuvajPromene();
         }
 
         public Biljka? PronadjiPoId(Guid id)

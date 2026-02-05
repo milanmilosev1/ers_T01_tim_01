@@ -336,3 +336,64 @@
 [INFO]: 18.01.2026 11:53 - Biljka ID: 9e2ef774-1839-4e2f-9efb-6ca8dde2eb73, Naziv Nana uspesno posadjena
 [INFO]: 18.01.2026 11:53 - Biljka ID: 433da250-e677-43cb-880e-4e1338004d42, Naziv Majčina dušica uspesno posadjena
 [INFO]: 18.01.2026 11:53 - Biljka ID: abf2d85b-67ea-4f5a-9a60-48a212868476, Naziv Lavanda uspesno posadjena
+[INFO]: 05.02.2026 10:42 - Katalog parfema uspešno prikazan.
+[ERROR]: 05.02.2026 10:42 - Nema spakovanih ambalaza
+[WARNING]: 05.02.2026 10:42 - Nema više ambalaža.
+[INFO]: 05.02.2026 10:42 - Traženo 1, poziva se slanje ambalaze
+[ERROR]: 05.02.2026 10:42 - Nema spakovanih ambalaza
+[INFO]: 05.02.2026 10:42 - Kreiran fiskalni račun a6f05a6e-fe28-4b40-9f61-803278330c3a za 0 parfema
+[INFO]: 05.02.2026 10:42 - Katalog parfema uspešno prikazan.
+[ERROR]: 05.02.2026 10:42 - Nema spakovanih ambalaza
+[WARNING]: 05.02.2026 10:42 - Nema više ambalaža.
+[INFO]: 05.02.2026 10:42 - Traženo 1, poziva se slanje ambalaze
+[ERROR]: 05.02.2026 10:42 - Nema spakovanih ambalaza
+[INFO]: 05.02.2026 10:42 - Kreiran fiskalni račun f0f39a02-92cb-4239-ae6e-b43ad60369f4 za 0 parfema
+[INFO]: 05.02.2026 10:46 - Katalog parfema uspešno prikazan.
+[ERROR]: 05.02.2026 10:46 - Nema spakovanih ambalaza
+[ERROR]: 05.02.2026 10:46 - Nema dovoljno parfema ovog tipa, zapocinjem preradu
+[ERROR]: 05.02.2026 10:46 - Greska prilikom balansiranja jacine ulja! Biljka ID: dc02ca19-04fd-4aca-b186-68789894e069
+[ERROR]: 05.02.2026 10:46 - Greska prilikom balansiranja jacine ulja! Biljka ID: d249dd36-7965-4a5d-80dc-a7bcd8bb4269
+[ERROR]: 05.02.2026 10:46 - Greska prilikom balansiranja jacine ulja! Biljka ID: c81c3903-d395-4338-bf3f-dc40607c1414
+[ERROR]: 05.02.2026 10:46 - Greska prilikom balansiranja jacine ulja! Biljka ID: 776e0146-ba72-431f-a5ff-455c0f5b4ee5
+[ERROR]: 05.02.2026 10:46 - Greska prilikom balansiranja jacine ulja! Biljka ID: d89d0623-31cc-464a-b931-18c4ac1ae551
+[ERROR]: 05.02.2026 10:46 - Greska prilikom balansiranja jacine ulja! Biljka ID: c0e0be6b-7bfa-47dc-a4d1-d08ab07b1811
+[INFO]: 05.02.2026 10:46 - Parfem uspesno kreiran
+[INFO]: 05.02.2026 10:46 - Parfem uspesno kreiran
+[INFO]: 05.02.2026 10:46 - Pakujem 1 parfema
+[INFO]: 05.02.2026 10:46 - Spakovao 1 parfema
+[WARNING]: 05.02.2026 10:46 - Nema više ambalaža.
+[INFO]: 05.02.2026 10:46 - Traženo 2, poziva se slanje ambalaze
+[ERROR]: 05.02.2026 10:46 - Nema spakovanih ambalaza
+[ERROR]: 05.02.2026 10:46 - Nema dovoljno parfema ovog tipa, zapocinjem preradu
+[ERROR]: 05.02.2026 10:46 - Greska prilikom balansiranja jacine ulja! Biljka ID: c81c3903-d395-4338-bf3f-dc40607c1414
+[ERROR]: 05.02.2026 10:46 - Greska prilikom balansiranja jacine ulja! Biljka ID: 776e0146-ba72-431f-a5ff-455c0f5b4ee5
+[ERROR]: 05.02.2026 10:46 - Greska prilikom balansiranja jacine ulja! Biljka ID: d89d0623-31cc-464a-b931-18c4ac1ae551
+[ERROR]: 05.02.2026 10:46 - Greska prilikom balansiranja jacine ulja! Biljka ID: c0e0be6b-7bfa-47dc-a4d1-d08ab07b1811
+[ERROR]: 05.02.2026 10:46 - Greska prilikom balansiranja jacine ulja! Biljka ID: 2d8cbafa-75f7-4267-9685-fb7388e6f982
+[ERROR]: 05.02.2026 10:46 - Greska prilikom balansiranja jacine ulja! Biljka ID: 0f62bd28-8f7b-476c-8346-47210d488cdd
+[INFO]: 05.02.2026 10:46 - Parfem uspesno kreiran
+[INFO]: 05.02.2026 10:46 - Parfem uspesno kreiran
+[INFO]: 05.02.2026 10:46 - Pakujem 1 parfema
+[INFO]: 05.02.2026 10:46 - Spakovao 1 parfema
+[INFO]: 05.02.2026 10:46 - Kreiran fiskalni račun 00d076f4-16ec-41f2-a308-725b035ec8c1 za 0 parfema
+[INFO]: 05.02.2026 10:50 - Katalog parfema uspešno prikazan.
+[ERROR]: 05.02.2026 10:50 - Nema spakovanih ambalaza
+[INFO]: 05.02.2026 10:50 - Pakujem 1 parfema
+[INFO]: 05.02.2026 10:50 - Spakovao 1 parfema
+[WARNING]: 05.02.2026 10:50 - Nema više ambalaža.
+[INFO]: 05.02.2026 10:50 - Traženo 1, poziva se slanje ambalaze
+[ERROR]: 05.02.2026 10:50 - Nema spakovanih ambalaza
+[INFO]: 05.02.2026 10:50 - Pakujem 1 parfema
+[INFO]: 05.02.2026 10:50 - Spakovao 1 parfema
+[INFO]: 05.02.2026 10:50 - Kreiran fiskalni račun 5dfefed8-e9db-48fb-9c9b-35cd868bdbb0 za 0 parfema
+[INFO]: 05.02.2026 10:50 - Prikazano 1 fiskalnih računa.
+[INFO]: 05.02.2026 10:51 - Katalog parfema uspešno prikazan.
+[ERROR]: 05.02.2026 10:51 - Nema spakovanih ambalaza
+[INFO]: 05.02.2026 10:51 - Pakujem 1 parfema
+[INFO]: 05.02.2026 10:51 - Spakovao 1 parfema
+[WARNING]: 05.02.2026 10:51 - Nema više ambalaža.
+[INFO]: 05.02.2026 10:51 - Traženo 1, poziva se slanje ambalaze
+[ERROR]: 05.02.2026 10:51 - Nema spakovanih ambalaza
+[INFO]: 05.02.2026 10:51 - Pakujem 1 parfema
+[INFO]: 05.02.2026 10:51 - Spakovao 1 parfema
+[INFO]: 05.02.2026 10:51 - Kreiran fiskalni račun c982cff0-253d-442d-856d-705830960d86 za 0 parfema

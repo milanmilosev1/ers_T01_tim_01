@@ -7,7 +7,7 @@ namespace Services.LoggerServisi
 {
     public class FileLoggerServis : ILoggerServis
     {
-        private string _putanja = Konstante.LogFilePutanja;
+        private readonly string _putanja = Konstante.LogFilePutanja;
 
         public bool EvidentirajDogadjaj(TipEvidencije tip, string poruka)
         {
