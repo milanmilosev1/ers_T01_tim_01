@@ -12,6 +12,26 @@ namespace Domain.Modeli
         public string ZemljaOriginalnogPorekla { get; set; } = string.Empty;
         public StanjeBiljke StanjeBiljke { get; set; }
 
+        public Biljka()
+        {
+            Id = Guid.Empty;
+            OpstiNaziv = string.Empty;
+            JacinaUlja = 0;
+            LatinskiNaziv = string.Empty;
+            ZemljaOriginalnogPorekla = string.Empty;
+            StanjeBiljke = StanjeBiljke.UNDEFINED;
+        }
+
+        public Biljka(Guid id, string opstiNaziv, double jacinaUlja, string latinskiNaziv, string zemljaOriginalnogPorekla, StanjeBiljke stanjeBiljke)
+        {
+            Id = id;
+            OpstiNaziv = opstiNaziv;
+            JacinaUlja = jacinaUlja;
+            LatinskiNaziv = latinskiNaziv;
+            ZemljaOriginalnogPorekla = zemljaOriginalnogPorekla;
+            StanjeBiljke = stanjeBiljke;
+        }
+
         public static string Header()
         {
             return $@"| {"Opsti Naziv",-22} | {"Latinski naziv",-22} | {"Jacina ulja",-10} | {"Zemlja originalnog porekla",-22} | {"Stanje biljke",-12}" + 

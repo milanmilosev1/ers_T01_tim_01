@@ -25,6 +25,7 @@ namespace Loger_Bloger
         public static void Main()
         { 
             
+            ILoggerServis loggerServis = new FileLoggerServis();
 
             //Baza
             IBazaPodataka bazaPodataka = new JsonBazaPodataka();
@@ -32,26 +33,20 @@ namespace Loger_Bloger
             //Repozitorijumi
             IKorisniciRepozitorijum korisniciRepo = new KorisniciRepozitorijum(bazaPodataka);
             IBiljkaRepozitorijum biljkaRepozitorijum = new BiljkaRepozitorijum(bazaPodataka);
-            IParfemRepozitorijum parfemRepozitorijum = new ParfemRepozitorijum(bazaPodataka);
+            IParfemRepozitorijum parfemRepozitorijum = new ParfemRepozitorijum(bazaPodataka, loggerServis);
             IFiskalniRacunRepozitorijum racunRepozitorijum = new FiskalniRacunRepozitorijum(bazaPodataka);
             IAmbalazaRepozitorijum ambalazaRepozitorijum = new AmbalazaRepozitorijum(bazaPodataka);
-            
-            ILoggerServis loggerServis = new FileLoggerServis();
 
             //Factory
             IFiskalniRacunFactory fiskalniRacunFactory = new FiskalniRacunFactory();
 
-            //Helperi
+            //Servisi
             IProizvodnjaServis proizvodnjaServis = new ProizvodnjaServis(biljkaRepozitorijum, loggerServis);
             IPreradaServis preradaServis = new PreradaServis(biljkaRepozitorijum, parfemRepozitorijum, proizvodnjaServis, loggerServis);
             IPakovanjeServis pakovanjeServis = new PakovanjeServis(ambalazaRepozitorijum, loggerServis, preradaServis);
             ISkladistenjeServis skladistenjeServis;
-            IProdajaValidacija prodajaValidacija = new ProdajaValidacija();
-            IUkupnaCena ukupnaCena = new UkupnaCena();
-            IProdajaValidacija validacija = new ProdajaValidacija();
             IAutentifikacijaServis autentifikacijaServis = new AutentifikacijaServis(korisniciRepo);
 
-            //Servisi
             
             AutentifikacioniMeni authMeni = new(autentifikacijaServis);
             Korisnik prijavljenKorisnik = new();
@@ -102,8 +97,7 @@ namespace Loger_Bloger
                 skladistenjeServis = new MagacinskiCentarServis(ambalazaRepozitorijum, pakovanjeServis);
             }
 
-            IIzvlacenjeParfema izvlacenjeParfema = new IzvlacenjeParfema(skladistenjeServis, loggerServis);
-            IProdajaServis prodajaServis = new ProdajaServis(parfemRepozitorijum, loggerServis, validacija, izvlacenjeParfema, ukupnaCena, racunRepozitorijum, fiskalniRacunFactory, skladistenjeServis, biljkaRepozitorijum);
+            IProdajaServis prodajaServis = new ProdajaServis(parfemRepozitorijum, loggerServis, racunRepozitorijum, fiskalniRacunFactory, skladistenjeServis, biljkaRepozitorijum);
 
 
             OpcijeMeni meni = new(proizvodnjaServis, prodajaServis, prijavljenKorisnik);

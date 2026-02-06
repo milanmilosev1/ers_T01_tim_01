@@ -12,6 +12,18 @@ namespace Domain.Modeli
         public Guid IdBiljke { get; set; }
         public DateOnly RokTrajanja { get; set; }
 
+        public Parfem()
+        {
+            Id = Guid.Empty;
+            Naziv = string.Empty;
+            TipParfema = TipParfema.UNDEFINED;
+            NetoKolicina = 0;
+            SerijskiBroj = string.Empty;
+            IdBiljke = Guid.Empty;
+            RokTrajanja = new DateOnly();
+        }
+
+
         public static string Header()
         {
             return $@"   |  {"Naziv",-22} | {"Tip parfema",-12} | {"Neto kolicina",-20} | {"Serijski broj",-25} | {"Id biljke",-36} | {"Rok trajanja",-22} |" +

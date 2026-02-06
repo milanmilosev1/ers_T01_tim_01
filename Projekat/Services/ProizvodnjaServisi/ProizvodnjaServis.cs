@@ -26,7 +26,6 @@ namespace Services.ProizvodnjaServisi
             return true;
         }
 
-
         public bool PromeniJacinuUlja(Guid id, float procenat)
         {
             var biljka = _biljkaRepozitorijum.PronadjiPoId(id);
@@ -53,6 +52,7 @@ namespace Services.ProizvodnjaServisi
             _loggerServis.EvidentirajDogadjaj(Domain.Enumeracije.TipEvidencije.INFO, "Biljka uspesno ubrana");
             return _biljkaRepozitorijum.Izmeni(biljka);
         }
+
         public ICollection<Biljka> PregledStanjaBiljaka()
         {
             return _biljkaRepozitorijum.PronadjiSve();

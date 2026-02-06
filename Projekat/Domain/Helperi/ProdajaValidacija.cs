@@ -1,11 +1,10 @@
 ﻿using Domain.Modeli;
-using Domain.PomocneMetode.Prodaja;
 
 namespace Domain.Helperi
 {
-    public class ProdajaValidacija : IProdajaValidacija
+    public static class ProdajaValidacija
     {
-        public bool ValidirajProdaju(Parfem? parfem, int kolicina, out string poruka)
+        public static bool ValidirajProdaju(Parfem? parfem, int kolicina, out string poruka)
         {
             if (parfem is null)
             {

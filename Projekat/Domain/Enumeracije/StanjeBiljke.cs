@@ -4,6 +4,7 @@
     {
         POSADJENA,
         UBRANA,
-        PRERADJENA  
+        PRERADJENA,
+        UNDEFINED
     }
 }
