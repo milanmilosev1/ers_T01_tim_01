@@ -12,6 +12,27 @@ namespace Domain.Modeli
         public float Iznos { get; set; }
         public DateTime CreatedAt { get; set; } = DateTime.Now;
 
+        public FiskalniRacun()
+        {
+            Id = Guid.Empty;
+            TipProdaje = TipProdaje.UNDEFINED;
+            NacinPlacanja = NacinPlacanja.UNDEFINED;
+            KolicinaParfema = 0;
+            Iznos = 0;
+            CreatedAt = DateTime.Now;
+        }
+
+        public FiskalniRacun(Guid id, TipProdaje tipProdaje, NacinPlacanja nacinPlacanja, ICollection<Guid> idParfema, int kolicinaParfema, float iznos, DateTime createdAt)
+        {
+            Id = id;
+            TipProdaje = tipProdaje;
+            NacinPlacanja = nacinPlacanja;
+            IdParfema = idParfema;
+            KolicinaParfema = kolicinaParfema;
+            Iznos = iznos;
+            CreatedAt = createdAt;
+        }
+
         public override string ToString()
         {
             return "Tip prodaje: " + TipProdaje.ToString() +

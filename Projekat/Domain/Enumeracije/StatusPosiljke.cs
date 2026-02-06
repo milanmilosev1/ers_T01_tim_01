@@ -3,6 +3,7 @@
     public enum StatusPosiljke
     {
         SPAKOVANA,
-        POSLATA
+        POSLATA,
+        UNDEFINED
     }
 }

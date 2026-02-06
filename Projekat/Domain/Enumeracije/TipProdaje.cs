@@ -3,6 +3,7 @@
     public enum TipProdaje
     {
         MALOPRODAJA,
-        VELOPRODAJA
+        VELOPRODAJA,
+        UNDEFINED
     }
 }

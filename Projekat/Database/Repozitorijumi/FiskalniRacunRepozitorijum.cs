@@ -9,7 +9,7 @@ namespace Database.Repozitorijumi
         private readonly IBazaPodataka _bazaPodataka = bazaPodataka;
         public bool Dodaj(FiskalniRacun fiskalniRacun)
         {
-            if (PronadjiPoId(fiskalniRacun.Id) is null)
+            if (PronadjiPoId(fiskalniRacun.Id) is not null)
             {
                 return false;
             }

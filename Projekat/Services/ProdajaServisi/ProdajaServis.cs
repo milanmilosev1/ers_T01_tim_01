@@ -1,7 +1,7 @@
 ﻿using Domain.Enumeracije;
 using Domain.Factory;
+using Domain.Helperi;
 using Domain.Modeli;
-using Domain.PomocneMetode.Prodaja;
 using Domain.Repozitorijumi;
 using Domain.Servisi;
 
@@ -9,9 +9,6 @@ namespace Services.ProdajaServisi
 {
     public class ProdajaServis(IParfemRepozitorijum repoParfema,
         ILoggerServis logger,
-        IProdajaValidacija validator,
-        IIzvlacenjeParfema extractor,
-        IUkupnaCena cena,
         IFiskalniRacunRepozitorijum repoRacuna,
         IFiskalniRacunFactory factory,
         ISkladistenjeServis skladistenjeServis,
@@ -19,9 +16,6 @@ namespace Services.ProdajaServisi
     {
         private readonly IParfemRepozitorijum _repoParfema = repoParfema;
         private readonly ILoggerServis _logger = logger;
-        private readonly IProdajaValidacija _validator = validator;
-        private readonly IIzvlacenjeParfema _extractor = extractor;
-        private readonly IUkupnaCena _cena = cena;
         private readonly IFiskalniRacunRepozitorijum _repoRacuna = repoRacuna;
         private readonly IFiskalniRacunFactory _factory = factory;
         private readonly ISkladistenjeServis _skladistenjeServis = skladistenjeServis;
@@ -45,15 +39,21 @@ namespace Services.ProdajaServisi
         {
             var parfem = _repoParfema.PronadjiPoId(parfemId);
 
-            if (!_validator.ValidirajProdaju(parfem, kolicina, out var poruka))
+            if (!ProdajaValidacija.ValidirajProdaju(parfem!, kolicina, out var poruka))
             {
                 _logger.EvidentirajDogadjaj(TipEvidencije.ERROR, poruka);
                 return new();
             }
 
-            var biljka = _biljkaRepozitorijum.PronadjiPoId(parfem.IdBiljke);
+            var biljka = _biljkaRepozitorijum.PronadjiPoId(parfem!.IdBiljke);
+
+            if(biljka is null)
+            {
+                _logger.EvidentirajDogadjaj(TipEvidencije.ERROR, "Biljka ne postoji");
+                return new();
+            }
             
-            var parfemi = _extractor.IzvuciParfeme(parfemId, biljka.OpstiNaziv, kolicina, parfem.NetoKolicina);
+            var parfemi = IzvlacenjeParfema.IzvuciParfeme(parfemId, biljka.OpstiNaziv, kolicina, parfem.NetoKolicina, _skladistenjeServis);
 
             if (parfemi.Count < kolicina)
             {
@@ -65,7 +65,7 @@ namespace Services.ProdajaServisi
             parfemi = parfemi.Take(isporucenaKolicina).ToList();
 
             var racun = _factory.Kreiraj(parfemi, isporucenaKolicina, tip, placanje);
-            racun.Iznos = _cena.IzracunajUkupnuCenu(parfem, isporucenaKolicina);
+            racun.Iznos = UkupnaCena.IzracunajUkupnuCenu(parfem, isporucenaKolicina);
             _repoRacuna.Dodaj(racun);
             
             _logger.EvidentirajDogadjaj(TipEvidencije.INFO, $"Kreiran fiskalni račun {racun.Id} za {isporucenaKolicina} parfema");

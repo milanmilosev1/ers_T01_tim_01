@@ -3,6 +3,7 @@
     public enum TipParfema
     {
         PARFEM,
-        KOLONJSKA_VODA
+        KOLONJSKA_VODA,
+        UNDEFINED
     }
 }

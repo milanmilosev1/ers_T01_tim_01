@@ -2,21 +2,29 @@
 using Domain.Enumeracije;
 using Domain.Modeli;
 using Domain.Repozitorijumi;
+using Domain.Servisi;
 
 namespace Database.Repozitorijumi
 {
-    public class ParfemRepozitorijum(IBazaPodataka bazaPodataka) : IParfemRepozitorijum
+    public class ParfemRepozitorijum(IBazaPodataka bazaPodataka, ILoggerServis logger) : IParfemRepozitorijum
     {
         private readonly IBazaPodataka _bazaPodataka = bazaPodataka;
+        private readonly ILoggerServis _logger = logger;
 
         public bool Dodaj(Parfem parfem)
         {
-            if(PronadjiPoId(parfem.Id) is null)
+            if(PronadjiPoId(parfem.Id) is not null)
             {
+                _logger.EvidentirajDogadjaj(TipEvidencije.ERROR, "NIJE PRONADJEN PARFEM OVDE PUCA");
                 return false;
             }
             _bazaPodataka.Tabele.Parfemi.Add(parfem);
-            return _bazaPodataka.SacuvajPromene();
+            if (!_bazaPodataka.SacuvajPromene())
+            {
+                _logger.EvidentirajDogadjaj(TipEvidencije.ERROR, "BAZA JEBE");
+                return false;
+            }
+            return true;
         }
 
         public bool Izmeni(Parfem izmenjenParfem)

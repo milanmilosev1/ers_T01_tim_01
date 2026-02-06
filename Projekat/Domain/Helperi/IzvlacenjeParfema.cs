@@ -1,15 +1,12 @@
 ﻿using Domain.Enumeracije;
-using Domain.PomocneMetode.Prodaja;
 using Domain.Servisi;
 
 namespace Domain.Helperi
 {
-    public class IzvlacenjeParfema(ISkladistenjeServis skladiste, ILoggerServis logger) : IIzvlacenjeParfema
+    public static class IzvlacenjeParfema
     {
-        private readonly ISkladistenjeServis _skladiste = skladiste;
-        private readonly ILoggerServis _logger = logger;
-
-        public List<Guid> IzvuciParfeme(Guid parfemId, string vrstaParfema, int kolicina, int kolicinaUml)
+        
+        public static List<Guid> IzvuciParfeme(Guid parfemId, string vrstaParfema, int kolicina, int kolicinaUml, ISkladistenjeServis _skladiste)
         {
             List<Guid> prikupljeni = [];
 
@@ -19,7 +16,6 @@ namespace Domain.Helperi
 
                 if (ambalaze.Count == 0)
                 {
-                    _logger.EvidentirajDogadjaj(TipEvidencije.WARNING, "Nema više ambalaža.");
                     break;
                 }
 

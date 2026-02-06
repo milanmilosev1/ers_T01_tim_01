@@ -397,3 +397,437 @@
 [INFO]: 05.02.2026 10:51 - Pakujem 1 parfema
 [INFO]: 05.02.2026 10:51 - Spakovao 1 parfema
 [INFO]: 05.02.2026 10:51 - Kreiran fiskalni račun c982cff0-253d-442d-856d-705830960d86 za 0 parfema
+[INFO]: 06.02.2026 21:53 - Katalog parfema uspešno prikazan.
+[ERROR]: 06.02.2026 21:54 - Nema spakovanih ambalaza
+[ERROR]: 06.02.2026 21:54 - Nema dovoljno parfema ovog tipa, zapocinjem preradu
+[INFO]: 06.02.2026 21:54 - Biljka ID: 58f3d226-f2b9-4999-ad5e-b374525e085f, Naziv Neven uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 4641e50f-d89a-4fa7-a694-dd33426a6047, Naziv Matičnjak uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 5f872c2d-9e9b-4e8d-bcc9-4998d5184672, Naziv Nana uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 0028c9b3-8c6b-4cce-b6a7-0c6a4b84218e, Naziv Neven uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 5e37231c-1197-4a71-84dc-c51c8c91449f, Naziv Kamilica uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 6c695515-d5ad-46e7-9aa8-8ac8e5bba93d, Naziv Lavanda uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 38e40d5f-eff5-41a0-bb2c-0293dd4c4bbc, Naziv Kamilica uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: c9424a50-2fba-495d-93a0-b6dbf70af213, Naziv Majčina dušica uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: eca96482-285b-4fe3-9758-445e2cd110b6, Naziv Kamilica uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: fb223b7f-06ac-4b21-8edc-fe181c3b56a3, Naziv Kamilica uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: b7496342-a4d5-4508-87c5-ab784e9def5d, Naziv Matičnjak uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: b32d3277-30f7-4df3-8304-4cdf31522b5e, Naziv Nana uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 2f68fc9b-0937-4ebe-bc15-920be0febe2b, Naziv Majčina dušica uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 3f0ae209-51fc-4afe-8a12-3d045de44cb8, Naziv Matičnjak uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: ecf3eb7c-5e94-48bb-9527-146c863c616c, Naziv Kantarion uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 05245b6c-bfd5-4af9-abdd-8651bf5a129d, Naziv Majčina dušica uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 10e471e5-2335-44da-85c9-91713c5f8170, Naziv Matičnjak uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 18972afd-d981-47e6-874e-e52201b5b268, Naziv Neven uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 1c65e578-ccaa-4476-aaaf-80926f3a852c, Naziv Majčina dušica uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 5a94dd95-23a0-4479-a2af-0bcca0bd22b3, Naziv Nana uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: b8e48a1e-a104-49ae-ae18-4371e643d007, Naziv Ruzmarin uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 015db806-68d9-402d-9b39-27796d35b05c, Naziv Bosiljak uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: c660fd61-7460-4912-814b-66600bc5aaa8, Naziv Žalfija uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: aa9b17d5-9cd0-4d46-8209-ba1063e93af9, Naziv Kantarion uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 5d674dfe-099d-489f-b66a-6f75c9dc5566, Naziv Kamilica uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: b8089358-8fee-4c8f-929c-905fc741b76f, Naziv Žalfija uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: f35e5274-933a-4c19-b64f-4253950728a5, Naziv Žalfija uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 0ec1a28a-4a23-45d0-9f01-016a5af147a4, Naziv Nana uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 96c13c64-10a2-48f5-84d5-f51f6118cf12, Naziv Neven uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 3eb5db3b-0ade-42fd-bcdb-9c27c1196616, Naziv Bosiljak uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 11cfdc83-8cf7-4648-8917-c142faff21ca, Naziv Bosiljak uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: ca51424a-e696-475a-953c-30c89a4bde34, Naziv Lavanda uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 6df7cc2f-51a8-44b2-b4b7-11df39ee4931, Naziv Kantarion uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 66493b3e-9017-420e-810d-749094e3ebcf, Naziv Nana uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: a2c25f22-3a41-4b68-8559-a360cd462c8d, Naziv Neven uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: e48ef96b-7b01-49d9-805a-735aac987c50, Naziv Lavanda uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: fee49f03-d738-4ac9-a6da-8282a3e0b4fd, Naziv Ruzmarin uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 7ed32ed6-9ffd-4c55-8c40-311230a9a8bb, Naziv Nana uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: fd3a5c1a-a0c0-4ff2-bfa7-17665d6db32b, Naziv Majčina dušica uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 058af11e-4a76-43cf-9be1-cbd1c326e433, Naziv Matičnjak uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: af28bf67-93ba-4d78-842e-da6ec544a489, Naziv Neven uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 2d4745cc-fa0a-415f-bf66-6fb8179532a7, Naziv Kantarion uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 0d2b8c2c-fa9a-41c2-bceb-ad947a9c6cd1, Naziv Ruzmarin uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 2f4a3e11-30f4-4a14-b7ae-bf3f39845caa, Naziv Lavanda uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 92c89858-0d56-42dd-87f9-2073471bbc93, Naziv Bosiljak uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: d913e5e4-627d-42ab-86d5-b531e4b078cd, Naziv Kantarion uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 9099a508-6611-4d46-9493-542c8ee5b829, Naziv Ruzmarin uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: b9d2f8d5-a2ab-4480-9734-8f375828e644, Naziv Lavanda uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: daa59614-a109-4a4b-a3b9-e466ba0acd76, Naziv Žalfija uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 7584611a-827c-4d21-ae85-3c2f6c041fd2, Naziv Nana uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 59d634dc-dc5a-4eae-a48e-00913905f594, Naziv Lavanda uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 53014aa2-16bb-4fed-b0f3-8b4bcb5a8ca6, Naziv Bosiljak uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: b652bf7c-d36a-4afe-b1d9-3384fc5ec1d1, Naziv Bosiljak uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 5c6d1bae-60c3-4dce-938b-25e02c002478, Naziv Neven uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 72715ae4-4b12-43fa-b63b-6b5fbd121983, Naziv Majčina dušica uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 1837f6fc-017b-474d-a9e3-dc1da218db56, Naziv Ruzmarin uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 06d8fa02-a4eb-4e24-a6fb-6d853cba0136, Naziv Matičnjak uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 290548fb-8866-4d0b-b964-83c5cf1dc164, Naziv Lavanda uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: eaf4eb1e-54d0-4c80-9c8f-49c9da12e57f, Naziv Kantarion uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: afd9701d-fe7c-46c3-80b9-e4b002f4419e, Naziv Neven uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: b2c15db2-9f66-4b67-969c-04173a71936e, Naziv Neven uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Jacina ulja uspesno promenjena
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 4641e50f-d89a-4fa7-a694-dd33426a6047
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 5f872c2d-9e9b-4e8d-bcc9-4998d5184672
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 0028c9b3-8c6b-4cce-b6a7-0c6a4b84218e
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 5e37231c-1197-4a71-84dc-c51c8c91449f
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 6c695515-d5ad-46e7-9aa8-8ac8e5bba93d
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 38e40d5f-eff5-41a0-bb2c-0293dd4c4bbc
+[INFO]: 06.02.2026 21:54 - Jacina ulja uspesno promenjena
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: eca96482-285b-4fe3-9758-445e2cd110b6
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: fb223b7f-06ac-4b21-8edc-fe181c3b56a3
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: b7496342-a4d5-4508-87c5-ab784e9def5d
+[INFO]: 06.02.2026 21:54 - Jacina ulja uspesno promenjena
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 2f68fc9b-0937-4ebe-bc15-920be0febe2b
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 3f0ae209-51fc-4afe-8a12-3d045de44cb8
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: ecf3eb7c-5e94-48bb-9527-146c863c616c
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 05245b6c-bfd5-4af9-abdd-8651bf5a129d
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 10e471e5-2335-44da-85c9-91713c5f8170
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 18972afd-d981-47e6-874e-e52201b5b268
+[INFO]: 06.02.2026 21:54 - Jacina ulja uspesno promenjena
+[INFO]: 06.02.2026 21:54 - Jacina ulja uspesno promenjena
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: b8e48a1e-a104-49ae-ae18-4371e643d007
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 015db806-68d9-402d-9b39-27796d35b05c
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: c660fd61-7460-4912-814b-66600bc5aaa8
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: aa9b17d5-9cd0-4d46-8209-ba1063e93af9
+[INFO]: 06.02.2026 21:54 - Jacina ulja uspesno promenjena
+[INFO]: 06.02.2026 21:54 - Jacina ulja uspesno promenjena
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: f35e5274-933a-4c19-b64f-4253950728a5
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 0ec1a28a-4a23-45d0-9f01-016a5af147a4
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 96c13c64-10a2-48f5-84d5-f51f6118cf12
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 3eb5db3b-0ade-42fd-bcdb-9c27c1196616
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 11cfdc83-8cf7-4648-8917-c142faff21ca
+[INFO]: 06.02.2026 21:54 - Jacina ulja uspesno promenjena
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 6df7cc2f-51a8-44b2-b4b7-11df39ee4931
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 66493b3e-9017-420e-810d-749094e3ebcf
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: a2c25f22-3a41-4b68-8559-a360cd462c8d
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: e48ef96b-7b01-49d9-805a-735aac987c50
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: fee49f03-d738-4ac9-a6da-8282a3e0b4fd
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 7ed32ed6-9ffd-4c55-8c40-311230a9a8bb
+[INFO]: 06.02.2026 21:54 - Jacina ulja uspesno promenjena
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 058af11e-4a76-43cf-9be1-cbd1c326e433
+[INFO]: 06.02.2026 21:54 - Jacina ulja uspesno promenjena
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 2d4745cc-fa0a-415f-bf66-6fb8179532a7
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 0d2b8c2c-fa9a-41c2-bceb-ad947a9c6cd1
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 2f4a3e11-30f4-4a14-b7ae-bf3f39845caa
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 92c89858-0d56-42dd-87f9-2073471bbc93
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: d913e5e4-627d-42ab-86d5-b531e4b078cd
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 9099a508-6611-4d46-9493-542c8ee5b829
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: b9d2f8d5-a2ab-4480-9734-8f375828e644
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: daa59614-a109-4a4b-a3b9-e466ba0acd76
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 7584611a-827c-4d21-ae85-3c2f6c041fd2
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 59d634dc-dc5a-4eae-a48e-00913905f594
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 53014aa2-16bb-4fed-b0f3-8b4bcb5a8ca6
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: b652bf7c-d36a-4afe-b1d9-3384fc5ec1d1
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 5c6d1bae-60c3-4dce-938b-25e02c002478
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 72715ae4-4b12-43fa-b63b-6b5fbd121983
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 1837f6fc-017b-474d-a9e3-dc1da218db56
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 06d8fa02-a4eb-4e24-a6fb-6d853cba0136
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 290548fb-8866-4d0b-b964-83c5cf1dc164
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: eaf4eb1e-54d0-4c80-9c8f-49c9da12e57f
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: afd9701d-fe7c-46c3-80b9-e4b002f4419e
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Pakujem 1 parfema
+[INFO]: 06.02.2026 21:54 - Spakovao 1 parfema
+[WARNING]: 06.02.2026 21:54 - Nema više ambalaža.
+[INFO]: 06.02.2026 21:54 - Traženo 20, poziva se slanje ambalaze
+[ERROR]: 06.02.2026 21:54 - Nema spakovanih ambalaza
+[ERROR]: 06.02.2026 21:54 - Nema dovoljno parfema ovog tipa, zapocinjem preradu
+[INFO]: 06.02.2026 21:54 - Biljka ID: 2c347c7e-c200-4aa2-a0fd-45548d9df950, Naziv Bosiljak uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 9c0ebf25-c36d-413e-a39c-628e4dd697be, Naziv Žalfija uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: d2866f90-91c9-4bc7-9b64-0a0b665439b7, Naziv Kantarion uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 75c556de-976c-45fe-a975-49b66f4a96e6, Naziv Matičnjak uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 94ea9413-4062-405e-b763-45c4dd240cdc, Naziv Žalfija uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: bbb78dc6-e627-4e9a-af38-d6fe417aa596, Naziv Lavanda uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: eea3b339-4f0e-44e6-89ff-2c90bbae2026, Naziv Kantarion uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: c506a839-6efb-4ef6-8da1-ca8b033b3418, Naziv Ruzmarin uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: a3979851-cdda-4bee-ac94-72d417eadd6a, Naziv Kantarion uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 19534741-112f-40cb-a84a-25ce0f8f3aa3, Naziv Žalfija uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 182c67a8-434f-4e01-84f7-88a99c0863a6, Naziv Majčina dušica uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: d0f69fdc-8439-49c2-89eb-279baca14279, Naziv Neven uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 4117f735-e19c-459c-ae7e-f3c2eece03ee, Naziv Lavanda uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: d94ae667-e006-4c84-9248-d3061a903577, Naziv Nana uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 3b16756e-944c-4afb-b390-a9707240b23c, Naziv Žalfija uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 5d4da4f8-6345-4887-a256-7824c33daf77, Naziv Lavanda uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: ee812ede-7d03-4629-9f90-24ee607b0d6a, Naziv Žalfija uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 336397f1-6d7d-410b-8fca-90f277eb5817, Naziv Ruzmarin uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: e8b926a5-1d21-4c62-87c0-906b626ec824, Naziv Matičnjak uspesno posadjena
+[INFO]: 06.02.2026 21:54 - Biljka ID: 576c7dc3-f74b-4e50-a0d3-07e1856d7a6b, Naziv Kantarion uspesno posadjena
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: b8e48a1e-a104-49ae-ae18-4371e643d007
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 015db806-68d9-402d-9b39-27796d35b05c
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: c660fd61-7460-4912-814b-66600bc5aaa8
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: aa9b17d5-9cd0-4d46-8209-ba1063e93af9
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 5d674dfe-099d-489f-b66a-6f75c9dc5566
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: b8089358-8fee-4c8f-929c-905fc741b76f
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: f35e5274-933a-4c19-b64f-4253950728a5
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 0ec1a28a-4a23-45d0-9f01-016a5af147a4
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 96c13c64-10a2-48f5-84d5-f51f6118cf12
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 3eb5db3b-0ade-42fd-bcdb-9c27c1196616
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 11cfdc83-8cf7-4648-8917-c142faff21ca
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: ca51424a-e696-475a-953c-30c89a4bde34
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 6df7cc2f-51a8-44b2-b4b7-11df39ee4931
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 66493b3e-9017-420e-810d-749094e3ebcf
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: a2c25f22-3a41-4b68-8559-a360cd462c8d
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: e48ef96b-7b01-49d9-805a-735aac987c50
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: fee49f03-d738-4ac9-a6da-8282a3e0b4fd
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 7ed32ed6-9ffd-4c55-8c40-311230a9a8bb
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: fd3a5c1a-a0c0-4ff2-bfa7-17665d6db32b
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 058af11e-4a76-43cf-9be1-cbd1c326e433
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: af28bf67-93ba-4d78-842e-da6ec544a489
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 2d4745cc-fa0a-415f-bf66-6fb8179532a7
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 0d2b8c2c-fa9a-41c2-bceb-ad947a9c6cd1
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 2f4a3e11-30f4-4a14-b7ae-bf3f39845caa
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 92c89858-0d56-42dd-87f9-2073471bbc93
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: d913e5e4-627d-42ab-86d5-b531e4b078cd
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 9099a508-6611-4d46-9493-542c8ee5b829
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: b9d2f8d5-a2ab-4480-9734-8f375828e644
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: daa59614-a109-4a4b-a3b9-e466ba0acd76
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 7584611a-827c-4d21-ae85-3c2f6c041fd2
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 59d634dc-dc5a-4eae-a48e-00913905f594
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 53014aa2-16bb-4fed-b0f3-8b4bcb5a8ca6
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: b652bf7c-d36a-4afe-b1d9-3384fc5ec1d1
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 5c6d1bae-60c3-4dce-938b-25e02c002478
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 72715ae4-4b12-43fa-b63b-6b5fbd121983
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 1837f6fc-017b-474d-a9e3-dc1da218db56
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 06d8fa02-a4eb-4e24-a6fb-6d853cba0136
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 290548fb-8866-4d0b-b964-83c5cf1dc164
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: eaf4eb1e-54d0-4c80-9c8f-49c9da12e57f
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: afd9701d-fe7c-46c3-80b9-e4b002f4419e
+[INFO]: 06.02.2026 21:54 - Jacina ulja uspesno promenjena
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 2c347c7e-c200-4aa2-a0fd-45548d9df950
+[INFO]: 06.02.2026 21:54 - Jacina ulja uspesno promenjena
+[INFO]: 06.02.2026 21:54 - Jacina ulja uspesno promenjena
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 75c556de-976c-45fe-a975-49b66f4a96e6
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 94ea9413-4062-405e-b763-45c4dd240cdc
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: bbb78dc6-e627-4e9a-af38-d6fe417aa596
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: eea3b339-4f0e-44e6-89ff-2c90bbae2026
+[INFO]: 06.02.2026 21:54 - Jacina ulja uspesno promenjena
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: a3979851-cdda-4bee-ac94-72d417eadd6a
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 19534741-112f-40cb-a84a-25ce0f8f3aa3
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 182c67a8-434f-4e01-84f7-88a99c0863a6
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: d0f69fdc-8439-49c2-89eb-279baca14279
+[INFO]: 06.02.2026 21:54 - Jacina ulja uspesno promenjena
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: d94ae667-e006-4c84-9248-d3061a903577
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 3b16756e-944c-4afb-b390-a9707240b23c
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 5d4da4f8-6345-4887-a256-7824c33daf77
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: ee812ede-7d03-4629-9f90-24ee607b0d6a
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: 336397f1-6d7d-410b-8fca-90f277eb5817
+[ERROR]: 06.02.2026 21:54 - Greska prilikom balansiranja jacine ulja! Biljka ID: e8b926a5-1d21-4c62-87c0-906b626ec824
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 21:54 - Pakujem 1 parfema
+[INFO]: 06.02.2026 21:54 - Spakovao 1 parfema
+[INFO]: 06.02.2026 21:54 - Kreiran fiskalni račun cdf364c7-40da-4ed7-a0b1-9633ccc5e3bd za 0 parfema
+[INFO]: 06.02.2026 22:06 - Katalog parfema uspešno prikazan.
+[ERROR]: 06.02.2026 22:06 - Nema spakovanih ambalaza
+[ERROR]: 06.02.2026 22:06 - Nema dovoljno parfema ovog tipa, zapocinjem preradu
+[ERROR]: 06.02.2026 22:06 - Greska prilikom balansiranja jacine ulja! Biljka ID: af28bf67-93ba-4d78-842e-da6ec544a489
+[ERROR]: 06.02.2026 22:06 - Greska prilikom balansiranja jacine ulja! Biljka ID: 2d4745cc-fa0a-415f-bf66-6fb8179532a7
+[ERROR]: 06.02.2026 22:06 - Greska prilikom balansiranja jacine ulja! Biljka ID: 0d2b8c2c-fa9a-41c2-bceb-ad947a9c6cd1
+[ERROR]: 06.02.2026 22:06 - Greska prilikom balansiranja jacine ulja! Biljka ID: 2f4a3e11-30f4-4a14-b7ae-bf3f39845caa
+[ERROR]: 06.02.2026 22:06 - Greska prilikom balansiranja jacine ulja! Biljka ID: 92c89858-0d56-42dd-87f9-2073471bbc93
+[ERROR]: 06.02.2026 22:06 - Greska prilikom balansiranja jacine ulja! Biljka ID: d913e5e4-627d-42ab-86d5-b531e4b078cd
+[ERROR]: 06.02.2026 22:06 - Greska prilikom balansiranja jacine ulja! Biljka ID: 9099a508-6611-4d46-9493-542c8ee5b829
+[ERROR]: 06.02.2026 22:06 - Greska prilikom balansiranja jacine ulja! Biljka ID: b9d2f8d5-a2ab-4480-9734-8f375828e644
+[ERROR]: 06.02.2026 22:06 - Greska prilikom balansiranja jacine ulja! Biljka ID: daa59614-a109-4a4b-a3b9-e466ba0acd76
+[ERROR]: 06.02.2026 22:06 - Greska prilikom balansiranja jacine ulja! Biljka ID: 7584611a-827c-4d21-ae85-3c2f6c041fd2
+[ERROR]: 06.02.2026 22:06 - Greska prilikom balansiranja jacine ulja! Biljka ID: 59d634dc-dc5a-4eae-a48e-00913905f594
+[ERROR]: 06.02.2026 22:06 - Greska prilikom balansiranja jacine ulja! Biljka ID: 53014aa2-16bb-4fed-b0f3-8b4bcb5a8ca6
+[INFO]: 06.02.2026 22:06 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 22:06 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 22:06 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 22:06 - Parfem uspesno kreiran
+[ERROR]: 06.02.2026 22:06 - GRESKA!!
+[ERROR]: 06.02.2026 22:06 - GRESKA!!
+[ERROR]: 06.02.2026 22:06 - GRESKA!!
+[ERROR]: 06.02.2026 22:06 - GRESKA!!
+[INFO]: 06.02.2026 22:06 - Pakujem 1 parfema
+[INFO]: 06.02.2026 22:06 - Spakovao 1 parfema
+[WARNING]: 06.02.2026 22:06 - Nema više ambalaža.
+[INFO]: 06.02.2026 22:06 - Traženo 4, poziva se slanje ambalaze
+[ERROR]: 06.02.2026 22:06 - Nema spakovanih ambalaza
+[ERROR]: 06.02.2026 22:06 - Nema dovoljno parfema ovog tipa, zapocinjem preradu
+[ERROR]: 06.02.2026 22:06 - Greska prilikom balansiranja jacine ulja! Biljka ID: 92c89858-0d56-42dd-87f9-2073471bbc93
+[ERROR]: 06.02.2026 22:06 - Greska prilikom balansiranja jacine ulja! Biljka ID: d913e5e4-627d-42ab-86d5-b531e4b078cd
+[ERROR]: 06.02.2026 22:06 - Greska prilikom balansiranja jacine ulja! Biljka ID: 9099a508-6611-4d46-9493-542c8ee5b829
+[ERROR]: 06.02.2026 22:06 - Greska prilikom balansiranja jacine ulja! Biljka ID: b9d2f8d5-a2ab-4480-9734-8f375828e644
+[ERROR]: 06.02.2026 22:06 - Greska prilikom balansiranja jacine ulja! Biljka ID: daa59614-a109-4a4b-a3b9-e466ba0acd76
+[ERROR]: 06.02.2026 22:06 - Greska prilikom balansiranja jacine ulja! Biljka ID: 7584611a-827c-4d21-ae85-3c2f6c041fd2
+[ERROR]: 06.02.2026 22:06 - Greska prilikom balansiranja jacine ulja! Biljka ID: 59d634dc-dc5a-4eae-a48e-00913905f594
+[ERROR]: 06.02.2026 22:06 - Greska prilikom balansiranja jacine ulja! Biljka ID: 53014aa2-16bb-4fed-b0f3-8b4bcb5a8ca6
+[ERROR]: 06.02.2026 22:06 - Greska prilikom balansiranja jacine ulja! Biljka ID: b652bf7c-d36a-4afe-b1d9-3384fc5ec1d1
+[ERROR]: 06.02.2026 22:06 - Greska prilikom balansiranja jacine ulja! Biljka ID: 5c6d1bae-60c3-4dce-938b-25e02c002478
+[ERROR]: 06.02.2026 22:06 - Greska prilikom balansiranja jacine ulja! Biljka ID: 72715ae4-4b12-43fa-b63b-6b5fbd121983
+[ERROR]: 06.02.2026 22:06 - Greska prilikom balansiranja jacine ulja! Biljka ID: 1837f6fc-017b-474d-a9e3-dc1da218db56
+[INFO]: 06.02.2026 22:06 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 22:06 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 22:06 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 22:07 - Parfem uspesno kreiran
+[ERROR]: 06.02.2026 22:07 - GRESKA!!
+[ERROR]: 06.02.2026 22:07 - GRESKA!!
+[ERROR]: 06.02.2026 22:07 - GRESKA!!
+[ERROR]: 06.02.2026 22:07 - GRESKA!!
+[INFO]: 06.02.2026 22:07 - Pakujem 1 parfema
+[INFO]: 06.02.2026 22:07 - Spakovao 1 parfema
+[INFO]: 06.02.2026 22:07 - Kreiran fiskalni račun e244e931-5bab-4b0e-83a5-95117f921e89 za 0 parfema
+[INFO]: 06.02.2026 22:12 - Katalog parfema uspešno prikazan.
+[ERROR]: 06.02.2026 22:12 - Nema spakovanih ambalaza
+[ERROR]: 06.02.2026 22:12 - Nema dovoljno parfema ovog tipa, zapocinjem preradu
+[ERROR]: 06.02.2026 22:12 - Greska prilikom balansiranja jacine ulja! Biljka ID: daa59614-a109-4a4b-a3b9-e466ba0acd76
+[ERROR]: 06.02.2026 22:12 - Greska prilikom balansiranja jacine ulja! Biljka ID: 7584611a-827c-4d21-ae85-3c2f6c041fd2
+[ERROR]: 06.02.2026 22:12 - Greska prilikom balansiranja jacine ulja! Biljka ID: 59d634dc-dc5a-4eae-a48e-00913905f594
+[ERROR]: 06.02.2026 22:12 - Greska prilikom balansiranja jacine ulja! Biljka ID: 53014aa2-16bb-4fed-b0f3-8b4bcb5a8ca6
+[ERROR]: 06.02.2026 22:12 - Greska prilikom balansiranja jacine ulja! Biljka ID: b652bf7c-d36a-4afe-b1d9-3384fc5ec1d1
+[ERROR]: 06.02.2026 22:12 - Greska prilikom balansiranja jacine ulja! Biljka ID: 5c6d1bae-60c3-4dce-938b-25e02c002478
+[ERROR]: 06.02.2026 22:12 - Greska prilikom balansiranja jacine ulja! Biljka ID: 72715ae4-4b12-43fa-b63b-6b5fbd121983
+[ERROR]: 06.02.2026 22:12 - Greska prilikom balansiranja jacine ulja! Biljka ID: 1837f6fc-017b-474d-a9e3-dc1da218db56
+[ERROR]: 06.02.2026 22:12 - Greska prilikom balansiranja jacine ulja! Biljka ID: 06d8fa02-a4eb-4e24-a6fb-6d853cba0136
+[ERROR]: 06.02.2026 22:12 - Greska prilikom balansiranja jacine ulja! Biljka ID: 290548fb-8866-4d0b-b964-83c5cf1dc164
+[ERROR]: 06.02.2026 22:12 - Greska prilikom balansiranja jacine ulja! Biljka ID: eaf4eb1e-54d0-4c80-9c8f-49c9da12e57f
+[ERROR]: 06.02.2026 22:12 - Greska prilikom balansiranja jacine ulja! Biljka ID: afd9701d-fe7c-46c3-80b9-e4b002f4419e
+[ERROR]: 06.02.2026 22:12 - Greska prilikom balansiranja jacine ulja! Biljka ID: b2c15db2-9f66-4b67-969c-04173a71936e
+[ERROR]: 06.02.2026 22:12 - Greska prilikom balansiranja jacine ulja! Biljka ID: 2c347c7e-c200-4aa2-a0fd-45548d9df950
+[ERROR]: 06.02.2026 22:12 - Greska prilikom balansiranja jacine ulja! Biljka ID: 9c0ebf25-c36d-413e-a39c-628e4dd697be
+[INFO]: 06.02.2026 22:12 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 22:12 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 22:12 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 22:12 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 22:12 - Parfem uspesno kreiran
+[ERROR]: 06.02.2026 22:12 - NIJE PRONADJEN PARFEM OVDE PUCA
+[ERROR]: 06.02.2026 22:12 - GRESKA!!
+[ERROR]: 06.02.2026 22:12 - NIJE PRONADJEN PARFEM OVDE PUCA
+[ERROR]: 06.02.2026 22:12 - GRESKA!!
+[ERROR]: 06.02.2026 22:12 - NIJE PRONADJEN PARFEM OVDE PUCA
+[ERROR]: 06.02.2026 22:12 - GRESKA!!
+[ERROR]: 06.02.2026 22:12 - NIJE PRONADJEN PARFEM OVDE PUCA
+[ERROR]: 06.02.2026 22:12 - GRESKA!!
+[ERROR]: 06.02.2026 22:12 - NIJE PRONADJEN PARFEM OVDE PUCA
+[ERROR]: 06.02.2026 22:12 - GRESKA!!
+[INFO]: 06.02.2026 22:12 - Pakujem 1 parfema
+[INFO]: 06.02.2026 22:12 - Spakovao 1 parfema
+[WARNING]: 06.02.2026 22:12 - Nema više ambalaža.
+[INFO]: 06.02.2026 22:12 - Traženo 5, poziva se slanje ambalaze
+[ERROR]: 06.02.2026 22:12 - Nema spakovanih ambalaza
+[ERROR]: 06.02.2026 22:12 - Nema dovoljno parfema ovog tipa, zapocinjem preradu
+[ERROR]: 06.02.2026 22:12 - Greska prilikom balansiranja jacine ulja! Biljka ID: 5c6d1bae-60c3-4dce-938b-25e02c002478
+[ERROR]: 06.02.2026 22:12 - Greska prilikom balansiranja jacine ulja! Biljka ID: 72715ae4-4b12-43fa-b63b-6b5fbd121983
+[ERROR]: 06.02.2026 22:12 - Greska prilikom balansiranja jacine ulja! Biljka ID: 1837f6fc-017b-474d-a9e3-dc1da218db56
+[ERROR]: 06.02.2026 22:12 - Greska prilikom balansiranja jacine ulja! Biljka ID: 06d8fa02-a4eb-4e24-a6fb-6d853cba0136
+[ERROR]: 06.02.2026 22:12 - Greska prilikom balansiranja jacine ulja! Biljka ID: 290548fb-8866-4d0b-b964-83c5cf1dc164
+[ERROR]: 06.02.2026 22:12 - Greska prilikom balansiranja jacine ulja! Biljka ID: eaf4eb1e-54d0-4c80-9c8f-49c9da12e57f
+[ERROR]: 06.02.2026 22:12 - Greska prilikom balansiranja jacine ulja! Biljka ID: afd9701d-fe7c-46c3-80b9-e4b002f4419e
+[ERROR]: 06.02.2026 22:12 - Greska prilikom balansiranja jacine ulja! Biljka ID: b2c15db2-9f66-4b67-969c-04173a71936e
+[ERROR]: 06.02.2026 22:12 - Greska prilikom balansiranja jacine ulja! Biljka ID: 2c347c7e-c200-4aa2-a0fd-45548d9df950
+[ERROR]: 06.02.2026 22:12 - Greska prilikom balansiranja jacine ulja! Biljka ID: 9c0ebf25-c36d-413e-a39c-628e4dd697be
+[ERROR]: 06.02.2026 22:12 - Greska prilikom balansiranja jacine ulja! Biljka ID: d2866f90-91c9-4bc7-9b64-0a0b665439b7
+[ERROR]: 06.02.2026 22:12 - Greska prilikom balansiranja jacine ulja! Biljka ID: 75c556de-976c-45fe-a975-49b66f4a96e6
+[ERROR]: 06.02.2026 22:12 - Greska prilikom balansiranja jacine ulja! Biljka ID: 94ea9413-4062-405e-b763-45c4dd240cdc
+[ERROR]: 06.02.2026 22:12 - Greska prilikom balansiranja jacine ulja! Biljka ID: bbb78dc6-e627-4e9a-af38-d6fe417aa596
+[ERROR]: 06.02.2026 22:12 - Greska prilikom balansiranja jacine ulja! Biljka ID: eea3b339-4f0e-44e6-89ff-2c90bbae2026
+[INFO]: 06.02.2026 22:12 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 22:12 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 22:12 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 22:12 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 22:12 - Parfem uspesno kreiran
+[ERROR]: 06.02.2026 22:12 - NIJE PRONADJEN PARFEM OVDE PUCA
+[ERROR]: 06.02.2026 22:12 - GRESKA!!
+[ERROR]: 06.02.2026 22:12 - NIJE PRONADJEN PARFEM OVDE PUCA
+[ERROR]: 06.02.2026 22:12 - GRESKA!!
+[ERROR]: 06.02.2026 22:12 - NIJE PRONADJEN PARFEM OVDE PUCA
+[ERROR]: 06.02.2026 22:12 - GRESKA!!
+[ERROR]: 06.02.2026 22:12 - NIJE PRONADJEN PARFEM OVDE PUCA
+[ERROR]: 06.02.2026 22:12 - GRESKA!!
+[ERROR]: 06.02.2026 22:12 - NIJE PRONADJEN PARFEM OVDE PUCA
+[ERROR]: 06.02.2026 22:12 - GRESKA!!
+[INFO]: 06.02.2026 22:12 - Pakujem 1 parfema
+[INFO]: 06.02.2026 22:12 - Spakovao 1 parfema
+[INFO]: 06.02.2026 22:12 - Kreiran fiskalni račun e23bf1dd-ed24-40f0-94d8-5314596ee2cc za 0 parfema
+[INFO]: 06.02.2026 22:13 - Katalog parfema uspešno prikazan.
+[ERROR]: 06.02.2026 22:13 - Nema spakovanih ambalaza
+[ERROR]: 06.02.2026 22:13 - Nema dovoljno parfema ovog tipa, zapocinjem preradu
+[ERROR]: 06.02.2026 22:13 - Greska prilikom balansiranja jacine ulja! Biljka ID: eaf4eb1e-54d0-4c80-9c8f-49c9da12e57f
+[ERROR]: 06.02.2026 22:13 - Greska prilikom balansiranja jacine ulja! Biljka ID: afd9701d-fe7c-46c3-80b9-e4b002f4419e
+[ERROR]: 06.02.2026 22:13 - Greska prilikom balansiranja jacine ulja! Biljka ID: b2c15db2-9f66-4b67-969c-04173a71936e
+[ERROR]: 06.02.2026 22:13 - Greska prilikom balansiranja jacine ulja! Biljka ID: 2c347c7e-c200-4aa2-a0fd-45548d9df950
+[ERROR]: 06.02.2026 22:13 - Greska prilikom balansiranja jacine ulja! Biljka ID: 9c0ebf25-c36d-413e-a39c-628e4dd697be
+[ERROR]: 06.02.2026 22:13 - Greska prilikom balansiranja jacine ulja! Biljka ID: d2866f90-91c9-4bc7-9b64-0a0b665439b7
+[ERROR]: 06.02.2026 22:13 - Greska prilikom balansiranja jacine ulja! Biljka ID: 75c556de-976c-45fe-a975-49b66f4a96e6
+[ERROR]: 06.02.2026 22:13 - Greska prilikom balansiranja jacine ulja! Biljka ID: 94ea9413-4062-405e-b763-45c4dd240cdc
+[ERROR]: 06.02.2026 22:13 - Greska prilikom balansiranja jacine ulja! Biljka ID: bbb78dc6-e627-4e9a-af38-d6fe417aa596
+[ERROR]: 06.02.2026 22:13 - Greska prilikom balansiranja jacine ulja! Biljka ID: eea3b339-4f0e-44e6-89ff-2c90bbae2026
+[ERROR]: 06.02.2026 22:13 - Greska prilikom balansiranja jacine ulja! Biljka ID: c506a839-6efb-4ef6-8da1-ca8b033b3418
+[ERROR]: 06.02.2026 22:13 - Greska prilikom balansiranja jacine ulja! Biljka ID: a3979851-cdda-4bee-ac94-72d417eadd6a
+[ERROR]: 06.02.2026 22:13 - Greska prilikom balansiranja jacine ulja! Biljka ID: 19534741-112f-40cb-a84a-25ce0f8f3aa3
+[ERROR]: 06.02.2026 22:13 - Greska prilikom balansiranja jacine ulja! Biljka ID: 182c67a8-434f-4e01-84f7-88a99c0863a6
+[ERROR]: 06.02.2026 22:13 - Greska prilikom balansiranja jacine ulja! Biljka ID: d0f69fdc-8439-49c2-89eb-279baca14279
+[INFO]: 06.02.2026 22:13 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 22:13 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 22:13 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 22:13 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 22:13 - Parfem uspesno kreiran
+[INFO]: 06.02.2026 22:13 - Pakujem 5 parfema
+[INFO]: 06.02.2026 22:13 - Pakujem 5 parfema
+[INFO]: 06.02.2026 22:13 - Pakujem 5 parfema
+[INFO]: 06.02.2026 22:13 - Pakujem 5 parfema
+[INFO]: 06.02.2026 22:13 - Pakujem 5 parfema
+[INFO]: 06.02.2026 22:13 - Spakovao 5 parfema
+[WARNING]: 06.02.2026 22:13 - Nema više ambalaža.
+[INFO]: 06.02.2026 22:13 - Traženo 5, poziva se slanje ambalaze
+[ERROR]: 06.02.2026 22:13 - Nema spakovanih ambalaza
+[INFO]: 06.02.2026 22:13 - Pakujem 5 parfema
+[INFO]: 06.02.2026 22:13 - Pakujem 5 parfema
+[INFO]: 06.02.2026 22:13 - Pakujem 5 parfema
+[INFO]: 06.02.2026 22:13 - Pakujem 5 parfema
+[INFO]: 06.02.2026 22:13 - Pakujem 5 parfema
+[INFO]: 06.02.2026 22:13 - Spakovao 5 parfema
+[INFO]: 06.02.2026 22:13 - Kreiran fiskalni račun 6b07d6aa-5f07-4919-beeb-d65c6a10e7b9 za 0 parfema
+[INFO]: 06.02.2026 22:16 - Katalog parfema uspešno prikazan.
+[ERROR]: 06.02.2026 22:16 - Nema spakovanih ambalaza
+[INFO]: 06.02.2026 22:16 - Pakujem 5 parfema
+[INFO]: 06.02.2026 22:16 - Pakujem 5 parfema
+[INFO]: 06.02.2026 22:16 - Pakujem 5 parfema
+[INFO]: 06.02.2026 22:16 - Pakujem 5 parfema
+[INFO]: 06.02.2026 22:16 - Pakujem 5 parfema
+[INFO]: 06.02.2026 22:16 - Spakovao 5 parfema
+[WARNING]: 06.02.2026 22:16 - Nema više ambalaža.
+[INFO]: 06.02.2026 22:16 - Traženo 5, poziva se slanje ambalaze
+[ERROR]: 06.02.2026 22:16 - Nema spakovanih ambalaza
+[INFO]: 06.02.2026 22:16 - Pakujem 5 parfema
+[INFO]: 06.02.2026 22:16 - Pakujem 5 parfema
+[INFO]: 06.02.2026 22:16 - Pakujem 5 parfema
+[INFO]: 06.02.2026 22:16 - Pakujem 5 parfema
+[INFO]: 06.02.2026 22:16 - Pakujem 5 parfema
+[INFO]: 06.02.2026 22:16 - Spakovao 5 parfema
+[INFO]: 06.02.2026 22:16 - Kreiran fiskalni račun 183ac5fe-6346-4a70-897d-54827df111b1 za 0 parfema

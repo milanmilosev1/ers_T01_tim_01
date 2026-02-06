@@ -108,7 +108,7 @@ namespace Services.PreradaServisi
         {
             foreach (var p in parfemi)
             {
-                _parfemRepo.Dodaj(p);
+                if (!_parfemRepo.Dodaj(p)) _loggerServis.EvidentirajDogadjaj(TipEvidencije.ERROR, "GRESKA!!");
             }
         }
     }

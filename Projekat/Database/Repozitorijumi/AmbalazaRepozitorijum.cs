@@ -10,7 +10,7 @@ namespace Database.Repozitorijumi
         private readonly IBazaPodataka _bazaPodataka = bazaPodataka;
         public bool Dodaj(Ambalaza ambalaza)
         {
-            if (PronadjiPoId(ambalaza.Id) is null)
+            if (PronadjiPoId(ambalaza.Id) is not null)
             {
                 return false;
             }

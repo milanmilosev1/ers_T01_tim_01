@@ -4,6 +4,7 @@
     {
         GOTOVINA,
         UPLATA_NA_RACUN,
-        KARTICA
+        KARTICA,
+        UNDEFINED
     }
 }
