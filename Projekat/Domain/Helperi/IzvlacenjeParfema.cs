@@ -1,28 +1,36 @@
-﻿using Domain.Enumeracije;
-using Domain.Servisi;
+﻿using Domain.Servisi;
+using Domain.Modeli;
+using Domain.Repozitorijumi;
 
 namespace Domain.Helperi
 {
     public static class IzvlacenjeParfema
     {
-        
-        public static List<Guid> IzvuciParfeme(Guid parfemId, string vrstaParfema, int kolicina, int kolicinaUml, ISkladistenjeServis _skladiste)
+        public static List<Parfem> IzvuciParfeme(
+            string tipParfema,
+            int kolicina,
+            int kolicinaUml,
+            ISkladistenjeServis skladiste,
+            IParfemRepozitorijum parfemRepo)
         {
-            List<Guid> prikupljeni = [];
+            var ambalaze = skladiste.PosaljiAmbalaze(tipParfema, kolicina, kolicinaUml);
 
-            while (prikupljeni.Count < kolicina)
+            List<Parfem> prikupljeni = [];
+
+            foreach (var amb in ambalaze)
             {
-                var ambalaze = _skladiste.PosaljiAmbalaze(vrstaParfema, kolicina, kolicinaUml);
-
-                if (ambalaze.Count == 0)
+                foreach (var id in amb.IDParfemaLista)
                 {
-                    break;
+                    if (prikupljeni.Count >= kolicina) break;
+
+                    var parfem = parfemRepo.PronadjiPoId(id);
+                    if (parfem != null)
+                    {
+                        prikupljeni.Add(parfem);
+                    }
                 }
 
-                foreach (var amb in ambalaze)
-                {
-                    prikupljeni.AddRange(amb.IDParfemaLista.Where(id => id == parfemId));
-                }
+                if (prikupljeni.Count >= kolicina) break;
             }
 
             return prikupljeni;

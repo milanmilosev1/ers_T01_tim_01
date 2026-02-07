@@ -24,7 +24,7 @@ namespace Services.SkladistenjeServisi
                 _pakovanjeServis.PosaljiAmbalazuUSkladiste(Konstante.IdMagacinskogCentra, vrstaParfema, kolicina, kolicinaUml);
 
                 dostupne = _ambalazaRepozitorijum.PronadjiSve()
-                    .Where(a => a.IdSkladista == Konstante.IdDistributivnogCentra && a.StatusPosiljke == StatusPosiljke.SPAKOVANA)
+                    .Where(a => a.IdSkladista == Konstante.IdMagacinskogCentra && a.StatusPosiljke == StatusPosiljke.SPAKOVANA)
                     .Take(1)
                     .ToList();
             }

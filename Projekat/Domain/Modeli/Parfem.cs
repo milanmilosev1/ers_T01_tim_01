@@ -23,7 +23,6 @@ namespace Domain.Modeli
             RokTrajanja = new DateOnly();
         }
 
-
         public static string Header()
         {
             return $@"   |  {"Naziv",-22} | {"Tip parfema",-12} | {"Neto kolicina",-20} | {"Serijski broj",-25} | {"Id biljke",-36} | {"Rok trajanja",-22} |" +
