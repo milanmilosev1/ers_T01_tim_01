@@ -15,8 +15,7 @@ namespace Services.PakovanjeServisi
 
         public bool PosaljiAmbalazuUSkladiste(Guid id, string tipParfema, int kolicina, int kolicinaUml)
         {
-            var ambalaza = _ambalazaRepozitorijum.PronadjiSve()
-                .FirstOrDefault(x => x.StatusPosiljke == StatusPosiljke.SPAKOVANA);
+            var ambalaza = _ambalazaRepozitorijum.PronadjiPrvuSpakovanu();
 
             if (ambalaza is null)
             {

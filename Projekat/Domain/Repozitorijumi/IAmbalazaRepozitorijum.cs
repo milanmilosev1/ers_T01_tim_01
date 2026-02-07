@@ -12,5 +12,7 @@ namespace Domain.Repozitorijumi
         ICollection<Ambalaza> PronadjiSve();
         ICollection<Ambalaza> PronadjiPoStatusu(StatusPosiljke status);
         bool ParfemJeVecSpakovan(Guid id);
+        ICollection<Ambalaza> PronadjiSveDostupneZaSkladiste(Guid id, int maxZaSlanje);
+        Ambalaza? PronadjiPrvuSpakovanu();
     }
 }

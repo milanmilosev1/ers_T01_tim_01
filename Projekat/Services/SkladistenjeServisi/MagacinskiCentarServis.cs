@@ -14,19 +14,13 @@ namespace Services.SkladistenjeServisi
 
         public List<Ambalaza> PosaljiAmbalaze(string vrstaParfema, int kolicina, int kolicinaUml)
         {
-            var dostupne = _ambalazaRepozitorijum.PronadjiSve()
-                .Where(a => a.IdSkladista == Konstante.IdMagacinskogCentra && a.StatusPosiljke == StatusPosiljke.SPAKOVANA)
-                .Take(Konstante.MaxAmbalazaMagacinskogCentra)
-                .ToList() ?? [];
+            var dostupne = (List<Ambalaza>)_ambalazaRepozitorijum.PronadjiSveDostupneZaSkladiste(Konstante.IdMagacinskogCentra, 1);
 
             if (dostupne.Count == 0)
             {
                 _pakovanjeServis.PosaljiAmbalazuUSkladiste(Konstante.IdMagacinskogCentra, vrstaParfema, kolicina, kolicinaUml);
 
-                dostupne = _ambalazaRepozitorijum.PronadjiSve()
-                    .Where(a => a.IdSkladista == Konstante.IdMagacinskogCentra && a.StatusPosiljke == StatusPosiljke.SPAKOVANA)
-                    .Take(1)
-                    .ToList();
+                dostupne = (List<Ambalaza>)_ambalazaRepozitorijum.PronadjiSveDostupneZaSkladiste(Konstante.IdMagacinskogCentra, 1);
             }
 
             if (dostupne.Count == 0)
