@@ -12,7 +12,7 @@ namespace Services.SkladistenjeServisi
         private readonly IAmbalazaRepozitorijum _ambalazaRepozitorijum = ambalazaRepozitorijum;
         private readonly IPakovanjeServis _pakovanjeServis = pakovanjeServis;
 
-        public List<Ambalaza> PosaljiAmbalaze(string vrstaParfema, int kolicina, int kolicinaUml)
+        public List<Ambalaza> PosaljiAmbalaze(string tipParfema, int kolicina, int kolicinaUml)
         {
             int maxZaSlanje = Math.Min(kolicina, Konstante.MaxAmbalazaDistributivnogCentra);
 
@@ -23,10 +23,10 @@ namespace Services.SkladistenjeServisi
 
             if (dostupne.Count == 0)
             {
-                _pakovanjeServis.PosaljiAmbalazuUSkladiste(Konstante.IdDistributivnogCentra, vrstaParfema, kolicina, kolicinaUml);
+                _pakovanjeServis.PosaljiAmbalazuUSkladiste(Konstante.IdDistributivnogCentra, tipParfema, kolicina, kolicinaUml);
 
                 dostupne = _ambalazaRepozitorijum.PronadjiSve()
-                    .Where(a => a.IdSkladista == Konstante.IdMagacinskogCentra && a.StatusPosiljke == StatusPosiljke.SPAKOVANA)
+                    .Where(a => a.IdSkladista == Konstante.IdDistributivnogCentra && a.StatusPosiljke == StatusPosiljke.SPAKOVANA)
                     .Take(maxZaSlanje)
                     .ToList();
             }

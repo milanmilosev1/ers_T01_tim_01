@@ -1,16 +1,12 @@
 ﻿using Database.BazaPodataka;
 using Database.Repozitorijumi;
 using Domain.BazaPodataka;
-using Domain.Factory;
-using Domain.Helperi;
 using Domain.Modeli;
-using Domain.PomocneMetode.Prodaja;
 using Domain.Repozitorijumi;
 using Domain.Servisi;
 using Presentation.Authentifikacija;
 using Presentation.Meni;
 using Services.AutenftikacioniServisi;
-using Services.FiskalniRacunFactory;
 using Services.LoggerServisi;
 using Services.PakovanjeServisi;
 using Services.PreradaServisi;
@@ -37,9 +33,6 @@ namespace Loger_Bloger
             IFiskalniRacunRepozitorijum racunRepozitorijum = new FiskalniRacunRepozitorijum(bazaPodataka);
             IAmbalazaRepozitorijum ambalazaRepozitorijum = new AmbalazaRepozitorijum(bazaPodataka);
 
-            //Factory
-            IFiskalniRacunFactory fiskalniRacunFactory = new FiskalniRacunFactory();
-
             //Servisi
             IProizvodnjaServis proizvodnjaServis = new ProizvodnjaServis(biljkaRepozitorijum, loggerServis);
             IPreradaServis preradaServis = new PreradaServis(biljkaRepozitorijum, parfemRepozitorijum, proizvodnjaServis, loggerServis);
@@ -47,7 +40,6 @@ namespace Loger_Bloger
             ISkladistenjeServis skladistenjeServis;
             IAutentifikacijaServis autentifikacijaServis = new AutentifikacijaServis(korisniciRepo);
 
-            
             AutentifikacioniMeni authMeni = new(autentifikacijaServis);
             Korisnik prijavljenKorisnik = new();
             bool zavrsiProgram = false;
@@ -97,7 +89,7 @@ namespace Loger_Bloger
                 skladistenjeServis = new MagacinskiCentarServis(ambalazaRepozitorijum, pakovanjeServis);
             }
 
-            IProdajaServis prodajaServis = new ProdajaServis(parfemRepozitorijum, loggerServis, racunRepozitorijum, fiskalniRacunFactory, skladistenjeServis, biljkaRepozitorijum);
+            IProdajaServis prodajaServis = new ProdajaServis(parfemRepozitorijum, loggerServis, racunRepozitorijum, skladistenjeServis, biljkaRepozitorijum);
 
 
             OpcijeMeni meni = new(proizvodnjaServis, prodajaServis, prijavljenKorisnik);

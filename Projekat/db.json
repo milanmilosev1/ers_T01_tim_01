@@ -86,6 +86,61 @@
         "0433182c-d55c-4c6d-b87f-c3cf8aeacd27",
         "ec2cbfee-a5ad-4ea0-bfa1-779d449cb84a"
       ]
+    },
+    {
+      "Id": "a74c17ab-15d2-4dad-ab51-7ab161ca95b1",
+      "NazivAmbalaze": "",
+      "AdresaPosiljaoca": "",
+      "IdSkladista": "277a3178-d6c3-48e4-9a4a-1a4250a45fd8",
+      "StatusPosiljke": 1,
+      "IDParfemaLista": [
+        "3f2b1c7a-9c44-4c6a-bb7f-6e9f2a4c8e31",
+        "c90da8f6-096b-4a3f-b1ac-52d32fad3a70",
+        "2b617167-4618-41cf-9c73-2a68a603b45a",
+        "0433182c-d55c-4c6d-b87f-c3cf8aeacd27"
+      ]
+    },
+    {
+      "Id": "b64a8564-209d-4e44-9377-ab0e23a15331",
+      "NazivAmbalaze": "",
+      "AdresaPosiljaoca": "",
+      "IdSkladista": "277a3178-d6c3-48e4-9a4a-1a4250a45fd8",
+      "StatusPosiljke": 1,
+      "IDParfemaLista": [
+        "3f2b1c7a-9c44-4c6a-bb7f-6e9f2a4c8e31",
+        "c90da8f6-096b-4a3f-b1ac-52d32fad3a70"
+      ]
+    },
+    {
+      "Id": "1b4b5b0b-beb2-4f17-bfee-0bc4836da9a8",
+      "NazivAmbalaze": "",
+      "AdresaPosiljaoca": "",
+      "IdSkladista": "277a3178-d6c3-48e4-9a4a-1a4250a45fd8",
+      "StatusPosiljke": 1,
+      "IDParfemaLista": [
+        "3f2b1c7a-9c44-4c6a-bb7f-6e9f2a4c8e31",
+        "c90da8f6-096b-4a3f-b1ac-52d32fad3a70",
+        "2b617167-4618-41cf-9c73-2a68a603b45a",
+        "0433182c-d55c-4c6d-b87f-c3cf8aeacd27",
+        "ec2cbfee-a5ad-4ea0-bfa1-779d449cb84a",
+        "f4d3aeb6-d191-4103-89d4-69d3722874c4",
+        "2d636764-79c7-400d-a707-8f91829243b4",
+        "d68bb99c-6536-4a66-ae82-42294038fa0e",
+        "ba46f497-22d3-420a-8e20-44570e566a96",
+        "a033d806-78ea-431d-9e7b-3b98e64fd5ef",
+        "0e1081fc-52b7-463f-a2d2-4c3a2fe487e8",
+        "9a6e2cc0-4160-46d5-95a1-f80bf24456db"
+      ]
+    },
+    {
+      "Id": "05c81406-f2a2-4c61-83bf-d8821976d860",
+      "NazivAmbalaze": "",
+      "AdresaPosiljaoca": "",
+      "IdSkladista": "277a3178-d6c3-48e4-9a4a-1a4250a45fd8",
+      "StatusPosiljke": 1,
+      "IDParfemaLista": [
+        "3f2b1c7a-9c44-4c6a-bb7f-6e9f2a4c8e31"
+      ]
     }
   ],
   "Biljke": [
@@ -607,7 +662,7 @@
       "JacinaUlja": 1.9007771801589115,
       "LatinskiNaziv": "Hypericum perforatum",
       "ZemljaOriginalnogPorekla": "Brazil",
-      "StanjeBiljke": 1
+      "StanjeBiljke": 2
     },
     {
       "Id": "75c556de-976c-45fe-a975-49b66f4a96e6",
@@ -615,7 +670,7 @@
       "JacinaUlja": 2.496018171310425,
       "LatinskiNaziv": "Melissa officinalis",
       "ZemljaOriginalnogPorekla": "Brazil",
-      "StanjeBiljke": 1
+      "StanjeBiljke": 2
     },
     {
       "Id": "94ea9413-4062-405e-b763-45c4dd240cdc",
@@ -623,7 +678,7 @@
       "JacinaUlja": 1.9357035160064697,
       "LatinskiNaziv": "Salvia officinalis",
       "ZemljaOriginalnogPorekla": "Turska",
-      "StanjeBiljke": 1
+      "StanjeBiljke": 2
     },
     {
       "Id": "bbb78dc6-e627-4e9a-af38-d6fe417aa596",
@@ -631,7 +686,7 @@
       "JacinaUlja": 3.9182121753692627,
       "LatinskiNaziv": "Lavandula angustifolia",
       "ZemljaOriginalnogPorekla": "Grčka",
-      "StanjeBiljke": 1
+      "StanjeBiljke": 2
     },
     {
       "Id": "eea3b339-4f0e-44e6-89ff-2c90bbae2026",
@@ -639,7 +694,7 @@
       "JacinaUlja": 2.592134952545166,
       "LatinskiNaziv": "Hypericum perforatum",
       "ZemljaOriginalnogPorekla": "Indija",
-      "StanjeBiljke": 1
+      "StanjeBiljke": 2
     },
     {
       "Id": "c506a839-6efb-4ef6-8da1-ca8b033b3418",
@@ -647,7 +702,7 @@
       "JacinaUlja": 0.12698394247854594,
       "LatinskiNaziv": "Salvia rosmarinus",
       "ZemljaOriginalnogPorekla": "Francuska",
-      "StanjeBiljke": 1
+      "StanjeBiljke": 2
     },
     {
       "Id": "a3979851-cdda-4bee-ac94-72d417eadd6a",
@@ -655,7 +710,7 @@
       "JacinaUlja": 2.4155819416046143,
       "LatinskiNaziv": "Hypericum perforatum",
       "ZemljaOriginalnogPorekla": "Italija",
-      "StanjeBiljke": 1
+      "StanjeBiljke": 2
     },
     {
       "Id": "19534741-112f-40cb-a84a-25ce0f8f3aa3",
@@ -663,7 +718,7 @@
       "JacinaUlja": 3.1756985187530518,
       "LatinskiNaziv": "Salvia officinalis",
       "ZemljaOriginalnogPorekla": "Maroko",
-      "StanjeBiljke": 1
+      "StanjeBiljke": 2
     },
     {
       "Id": "182c67a8-434f-4e01-84f7-88a99c0863a6",
@@ -671,7 +726,7 @@
       "JacinaUlja": 2.2746243476867676,
       "LatinskiNaziv": "Thymus serpyllum",
       "ZemljaOriginalnogPorekla": "Maroko",
-      "StanjeBiljke": 1
+      "StanjeBiljke": 2
     },
     {
       "Id": "d0f69fdc-8439-49c2-89eb-279baca14279",
@@ -679,7 +734,7 @@
       "JacinaUlja": 1.4444794654846191,
       "LatinskiNaziv": "Calendula officinalis",
       "ZemljaOriginalnogPorekla": "Turska",
-      "StanjeBiljke": 1
+      "StanjeBiljke": 2
     },
     {
       "Id": "4117f735-e19c-459c-ae7e-f3c2eece03ee",
@@ -687,7 +742,7 @@
       "JacinaUlja": 3.260232438203275,
       "LatinskiNaziv": "Lavandula angustifolia",
       "ZemljaOriginalnogPorekla": "Turska",
-      "StanjeBiljke": 1
+      "StanjeBiljke": 2
     },
     {
       "Id": "d94ae667-e006-4c84-9248-d3061a903577",
@@ -695,7 +750,7 @@
       "JacinaUlja": 3.7247133255004883,
       "LatinskiNaziv": "Mentha spicata",
       "ZemljaOriginalnogPorekla": "Grčka",
-      "StanjeBiljke": 1
+      "StanjeBiljke": 2
     },
     {
       "Id": "3b16756e-944c-4afb-b390-a9707240b23c",
@@ -740,9 +795,353 @@
     {
       "Id": "576c7dc3-f74b-4e50-a0d3-07e1856d7a6b",
       "OpstiNaziv": "Kantarion",
-      "JacinaUlja": 4.031130790710449,
+      "JacinaUlja": 0.12549228897205467,
       "LatinskiNaziv": "Hypericum perforatum",
       "ZemljaOriginalnogPorekla": "Španija",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "d95746ad-399e-4094-8f06-cede4d3b1037",
+      "OpstiNaziv": "Nana",
+      "JacinaUlja": 1.7536120414733887,
+      "LatinskiNaziv": "Mentha spicata",
+      "ZemljaOriginalnogPorekla": "Turska",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "f9432e53-dfcc-4d62-988c-7755743c0c1c",
+      "OpstiNaziv": "Neven",
+      "JacinaUlja": 1.0830082893371582,
+      "LatinskiNaziv": "Calendula officinalis",
+      "ZemljaOriginalnogPorekla": "Indija",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "55a85bce-d5a3-4d5e-a995-d86156ad7148",
+      "OpstiNaziv": "Kantarion",
+      "JacinaUlja": 3.476613759994507,
+      "LatinskiNaziv": "Hypericum perforatum",
+      "ZemljaOriginalnogPorekla": "Francuska",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "b1eba671-4511-4cda-b94e-ca195c85dbb9",
+      "OpstiNaziv": "Majčina dušica",
+      "JacinaUlja": 2.412451982498169,
+      "LatinskiNaziv": "Thymus serpyllum",
+      "ZemljaOriginalnogPorekla": "Grčka",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "819b4671-5bb4-4c14-8dc3-782cdd53916d",
+      "OpstiNaziv": "Žalfija",
+      "JacinaUlja": 3.752808932201333,
+      "LatinskiNaziv": "Salvia officinalis",
+      "ZemljaOriginalnogPorekla": "Srbija",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "3d2ab02f-cd8b-4892-90c0-4025c8e35b40",
+      "OpstiNaziv": "Žalfija",
+      "JacinaUlja": 2.635481357574463,
+      "LatinskiNaziv": "Salvia officinalis",
+      "ZemljaOriginalnogPorekla": "Egipat",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "fd21e39d-15ac-41c5-8e77-bb0d8b674608",
+      "OpstiNaziv": "Kantarion",
+      "JacinaUlja": 4.698436887179014,
+      "LatinskiNaziv": "Hypericum perforatum",
+      "ZemljaOriginalnogPorekla": "Maroko",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "4404b368-0f0a-42e8-a864-407a768eddd1",
+      "OpstiNaziv": "Žalfija",
+      "JacinaUlja": 3.566226005554199,
+      "LatinskiNaziv": "Salvia officinalis",
+      "ZemljaOriginalnogPorekla": "Grčka",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "ec0b6806-c65d-4800-aab9-13e51281b1f1",
+      "OpstiNaziv": "Lavanda",
+      "JacinaUlja": 1.1938291788101196,
+      "LatinskiNaziv": "Lavandula angustifolia",
+      "ZemljaOriginalnogPorekla": "Italija",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "1d6bf31f-a4d0-4089-84af-709ca3cd9022",
+      "OpstiNaziv": "Bosiljak",
+      "JacinaUlja": 4.977543551373856,
+      "LatinskiNaziv": "Ocimum basilicum",
+      "ZemljaOriginalnogPorekla": "Francuska",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "c2358a0d-8219-4bb8-b6d3-c207b946d475",
+      "OpstiNaziv": "Ruzmarin",
+      "JacinaUlja": 3.2914847748436387,
+      "LatinskiNaziv": "Salvia rosmarinus",
+      "ZemljaOriginalnogPorekla": "Egipat",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "f8515398-f76a-4714-bb66-400858016de5",
+      "OpstiNaziv": "Matičnjak",
+      "JacinaUlja": 4.157136082847728,
+      "LatinskiNaziv": "Melissa officinalis",
+      "ZemljaOriginalnogPorekla": "Italija",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "52fd062e-7e05-4d33-9a3d-bc57b46873f6",
+      "OpstiNaziv": "Matičnjak",
+      "JacinaUlja": 2.3143224716186523,
+      "LatinskiNaziv": "Melissa officinalis",
+      "ZemljaOriginalnogPorekla": "Italija",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "643fbab9-9eba-4f5a-943a-ad75fc4596d2",
+      "OpstiNaziv": "Kantarion",
+      "JacinaUlja": 1.7094886302947998,
+      "LatinskiNaziv": "Hypericum perforatum",
+      "ZemljaOriginalnogPorekla": "Italija",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "6723499f-b467-4e93-a2e2-a9031298d0e4",
+      "OpstiNaziv": "Lavanda",
+      "JacinaUlja": 0.0013276247918838635,
+      "LatinskiNaziv": "Lavandula angustifolia",
+      "ZemljaOriginalnogPorekla": "Francuska",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "eaf9dd53-b01c-4d35-a29f-ee03f96fc570",
+      "OpstiNaziv": "Ruzmarin",
+      "JacinaUlja": 3.5242061614990234,
+      "LatinskiNaziv": "Salvia rosmarinus",
+      "ZemljaOriginalnogPorekla": "Francuska",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "be623825-746f-46ca-831b-c542bd0bae23",
+      "OpstiNaziv": "Majčina dušica",
+      "JacinaUlja": 3.3268461770576323,
+      "LatinskiNaziv": "Thymus serpyllum",
+      "ZemljaOriginalnogPorekla": "Italija",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "4ce3daf8-f502-49e3-abbd-aa079df63dd7",
+      "OpstiNaziv": "Žalfija",
+      "JacinaUlja": 2.9486021995544434,
+      "LatinskiNaziv": "Salvia officinalis",
+      "ZemljaOriginalnogPorekla": "Maroko",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "a0c01715-bde8-4d7c-98de-b38abf0cd810",
+      "OpstiNaziv": "Matičnjak",
+      "JacinaUlja": 1.2683692870423329,
+      "LatinskiNaziv": "Melissa officinalis",
+      "ZemljaOriginalnogPorekla": "Indija",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "ceb393f6-2b0a-4ee0-9c72-9ea08ced2302",
+      "OpstiNaziv": "Bosiljak",
+      "JacinaUlja": 3.913343667984009,
+      "LatinskiNaziv": "Ocimum basilicum",
+      "ZemljaOriginalnogPorekla": "Grčka",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "74d37164-0d59-49b5-9bd1-420eb2bd7792",
+      "OpstiNaziv": "Lavanda",
+      "JacinaUlja": 1.8192005157470703,
+      "LatinskiNaziv": "Lavandula angustifolia",
+      "ZemljaOriginalnogPorekla": "Brazil",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "af0e8280-78f9-42b3-b314-f42d71686a3e",
+      "OpstiNaziv": "Lavanda",
+      "JacinaUlja": 1.6909245252609253,
+      "LatinskiNaziv": "Lavandula angustifolia",
+      "ZemljaOriginalnogPorekla": "Indija",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "9f799cc9-3d96-4869-87be-7ad9205dddf1",
+      "OpstiNaziv": "Lavanda",
+      "JacinaUlja": 1.2215467691421509,
+      "LatinskiNaziv": "Lavandula angustifolia",
+      "ZemljaOriginalnogPorekla": "Brazil",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "2dbc5329-151b-4a21-b207-8a100bbeca99",
+      "OpstiNaziv": "Ruzmarin",
+      "JacinaUlja": 2.3669071197509766,
+      "LatinskiNaziv": "Salvia rosmarinus",
+      "ZemljaOriginalnogPorekla": "Egipat",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "45ba524b-b5e8-4fca-a6ed-4b01bb2d89a1",
+      "OpstiNaziv": "Kamilica",
+      "JacinaUlja": 2.622596263885498,
+      "LatinskiNaziv": "Matricaria chamomilla",
+      "ZemljaOriginalnogPorekla": "Egipat",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "d0e040fc-2884-428c-8ff2-75454fc50ff6",
+      "OpstiNaziv": "Kantarion",
+      "JacinaUlja": 2.7721994458154313,
+      "LatinskiNaziv": "Hypericum perforatum",
+      "ZemljaOriginalnogPorekla": "Turska",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "be88b4dd-993d-40ff-9824-9677458882b5",
+      "OpstiNaziv": "Majčina dušica",
+      "JacinaUlja": 0.5310846337315525,
+      "LatinskiNaziv": "Thymus serpyllum",
+      "ZemljaOriginalnogPorekla": "Španija",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "cad42e17-fbbb-46d9-8858-9498073bcd87",
+      "OpstiNaziv": "Neven",
+      "JacinaUlja": 4.441860600783002,
+      "LatinskiNaziv": "Calendula officinalis",
+      "ZemljaOriginalnogPorekla": "Maroko",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "3e22648c-c22f-4e30-b896-bee8c960aacc",
+      "OpstiNaziv": "Majčina dušica",
+      "JacinaUlja": 2.805882453918457,
+      "LatinskiNaziv": "Thymus serpyllum",
+      "ZemljaOriginalnogPorekla": "Indija",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "b9410536-df00-49e9-99af-e32b46df93a2",
+      "OpstiNaziv": "Lavanda",
+      "JacinaUlja": 2.3853889530591914,
+      "LatinskiNaziv": "Lavandula angustifolia",
+      "ZemljaOriginalnogPorekla": "Egipat",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "8df1d63d-bf6a-4ed5-9e92-f34571f40888",
+      "OpstiNaziv": "Majčina dušica",
+      "JacinaUlja": 1.9756031036376953,
+      "LatinskiNaziv": "Thymus serpyllum",
+      "ZemljaOriginalnogPorekla": "Grčka",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "53837779-28b6-48fa-9c44-0975c25243bc",
+      "OpstiNaziv": "Bosiljak",
+      "JacinaUlja": 1.0827261209487915,
+      "LatinskiNaziv": "Ocimum basilicum",
+      "ZemljaOriginalnogPorekla": "Brazil",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "c8e3629c-c42a-45ff-a3ef-27b8738f4810",
+      "OpstiNaziv": "Žalfija",
+      "JacinaUlja": 4.479575641948941,
+      "LatinskiNaziv": "Salvia officinalis",
+      "ZemljaOriginalnogPorekla": "Srbija",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "5bcc4f82-1c20-4a06-b022-0ca013cbc8d6",
+      "OpstiNaziv": "Majčina dušica",
+      "JacinaUlja": 0.7004565296092551,
+      "LatinskiNaziv": "Thymus serpyllum",
+      "ZemljaOriginalnogPorekla": "Brazil",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "b1fd72e7-5e10-43bc-b9a6-4b3a23347e9d",
+      "OpstiNaziv": "Majčina dušica",
+      "JacinaUlja": 2.627061259501943,
+      "LatinskiNaziv": "Thymus serpyllum",
+      "ZemljaOriginalnogPorekla": "Grčka",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "cfcc0b0a-4864-4b50-ac1c-ae489c1246e9",
+      "OpstiNaziv": "Bosiljak",
+      "JacinaUlja": 1.619089126586914,
+      "LatinskiNaziv": "Ocimum basilicum",
+      "ZemljaOriginalnogPorekla": "Brazil",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "b2d76fbe-2627-4f64-9c56-bb7711e91f22",
+      "OpstiNaziv": "Lavanda",
+      "JacinaUlja": 1.0332046747207642,
+      "LatinskiNaziv": "Lavandula angustifolia",
+      "ZemljaOriginalnogPorekla": "Španija",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "bc4f18f3-e9ea-4823-9a42-be26e7523d40",
+      "OpstiNaziv": "Ruzmarin",
+      "JacinaUlja": 3.8944103717803955,
+      "LatinskiNaziv": "Salvia rosmarinus",
+      "ZemljaOriginalnogPorekla": "Turska",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "710ec6b5-db2d-4420-add9-276cf6b7690b",
+      "OpstiNaziv": "Bosiljak",
+      "JacinaUlja": 3.115001678466797,
+      "LatinskiNaziv": "Ocimum basilicum",
+      "ZemljaOriginalnogPorekla": "Španija",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "bb5904bb-c2c3-4e26-864b-ad17e6675cb2",
+      "OpstiNaziv": "Neven",
+      "JacinaUlja": 1.1370450258255005,
+      "LatinskiNaziv": "Calendula officinalis",
+      "ZemljaOriginalnogPorekla": "Španija",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "b6a6e6a3-ded0-41b9-9355-1b97df9eed29",
+      "OpstiNaziv": "Matičnjak",
+      "JacinaUlja": 3.306607961654663,
+      "LatinskiNaziv": "Melissa officinalis",
+      "ZemljaOriginalnogPorekla": "Italija",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "c9b729f9-5a8a-4f6c-adfb-1f3da30380fb",
+      "OpstiNaziv": "Matičnjak",
+      "JacinaUlja": 1.6743371486663818,
+      "LatinskiNaziv": "Melissa officinalis",
+      "ZemljaOriginalnogPorekla": "Francuska",
+      "StanjeBiljke": 1
+    },
+    {
+      "Id": "10d347e4-de55-49b9-8882-fee0cdfee624",
+      "OpstiNaziv": "Nana",
+      "JacinaUlja": 3.711026191711426,
+      "LatinskiNaziv": "Mentha spicata",
+      "ZemljaOriginalnogPorekla": "Egipat",
       "StanjeBiljke": 0
     }
   ],
@@ -800,6 +1199,114 @@
       "SerijskiBroj": "PP-2025-f4d3aeb6-d191-4103-89d4-69d3722874c4",
       "IdBiljke": "9c0ebf25-c36d-413e-a39c-628e4dd697be",
       "RokTrajanja": "2029-09-06"
+    },
+    {
+      "Id": "2d636764-79c7-400d-a707-8f91829243b4",
+      "Naziv": "Kamilica",
+      "TipParfema": 0,
+      "NetoKolicina": 150,
+      "SerijskiBroj": "PP-2025-2d636764-79c7-400d-a707-8f91829243b4",
+      "IdBiljke": "d2866f90-91c9-4bc7-9b64-0a0b665439b7",
+      "RokTrajanja": "2027-11-07"
+    },
+    {
+      "Id": "d68bb99c-6536-4a66-ae82-42294038fa0e",
+      "Naziv": "Bosiljak",
+      "TipParfema": 0,
+      "NetoKolicina": 250,
+      "SerijskiBroj": "PP-2025-d68bb99c-6536-4a66-ae82-42294038fa0e",
+      "IdBiljke": "75c556de-976c-45fe-a975-49b66f4a96e6",
+      "RokTrajanja": "2027-08-07"
+    },
+    {
+      "Id": "ba46f497-22d3-420a-8e20-44570e566a96",
+      "Naziv": "Majčina dušica",
+      "TipParfema": 0,
+      "NetoKolicina": 250,
+      "SerijskiBroj": "PP-2025-ba46f497-22d3-420a-8e20-44570e566a96",
+      "IdBiljke": "94ea9413-4062-405e-b763-45c4dd240cdc",
+      "RokTrajanja": "2028-02-07"
+    },
+    {
+      "Id": "a033d806-78ea-431d-9e7b-3b98e64fd5ef",
+      "Naziv": "Kantarion",
+      "TipParfema": 1,
+      "NetoKolicina": 150,
+      "SerijskiBroj": "PP-2025-a033d806-78ea-431d-9e7b-3b98e64fd5ef",
+      "IdBiljke": "bbb78dc6-e627-4e9a-af38-d6fe417aa596",
+      "RokTrajanja": "2030-07-07"
+    },
+    {
+      "Id": "0e1081fc-52b7-463f-a2d2-4c3a2fe487e8",
+      "Naziv": "Ruzmarin",
+      "TipParfema": 2,
+      "NetoKolicina": 150,
+      "SerijskiBroj": "PP-2025-0e1081fc-52b7-463f-a2d2-4c3a2fe487e8",
+      "IdBiljke": "eea3b339-4f0e-44e6-89ff-2c90bbae2026",
+      "RokTrajanja": "2027-12-07"
+    },
+    {
+      "Id": "9a6e2cc0-4160-46d5-95a1-f80bf24456db",
+      "Naziv": "Ruzmarin",
+      "TipParfema": 1,
+      "NetoKolicina": 150,
+      "SerijskiBroj": "PP-2025-9a6e2cc0-4160-46d5-95a1-f80bf24456db",
+      "IdBiljke": "c506a839-6efb-4ef6-8da1-ca8b033b3418",
+      "RokTrajanja": "2030-07-07"
+    },
+    {
+      "Id": "9ac3cff9-4f45-4e15-8c91-47b6d4d88e5b",
+      "Naziv": "Kantarion",
+      "TipParfema": 0,
+      "NetoKolicina": 150,
+      "SerijskiBroj": "PP-2025-9ac3cff9-4f45-4e15-8c91-47b6d4d88e5b",
+      "IdBiljke": "a3979851-cdda-4bee-ac94-72d417eadd6a",
+      "RokTrajanja": "2028-06-07"
+    },
+    {
+      "Id": "39097fa9-7fbe-4716-b5cc-749011cf813d",
+      "Naziv": "Neven",
+      "TipParfema": 0,
+      "NetoKolicina": 150,
+      "SerijskiBroj": "PP-2025-39097fa9-7fbe-4716-b5cc-749011cf813d",
+      "IdBiljke": "19534741-112f-40cb-a84a-25ce0f8f3aa3",
+      "RokTrajanja": "2030-06-07"
+    },
+    {
+      "Id": "1adcd84b-a37c-4fcc-8292-22bdbcc8c318",
+      "Naziv": "Neven",
+      "TipParfema": 0,
+      "NetoKolicina": 250,
+      "SerijskiBroj": "PP-2025-1adcd84b-a37c-4fcc-8292-22bdbcc8c318",
+      "IdBiljke": "182c67a8-434f-4e01-84f7-88a99c0863a6",
+      "RokTrajanja": "2027-12-07"
+    },
+    {
+      "Id": "f9949188-a51d-4c4e-ad5d-ebac1c7e8b2f",
+      "Naziv": "Bosiljak",
+      "TipParfema": 2,
+      "NetoKolicina": 150,
+      "SerijskiBroj": "PP-2025-f9949188-a51d-4c4e-ad5d-ebac1c7e8b2f",
+      "IdBiljke": "d0f69fdc-8439-49c2-89eb-279baca14279",
+      "RokTrajanja": "2030-03-07"
+    },
+    {
+      "Id": "8ce3e89e-2ece-4aa5-86db-112e75688896",
+      "Naziv": "Neven",
+      "TipParfema": 1,
+      "NetoKolicina": 250,
+      "SerijskiBroj": "PP-2025-8ce3e89e-2ece-4aa5-86db-112e75688896",
+      "IdBiljke": "4117f735-e19c-459c-ae7e-f3c2eece03ee",
+      "RokTrajanja": "2028-07-07"
+    },
+    {
+      "Id": "bce47fd3-b068-49a0-bf5c-160937cf3341",
+      "Naziv": "Lavanda",
+      "TipParfema": 2,
+      "NetoKolicina": 150,
+      "SerijskiBroj": "PP-2025-bce47fd3-b068-49a0-bf5c-160937cf3341",
+      "IdBiljke": "d94ae667-e006-4c84-9248-d3061a903577",
+      "RokTrajanja": "2030-05-07"
     }
   ],
   "Skladista": [
@@ -836,6 +1343,53 @@
       "KolicinaParfema": 0,
       "Iznos": 0.0,
       "CreatedAt": "2026-02-06T22:16:17.2123977+01:00"
+    },
+    {
+      "Id": "32e40a3a-2a5d-4cf5-8425-6e67722a2ef5",
+      "TipProdaje": 0,
+      "NacinPlacanja": 0,
+      "IdParfema": [
+        "0433182c-d55c-4c6d-b87f-c3cf8aeacd27",
+        "0433182c-d55c-4c6d-b87f-c3cf8aeacd27",
+        "0433182c-d55c-4c6d-b87f-c3cf8aeacd27",
+        "0433182c-d55c-4c6d-b87f-c3cf8aeacd27"
+      ],
+      "KolicinaParfema": 4,
+      "Iznos": 12000.0,
+      "CreatedAt": "2026-02-07T00:48:42.9458362+01:00"
+    },
+    {
+      "Id": "bc532623-9f71-4cf2-9ea3-882a1a711b3d",
+      "TipProdaje": 0,
+      "NacinPlacanja": 0,
+      "IdParfema": [
+        "0433182c-d55c-4c6d-b87f-c3cf8aeacd27"
+      ],
+      "KolicinaParfema": 2,
+      "Iznos": 6000.0,
+      "CreatedAt": "2026-02-07T00:57:18.6491515+01:00"
+    },
+    {
+      "Id": "41dddf76-1885-434b-92a4-6414b49a0a11",
+      "TipProdaje": 0,
+      "NacinPlacanja": 0,
+      "IdParfema": [
+        "f4d3aeb6-d191-4103-89d4-69d3722874c4"
+      ],
+      "KolicinaParfema": 12,
+      "Iznos": 36000.0,
+      "CreatedAt": "2026-02-07T00:58:44.0706919+01:00"
+    },
+    {
+      "Id": "36aee519-cb79-41ec-b67b-724bb1aea391",
+      "TipProdaje": 0,
+      "NacinPlacanja": 0,
+      "IdParfema": [
+        "bce47fd3-b068-49a0-bf5c-160937cf3341"
+      ],
+      "KolicinaParfema": 1,
+      "Iznos": 2000.0,
+      "CreatedAt": "2026-02-07T00:59:53.2781248+01:00"
     }
   ]
 }

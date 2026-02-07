@@ -1,5 +1,4 @@
 ﻿using Domain.Enumeracije;
-using Domain.Factory;
 using Domain.Helperi;
 using Domain.Modeli;
 using Domain.Repozitorijumi;
@@ -10,14 +9,12 @@ namespace Services.ProdajaServisi
     public class ProdajaServis(IParfemRepozitorijum repoParfema,
         ILoggerServis logger,
         IFiskalniRacunRepozitorijum repoRacuna,
-        IFiskalniRacunFactory factory,
         ISkladistenjeServis skladistenjeServis,
         IBiljkaRepozitorijum biljkaRepozitorijum) : IProdajaServis
     {
-        private readonly IParfemRepozitorijum _repoParfema = repoParfema;
         private readonly ILoggerServis _logger = logger;
+        private readonly IParfemRepozitorijum _repoParfema = repoParfema;
         private readonly IFiskalniRacunRepozitorijum _repoRacuna = repoRacuna;
-        private readonly IFiskalniRacunFactory _factory = factory;
         private readonly ISkladistenjeServis _skladistenjeServis = skladistenjeServis;
         private readonly IBiljkaRepozitorijum _biljkaRepozitorijum = biljkaRepozitorijum;
 
@@ -38,7 +35,6 @@ namespace Services.ProdajaServisi
         public FiskalniRacun ProdajParfem(Guid parfemId, int kolicina, TipProdaje tip, NacinPlacanja placanje)
         {
             var parfem = _repoParfema.PronadjiPoId(parfemId);
-
             if (!ProdajaValidacija.ValidirajProdaju(parfem!, kolicina, out var poruka))
             {
                 _logger.EvidentirajDogadjaj(TipEvidencije.ERROR, poruka);
@@ -46,29 +42,28 @@ namespace Services.ProdajaServisi
             }
 
             var biljka = _biljkaRepozitorijum.PronadjiPoId(parfem!.IdBiljke);
-
-            if(biljka is null)
+            if (biljka is null)
             {
                 _logger.EvidentirajDogadjaj(TipEvidencije.ERROR, "Biljka ne postoji");
                 return new();
             }
-            
-            var parfemi = IzvlacenjeParfema.IzvuciParfeme(parfemId, biljka.OpstiNaziv, kolicina, parfem.NetoKolicina, _skladistenjeServis);
 
-            if (parfemi.Count < kolicina)
+            // tip parfema je biljka.OpstiNaziv
+            var parfemi = IzvlacenjeParfema.IzvuciParfeme(biljka.OpstiNaziv, kolicina, parfem.NetoKolicina, _skladistenjeServis, _repoParfema);
+
+            List<Guid> idParfema = [];
+            idParfema.Add(parfem.Id);
+
+            var racun = new FiskalniRacun(Guid.NewGuid(), tip, placanje, idParfema, kolicina, UkupnaCena.IzracunajUkupnuCenu(parfem, kolicina), DateTime.Now);
+
+            if (!_repoRacuna.Dodaj(racun))
             {
-                _logger.EvidentirajDogadjaj(TipEvidencije.INFO, $"Traženo {kolicina}, poziva se slanje ambalaze");
-                _skladistenjeServis.PosaljiAmbalaze(biljka.OpstiNaziv, kolicina - parfemi.Count, parfem.NetoKolicina);
+                _logger.EvidentirajDogadjaj(TipEvidencije.ERROR, "Greska pri cuvanju racuna!");
+                return new();
             }
 
-            int isporucenaKolicina = Math.Min(kolicina, parfemi.Count);
-            parfemi = parfemi.Take(isporucenaKolicina).ToList();
+            _logger.EvidentirajDogadjaj(TipEvidencije.INFO, $"Kreiran fiskalni racun {racun.Id} za {parfemi.Count} parfema");
 
-            var racun = _factory.Kreiraj(parfemi, isporucenaKolicina, tip, placanje);
-            racun.Iznos = UkupnaCena.IzracunajUkupnuCenu(parfem, isporucenaKolicina);
-            _repoRacuna.Dodaj(racun);
-            
-            _logger.EvidentirajDogadjaj(TipEvidencije.INFO, $"Kreiran fiskalni račun {racun.Id} za {isporucenaKolicina} parfema");
             return racun;
         }
 
@@ -78,11 +73,11 @@ namespace Services.ProdajaServisi
 
             if (racuni.Count == 0)
             {
-                _logger.EvidentirajDogadjaj(TipEvidencije.WARNING, "Nema fiskalnih računa za prikaz.");
+                _logger.EvidentirajDogadjaj(TipEvidencije.WARNING, "Nema fiskalnih racuna za prikaz.");
                 return [];
             }
             
-            _logger.EvidentirajDogadjaj(TipEvidencije.INFO, $"Prikazano {racuni.Count} fiskalnih računa.");
+            _logger.EvidentirajDogadjaj(TipEvidencije.INFO, $"Prikazano {racuni.Count} fiskalnih racuna.");
             return racuni;
         }
     }

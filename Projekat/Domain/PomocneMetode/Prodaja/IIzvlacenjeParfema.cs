@@ -1,6 +1,4 @@
-﻿using Domain.Servisi;
-
-namespace Domain.PomocneMetode.Prodaja
+﻿namespace Domain.PomocneMetode.Prodaja
 {
     public interface IIzvlacenjeParfema
     {

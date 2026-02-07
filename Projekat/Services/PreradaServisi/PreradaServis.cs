@@ -19,9 +19,9 @@ namespace Services.PreradaServisi
         private readonly IProizvodnjaServis _proizvodnjaServis = proizvodnjaServis;
         private readonly ILoggerServis _loggerServis = loggerServis;
 
-        public ICollection<Parfem> ZapocniPreradu(string vrstaParfema, int brojBocica, int netoKolicina)
+        public ICollection<Parfem> ZapocniPreradu(string tipParfema, int brojBocica, int netoKolicina)
         {
-            if(!ValidacijaUnosa.Validiraj(vrstaParfema, brojBocica, netoKolicina))
+            if(!ValidacijaUnosa.Validiraj(brojBocica, netoKolicina))
             {
                 _loggerServis.EvidentirajDogadjaj(TipEvidencije.ERROR, "Greska prilikom validacije unosa! Proveri podatke!");
                 return [];
@@ -37,7 +37,7 @@ namespace Services.PreradaServisi
                 }
             }
 
-            var parfemi = KreirajParfeme(biljke, vrstaParfema, brojBocica, netoKolicina);
+            var parfemi = KreirajParfeme(biljke, brojBocica, netoKolicina);
             
             SacuvajParfeme(parfemi);
             return parfemi;
@@ -84,7 +84,7 @@ namespace Services.PreradaServisi
             return _proizvodnjaServis.PromeniJacinuUlja(biljka.Id, procenat);      
         }
 
-        private List<Parfem> KreirajParfeme(List<Biljka> biljke, string vrstaParfema, int brojBocica, int netoKolicina)
+        private List<Parfem> KreirajParfeme(List<Biljka> biljke, int brojBocica, int netoKolicina)
         {
             var lista = new List<Parfem>();
 
