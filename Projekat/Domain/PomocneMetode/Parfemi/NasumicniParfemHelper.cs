@@ -7,7 +7,7 @@ namespace Domain.PomocneMetode.Parfemi
     {
         private static readonly Random random = new();
 
-        private static readonly List<string> naziviParfema =
+        public static readonly ICollection<string> naziviParfema =
        [
            "Lavanda",
             "Ruzmarin",

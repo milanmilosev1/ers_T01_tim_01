@@ -1,6 +1,7 @@
 ﻿using Domain.Enumeracije;
 using Domain.Helperi;
 using Domain.Modeli;
+using Domain.PomocneMetode.Parfemi;
 using Domain.Repozitorijumi;
 using Domain.Servisi;
 
@@ -18,9 +19,9 @@ namespace Services.ProdajaServisi
         private readonly ISkladistenjeServis _skladistenjeServis = skladistenjeServis;
         private readonly IBiljkaRepozitorijum _biljkaRepozitorijum = biljkaRepozitorijum;
 
-        public ICollection<Parfem> PrikaziKatalogParfema()
+        public ICollection<string> PrikaziKatalogParfema()
         {
-            var parfemi = _repoParfema.PronadjiSve();
+            var parfemi = NasumicniParfemHelper.naziviParfema;
 
             if (parfemi is null || parfemi.Count == 0)
             {
@@ -53,6 +54,8 @@ namespace Services.ProdajaServisi
 
             List<Guid> idParfema = [];
             idParfema.Add(parfem.Id);
+
+            IzbrisiIzBaze.Izbrisi(kolicina, parfem, _repoParfema);
 
             var racun = new FiskalniRacun(Guid.NewGuid(), tip, placanje, idParfema, kolicina, UkupnaCena.IzracunajUkupnuCenu(parfem, kolicina), DateTime.Now);
 

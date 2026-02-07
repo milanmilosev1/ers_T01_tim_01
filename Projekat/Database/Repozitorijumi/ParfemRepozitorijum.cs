@@ -76,6 +76,12 @@ namespace Database.Repozitorijumi
                 .Where(x => x.TipParfema == tip)
                 .ToList() ?? [];
         }
+
+        public Parfem? PronadjiPoNazivu(string naziv)
+        {
+            return _bazaPodataka.Tabele.Parfemi
+                .FirstOrDefault(x => x.Naziv == naziv) ?? new();
+        }
     }
 }
     

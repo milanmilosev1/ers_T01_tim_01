@@ -12,5 +12,6 @@ namespace Domain.Repozitorijumi
         bool Izmeni(Parfem izmenjenParfem);
         Parfem? PronadjiPoSerijskomBroju(string serijskiBroj);
         IList<Parfem> PronadjiPoTipu(TipParfema tip);
+        Parfem? PronadjiPoNazivu(string naziv);
     }
 }

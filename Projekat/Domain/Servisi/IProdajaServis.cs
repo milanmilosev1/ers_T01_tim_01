@@ -5,7 +5,7 @@ namespace Domain.Servisi
 {
     public interface IProdajaServis
     {
-        ICollection<Parfem> PrikaziKatalogParfema();
+        ICollection<string> PrikaziKatalogParfema();
         FiskalniRacun ProdajParfem(Guid parfemId, int kolicina, TipProdaje tipProdaje, NacinPlacanja nacinPlacanja);
         List<FiskalniRacun> PrikazSvihRacuna();
     }

@@ -27,7 +27,7 @@ namespace Services.PreradaServisi
                 return [];
             }
             int potrebneBiljke = IzracunajPotrebanBrojBiljaka.Izracunaj(brojBocica, netoKolicina);
-            var biljke = PronadjiUbraneBiljke(potrebneBiljke);
+            var biljke = PronadjiUbraneBiljke.Pronadji(potrebneBiljke, _biljkaRepo, _loggerServis, _proizvodnjaServis);
             foreach (var item in biljke)
             {
                 if (!BalansirajJacinuUlja(item))
@@ -37,7 +37,7 @@ namespace Services.PreradaServisi
                 }
             }
 
-            var parfemi = KreirajParfeme(biljke, brojBocica, netoKolicina);
+            var parfemi = KreirajParfem.Kreiraj(biljke, brojBocica, netoKolicina, _biljkaRepo, _loggerServis);
             
             SacuvajParfeme(parfemi);
             return parfemi;
@@ -48,67 +48,17 @@ namespace Services.PreradaServisi
             return _parfemRepo.PronadjiSve();
         }
 
-        private List<Biljka> PronadjiUbraneBiljke(int potrebne)
-        {
-
-            var ubrane = _biljkaRepo.PronadjiSveUbrane();
-
-
-            while (ubrane.Count < potrebne)
-            {
-                bool uspesno = _proizvodnjaServis.PosadiBiljku();
-
-                if (!uspesno)
-                {
-                    _loggerServis.EvidentirajDogadjaj(TipEvidencije.ERROR, "Greska u sadnji biljke — proizvodnja nije uspela.");
-                    continue;
-                }
-
-                var sve = _biljkaRepo.PronadjiSvePosadjene();
-
-                foreach (var item in sve )
-                {
-                    item.StanjeBiljke = StanjeBiljke.UBRANA;
-                }
-
-                sve = _biljkaRepo.PronadjiSve();
-                ubrane = _biljkaRepo.PronadjiSveUbrane();
-            }
-
-            return ubrane.Take(potrebne).ToList() ?? [];
-        }
-
         public bool BalansirajJacinuUlja(Biljka biljka)
         {
             float procenat = (float)(biljka.JacinaUlja - 4.0);
             return _proizvodnjaServis.PromeniJacinuUlja(biljka.Id, procenat);      
         }
 
-        private List<Parfem> KreirajParfeme(List<Biljka> biljke, int brojBocica, int netoKolicina)
-        {
-            var lista = new List<Parfem>();
-
-            for (int i = 0; i < brojBocica; i++)
-            {
-                var biljka = biljke[i % biljke.Count];
-
-                var parfem = NasumicniParfemHelper.GenerisiNasumicniParfem(biljka.OpstiNaziv, biljka.Id);
-
-                _loggerServis.EvidentirajDogadjaj(TipEvidencije.INFO, "Parfem uspesno kreiran");
-                lista.Add(parfem);
-
-                biljka.StanjeBiljke = StanjeBiljke.PRERADJENA;
-                _biljkaRepo.Izmeni(biljka);
-            }
-
-            return lista;
-        }
-
         private void SacuvajParfeme(List<Parfem> parfemi)
         {
             foreach (var p in parfemi)
             {
-                if (!_parfemRepo.Dodaj(p)) _loggerServis.EvidentirajDogadjaj(TipEvidencije.ERROR, "GRESKA!!");
+                if (!_parfemRepo.Dodaj(p)) _loggerServis.EvidentirajDogadjaj(TipEvidencije.ERROR, $"Greska u cuvanju parfema! ID parfema: {p.Id}");
             }
         }
     }

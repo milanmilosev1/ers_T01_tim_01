@@ -92,7 +92,7 @@ namespace Loger_Bloger
             IProdajaServis prodajaServis = new ProdajaServis(parfemRepozitorijum, loggerServis, racunRepozitorijum, skladistenjeServis, biljkaRepozitorijum);
 
 
-            OpcijeMeni meni = new(proizvodnjaServis, prodajaServis, prijavljenKorisnik);
+            OpcijeMeni meni = new(proizvodnjaServis, prodajaServis, prijavljenKorisnik, parfemRepozitorijum);
             meni.PrikaziMeni();
         }
     }

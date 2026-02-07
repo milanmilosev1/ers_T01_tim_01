@@ -1,13 +1,18 @@
-﻿using Domain.Modeli;
+﻿using Domain.Enumeracije;
+using Domain.Modeli;
+using Domain.PomocneMetode.Parfemi;
+using Domain.Repozitorijumi;
 using Domain.Servisi;
 
 namespace Presentation.Meni
 {
     public class OpcijeMeni(IProizvodnjaServis proizvodnjaServis,
         IProdajaServis prodajaServis,
-        Korisnik korisnik)
+        Korisnik korisnik,
+        IParfemRepozitorijum parfemRepozitorijum)
     {
         private readonly IProizvodnjaServis _proizvodnjaServis = proizvodnjaServis;
+        private readonly IParfemRepozitorijum _parfemRepozitorijum = parfemRepozitorijum;
         private readonly IProdajaServis _prodajaServis = prodajaServis;
         private readonly Korisnik _korisnik = korisnik;
         
@@ -41,7 +46,7 @@ namespace Presentation.Meni
                 Console.WriteLine("1. Pregled kataloga parfema");
                 Console.WriteLine("2. Pregled trenutnog stanja biljaka");
 
-                if(_korisnik.Uloga == Domain.Enumeracije.TipKorisnika.MenadzerProdaje)
+                if(_korisnik.Uloga == TipKorisnika.MenadzerProdaje)
                 {
                     Console.WriteLine("3. Pregled svih racuna");
                 }
@@ -60,7 +65,7 @@ namespace Presentation.Meni
                         break;
 
                     case 3:
-                        if(_korisnik.Uloga != Domain.Enumeracije.TipKorisnika.MenadzerProdaje)
+                        if(_korisnik.Uloga != TipKorisnika.MenadzerProdaje)
                         {
                             Console.WriteLine("Pogresan unos");
                             break;
@@ -89,45 +94,55 @@ namespace Presentation.Meni
 
         private void PrikaziKatalog()
         {
-            var parfemi = (List<Parfem>)_prodajaServis.PrikaziKatalogParfema();
+            var parfemi = (List<string>)_prodajaServis.PrikaziKatalogParfema();
 
             if (parfemi.Count == 0)
             {
-                Console.WriteLine("Nema parfema za prikaz.");
+                Console.WriteLine("\n\nNema parfema za prikaz.");
                 return;
             }
 
+            Console.WriteLine("\n\n");
+            StampajParfem.StampajNumerisanuListu(parfemi, _parfemRepozitorijum);
 
-            Console.WriteLine(Parfem.Header());
-
-            for (int i = 0; i < parfemi.Count; i++)
-            {
-                Console.WriteLine($"{i + 1}. {parfemi[i]}");
-            }
-
-            Console.Write("Izaberite parfem: ");
+            Console.Write("\nIzaberite parfem: ");
 
             int izbor = UcitajOpciju(1, parfemi.Count);
 
-            var parfem = parfemi[izbor - 1];
+            var izabrani = parfemi[izbor - 1];
 
-            if(izbor <= 0 || izbor > parfemi.Count)
+            var parfem = _parfemRepozitorijum.PronadjiPoNazivu(izabrani);
+            if(parfem is null)
             {
-                Console.WriteLine("Uneli ste pogresan broj!");
+                Console.WriteLine("Parfem nije pronadjen!");
                 return;
             }
-            Console.Write("Unesite kolicinu: ");
+
+            Console.Write("\nUnesite kolicinu: ");
             int kolicina = UcitajOpciju(1, int.MaxValue);
 
-            var fiskalniRacun = PokreniProdaju(parfem, kolicina);
+            Console.Write("\nIzaberite tip prodaje (0. Maloprodaja, 1. Veleprodaja): ");
+            int unosTip = UcitajOpciju(0, 1);
+            TipProdaje tipProdaje;
+            if (unosTip == 0) tipProdaje = TipProdaje.MALOPRODAJA;
+            else tipProdaje = TipProdaje.VELOPRODAJA;
+
+            Console.Write("\nIzaberite nacin placanja (0. Gotovina, 1. Uplata na racun, 2. Kartica): ");
+            var nacinUnos = UcitajOpciju(0, 2);
+            NacinPlacanja nacinPlacanja;
+
+            if (nacinUnos == 0) nacinPlacanja = NacinPlacanja.GOTOVINA;
+            else if (nacinUnos == 1) nacinPlacanja = NacinPlacanja.UPLATA_NA_RACUN;
+            else nacinPlacanja = NacinPlacanja.KARTICA;
+
+            var fiskalniRacun = PokreniProdaju(parfem, kolicina, tipProdaje, nacinPlacanja);
 
             Console.WriteLine(fiskalniRacun);
-
         }
 
-        private FiskalniRacun PokreniProdaju(Parfem parfem, int kolicina)
+        private FiskalniRacun PokreniProdaju(Parfem parfem, int kolicina, TipProdaje tipProdaje, NacinPlacanja nacin)
         {
-            return _prodajaServis.ProdajParfem(parfem.Id, kolicina, Domain.Enumeracije.TipProdaje.MALOPRODAJA, Domain.Enumeracije.NacinPlacanja.GOTOVINA);
+            return _prodajaServis.ProdajParfem(parfem.Id, kolicina, tipProdaje, nacin);
         }
 
         private void PregledStanjaBiljaka()
