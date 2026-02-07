@@ -51,12 +51,10 @@ namespace Services.PreradaServisi
         private List<Biljka> PronadjiUbraneBiljke(int potrebne)
         {
 
-            var sve = _biljkaRepo.PronadjiSve();
-
-            var ubrano = sve.Where(b => b.StanjeBiljke == StanjeBiljke.UBRANA).ToList();
+            var ubrane = _biljkaRepo.PronadjiSveUbrane();
 
 
-            while (ubrano.Count < potrebne)
+            while (ubrane.Count < potrebne)
             {
                 bool uspesno = _proizvodnjaServis.PosadiBiljku();
 
@@ -66,16 +64,18 @@ namespace Services.PreradaServisi
                     continue;
                 }
 
-                foreach (var item in sve.Where(x => x.StanjeBiljke == StanjeBiljke.POSADJENA))
+                var sve = _biljkaRepo.PronadjiSvePosadjene();
+
+                foreach (var item in sve )
                 {
                     item.StanjeBiljke = StanjeBiljke.UBRANA;
                 }
 
                 sve = _biljkaRepo.PronadjiSve();
-                ubrano = sve.Where(b => b.StanjeBiljke == StanjeBiljke.UBRANA).ToList() ?? [];
+                ubrane = _biljkaRepo.PronadjiSveUbrane();
             }
 
-            return ubrano.Take(potrebne).ToList() ?? [];
+            return ubrane.Take(potrebne).ToList() ?? [];
         }
 
         public bool BalansirajJacinuUlja(Biljka biljka)
@@ -92,7 +92,7 @@ namespace Services.PreradaServisi
             {
                 var biljka = biljke[i % biljke.Count];
 
-                var parfem = NasumicniParfemHelper.GenerisiNasumicniParfem(biljka.Id);
+                var parfem = NasumicniParfemHelper.GenerisiNasumicniParfem(biljka.OpstiNaziv, biljka.Id);
 
                 _loggerServis.EvidentirajDogadjaj(TipEvidencije.INFO, "Parfem uspesno kreiran");
                 lista.Add(parfem);

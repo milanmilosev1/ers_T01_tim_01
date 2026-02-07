@@ -1,5 +1,6 @@
 ﻿using Domain.BazaPodataka;
 using Domain.Enumeracije;
+using Domain.Konstante;
 using Domain.Modeli;
 using Domain.Repozitorijumi;
 
@@ -68,6 +69,20 @@ namespace Database.Repozitorijumi
         {
             return _bazaPodataka.Tabele.Ambalaze
                .Any(a => a.IDParfemaLista.Contains(id));
+        }
+
+        public ICollection<Ambalaza> PronadjiSveDostupneZaSkladiste(Guid id, int maxZaSlanje)
+        {
+            return _bazaPodataka.Tabele.Ambalaze
+                .Where(a => a.IdSkladista == id && a.StatusPosiljke == StatusPosiljke.SPAKOVANA)
+                .Take(maxZaSlanje)
+                .ToList();
+        }
+
+        public Ambalaza? PronadjiPrvuSpakovanu()
+        {
+            return _bazaPodataka.Tabele.Ambalaze
+                .FirstOrDefault(x => x.StatusPosiljke == StatusPosiljke.SPAKOVANA);
         }
     }
 }

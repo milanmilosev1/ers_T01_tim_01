@@ -58,5 +58,19 @@ namespace Database.Repozitorijumi
             return _bazaPodataka.Tabele.Biljke
                 .ToList();
         }
+
+        public ICollection<Biljka> PronadjiSveUbrane()
+        {
+            return _bazaPodataka.Tabele.Biljke
+                .Where(x => x.StanjeBiljke == Domain.Enumeracije.StanjeBiljke.UBRANA)
+                .ToList();
+        }
+
+        public ICollection<Biljka> PronadjiSvePosadjene()
+        {
+            return _bazaPodataka.Tabele.Biljke
+                .Where(x => x.StanjeBiljke == Domain.Enumeracije.StanjeBiljke.POSADJENA)
+                .ToList();
+        }
     }
 }

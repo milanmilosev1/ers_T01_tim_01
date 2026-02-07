@@ -65,7 +65,6 @@ namespace Domain.Modeli
             return receipt.ToString();
         }
 
-
         private static string BorderTop(int width) =>
             "╔" + new string('═', width) + "╗";
 

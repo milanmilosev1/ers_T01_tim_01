@@ -26,13 +26,13 @@ namespace Domain.PomocneMetode.Parfemi
             150, 250
         ];
 
-        public static Parfem GenerisiNasumicniParfem(Guid idBiljke)
+        public static Parfem GenerisiNasumicniParfem(string naziv, Guid idBiljke)
         {
             var id = Guid.NewGuid();
             return new Parfem
             {
                 Id = id,
-                Naziv = naziviParfema[random.Next(naziviParfema.Count)],
+                Naziv = naziv,
                 TipParfema = GenerisiNasumicniTipParfema(),
                 NetoKolicina = netoKolicine[random.Next(netoKolicine.Count)],
                 SerijskiBroj = GenerisiSerijskiBroj(id),
@@ -45,8 +45,14 @@ namespace Domain.PomocneMetode.Parfemi
 
         private static TipParfema GenerisiNasumicniTipParfema()
         {
-            Array vrednosti = Enum.GetValues(typeof(TipParfema));
-            return (TipParfema)vrednosti.GetValue(random.Next(vrednosti.Length))!;
+            var vrednosti = Enum.GetValues(typeof(TipParfema));
+            var tip = (TipParfema)vrednosti.GetValue(random.Next(vrednosti.Length))!;
+            do
+            {
+                tip = (TipParfema)vrednosti.GetValue(random.Next(vrednosti.Length))!;
+            } while (tip == TipParfema.UNDEFINED);
+
+            return tip;
         }
 
         private static string GenerisiSerijskiBroj(Guid id)
