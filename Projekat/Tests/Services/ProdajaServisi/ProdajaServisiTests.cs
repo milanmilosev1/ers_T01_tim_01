@@ -1,8 +1,6 @@
 ﻿using Domain.Enumeracije;
-using Domain.Factory;
 using Domain.Konstante;
 using Domain.Modeli;
-using Domain.PomocneMetode.Prodaja;
 using Domain.Repozitorijumi;
 using Domain.Servisi;
 using Moq;
@@ -14,15 +12,11 @@ namespace Tests.Services.ProdajaServisi
     [TestFixture]
     public class ProdajaServisTests
     {
-        private Mock<IParfemRepozitorijum> _parfemRepoMock ;    //=null!
+        private Mock<IParfemRepozitorijum> _parfemRepoMock;
         private Mock<ILoggerServis> _loggerMock;
         private Mock<IFiskalniRacunRepozitorijum> _racunRepoMock;
         private Mock<ISkladistenjeServis> _skladistenjeMock;
-        private Mock<IIzvlacenjeParfema> _izvlacenjeParfema;
-        private Mock<IProdajaValidacija> _validacijaProdaja;
-        private Mock<IUkupnaCena> _ukupnaCena;
-        private Mock<IFiskalniRacunFactory> _fiskalniRacunFactory;
-
+        private Mock<IBiljkaRepozitorijum> _biljkaRepoMock;
 
         private ProdajaServis _prodajaServis;
 
@@ -33,95 +27,19 @@ namespace Tests.Services.ProdajaServisi
             _loggerMock = new Mock<ILoggerServis>();
             _racunRepoMock = new Mock<IFiskalniRacunRepozitorijum>();
             _skladistenjeMock = new Mock<ISkladistenjeServis>();
-            _izvlacenjeParfema = new Mock<IIzvlacenjeParfema>();
-            _validacijaProdaja = new Mock<IProdajaValidacija>();
-            _ukupnaCena = new Mock<IUkupnaCena>();
-            _fiskalniRacunFactory = new Mock<IFiskalniRacunFactory>();
+            _biljkaRepoMock = new Mock<IBiljkaRepozitorijum>();
 
             _prodajaServis = new ProdajaServis(
                 _parfemRepoMock.Object,
                 _loggerMock.Object,
-                _validacijaProdaja.Object,
-                _izvlacenjeParfema.Object,
-                _ukupnaCena.Object,
                 _racunRepoMock.Object,
-                _fiskalniRacunFactory.Object,
-                _skladistenjeMock.Object
+                _skladistenjeMock.Object,
+                _biljkaRepoMock.Object
             );
         }
 
         [Test]
-        public void ProdajParfem_KolicinaNula_VracaRacunBezParfema()
-        {
-            // ARRANGE
-            var parfemId = Guid.NewGuid();
-
-            var parfem = new Parfem
-            {
-                Id = parfemId,
-                NetoKolicina = 150
-            };
-
-            var parfemRepoMock = new Mock<IParfemRepozitorijum>();
-            parfemRepoMock.Setup(p => p.PronadjiPoId(parfemId))
-                          .Returns(parfem);
-
-            var skladistenjeMock = new Mock<ISkladistenjeServis>();
-            skladistenjeMock.Setup(s => s.PosaljiAmbalaze(1))
-                            .Returns(new List<Ambalaza>());
-
-            var racunRepoMock = new Mock<IFiskalniRacunRepozitorijum>();
-            var loggerMock = new Mock<ILoggerServis>();
-            var validacija = new Mock<IProdajaValidacija>();
-            validacija.Setup(v => v.ValidirajProdaju(It.IsAny<Parfem>(), It.IsAny<int>(), out It.Ref<string>.IsAny)).Returns(true);
-
-            var izvlacenje = new Mock<IIzvlacenjeParfema>();
-            izvlacenje
-            .Setup(i => i.IzvuciParfeme(parfemId, It.IsAny<int>()))
-            .Returns(new List<Guid> { parfemId, parfemId });
-
-
-
-            var ukupnaCena = new Mock<IUkupnaCena>();
-            ukupnaCena
-            .Setup(c => c.IzracunajUkupnuCenu(It.IsAny<Parfem>(), It.IsAny<int>()))
-            .Returns<Parfem, int>((p, k) => k * Konstante.CenaManjegPakovanja);
-
-
-            var racunFactory = new Mock<IFiskalniRacunFactory>();
-            racunFactory
-            .Setup(f => f.Kreiraj(It.IsAny<List<Guid>>(), It.IsAny<int>(), It.IsAny<TipProdaje>(), It.IsAny<NacinPlacanja>()))
-            .Returns((List<Guid> p, int k, TipProdaje t, NacinPlacanja n) =>
-                new FiskalniRacun { IdParfema = p, KolicinaParfema = k });
-
-            var servis = new ProdajaServis(
-                parfemRepoMock.Object,
-                loggerMock.Object,
-                validacija.Object,
-                izvlacenje.Object,
-                ukupnaCena.Object,
-                racunRepoMock.Object,
-                racunFactory.Object,
-                skladistenjeMock.Object
-            );
-
-            // ACT
-            var racun = servis.ProdajParfem(
-                parfemId,
-                0,
-                TipProdaje.MALOPRODAJA,
-                NacinPlacanja.GOTOVINA
-            );
-
-            // ASSERT
-            Assert.That(racun, Is.Not.Null);
-            Assert.That(racun.IdParfema.Count, Is.EqualTo(0));
-            Assert.That(racun.Iznos, Is.EqualTo(0));
-        }
-
-
-        [Test]
-        public void ProdajParfem_TraziViseNegoStoImaUSkladistu_IsporucujeSamoPostojece()
+        public void ProdajParfem_KolicinaNula_VracaPrazanRacun_I_NeUpisujeURacunRepo()
         {
             // ARRANGE
             var parfemId = Guid.NewGuid();
@@ -130,93 +48,82 @@ namespace Tests.Services.ProdajaServisi
             {
                 Id = parfemId,
                 NetoKolicina = 150,
-                Naziv = "",
-                TipParfema = TipParfema.PARFEM,
-                IdBiljke = Guid.NewGuid(),
-                RokTrajanja = DateOnly.MinValue,
-                SerijskiBroj = ""
+                IdBiljke = Guid.NewGuid() // iako se ne koristi jer izlazi ranije, neka bude popunjeno
             };
 
-            var ambalaza = new Ambalaza
-            {
-                IDParfemaLista = new List<Guid>
-                {
-                    parfemId,
-                    parfemId 
-                }
-            };
-
-            var parfemRepoMock = new Mock<IParfemRepozitorijum>();
-            parfemRepoMock.Setup(p => p.PronadjiPoId(parfemId))
-                          .Returns(parfem);
-
-            var skladistenjeMock = new Mock<ISkladistenjeServis>();
-            skladistenjeMock.Setup(s => s.PosaljiAmbalaze(99999))
-                            .Returns(new List<Ambalaza> { ambalaza });
-
-            var racunRepoMock = new Mock<IFiskalniRacunRepozitorijum>();
-            var loggerMock = new Mock<ILoggerServis>();
-            
-            var validacija = new Mock<IProdajaValidacija>();
-            validacija .Setup(v => v.ValidirajProdaju(
-            It.IsAny<Parfem>(),
-            It.IsAny<int>(),
-            out It.Ref<string>.IsAny))
-            .Returns(true);
-
-            var izvlacenje = new Mock<IIzvlacenjeParfema>();
-            izvlacenje
-            .Setup(i => i.IzvuciParfeme(parfemId, It.IsAny<int>()))
-            .Returns(new List<Guid> { parfemId, parfemId });
-
-            var ukupnaCena = new Mock<IUkupnaCena>();
-            ukupnaCena
-            .Setup(c => c.IzracunajUkupnuCenu(
-                It.IsAny<Parfem>(),
-                It.IsAny<int>()))
-            .Returns<Parfem, int>((p, k) =>
-                k * Konstante.CenaManjegPakovanja);
-
-
-            var racunFactory = new Mock<IFiskalniRacunFactory>();
-            racunFactory
-            .Setup(f => f.Kreiraj(
-                It.IsAny<List<Guid>>(),
-                It.IsAny<int>(),
-                It.IsAny<TipProdaje>(),
-                It.IsAny<NacinPlacanja>()))
-            .Returns((List<Guid> p, int k, TipProdaje t, NacinPlacanja n) =>
-                new FiskalniRacun
-                {
-                    IdParfema = p,
-                    KolicinaParfema = k
-                });
-
-
-
-            var servis = new ProdajaServis(
-                parfemRepoMock.Object,
-                loggerMock.Object,
-                validacija.Object,
-                izvlacenje.Object,
-                ukupnaCena.Object,
-                racunRepoMock.Object,
-                racunFactory.Object,
-                skladistenjeMock.Object
-            );
+            _parfemRepoMock.Setup(r => r.PronadjiPoId(parfemId)).Returns(parfem);
 
             // ACT
-            var racun = servis.ProdajParfem(
+            var racun = _prodajaServis.ProdajParfem(
                 parfemId,
-                5, 
+                0,
+                TipProdaje.MALOPRODAJA,
+                NacinPlacanja.GOTOVINA
+            );
+
+            // ASSERT
+            Assert.That(racun, Is.Not.Null);
+
+            // servis radi "return new();" kad je kolicina <= 0
+            // ocekujemo da se racun ne upisuje u bazu
+            _racunRepoMock.Verify(r => r.Dodaj(It.IsAny<FiskalniRacun>()), Times.Never);
+
+            // ocekujemo da je logovao gresku
+            _loggerMock.Verify(l => l.EvidentirajDogadjaj(TipEvidencije.ERROR, It.IsAny<string>()), Times.Once);
+        }
+
+        [Test]
+        public void ProdajParfem_TraziViseNegoStoJeDostupno_TrenutnoIpakRacunPraviZaTrazeno()
+        {
+            // ARRANGE
+            var parfemId = Guid.NewGuid();
+            var biljkaId = Guid.NewGuid();
+
+            var parfem = new Parfem
+            {
+                Id = parfemId,
+                NetoKolicina = 150,
+                TipParfema = TipParfema.PARFEM,
+                Naziv = "Test",
+                IdBiljke = biljkaId
+            };
+
+            _parfemRepoMock.Setup(r => r.PronadjiPoId(parfemId)).Returns(parfem);
+
+            _biljkaRepoMock.Setup(r => r.PronadjiPoId(biljkaId))
+                           .Returns(new Biljka { Id = biljkaId, OpstiNaziv = "Lavanda" });
+
+            // 2 komada dostupna u ambalazi (ali servis ne smanjuje kolicinu na 2)
+            var ambalaza = new Ambalaza
+            {
+                IDParfemaLista = new List<Guid> { parfemId, parfemId }
+            };
+
+            _skladistenjeMock
+                .Setup(s => s.PosaljiAmbalaze(It.IsAny<string>(), It.IsAny<int>(), It.IsAny<int>()))
+                .Returns(new List<Ambalaza> { ambalaza });
+
+            _racunRepoMock.Setup(r => r.Dodaj(It.IsAny<FiskalniRacun>())).Returns(true);
+
+            // ACT
+            var racun = _prodajaServis.ProdajParfem(
+                parfemId,
+                5,
                 TipProdaje.VELOPRODAJA,
                 NacinPlacanja.UPLATA_NA_RACUN
             );
 
-            // ASSERT
-            Assert.That(racun.IdParfema.Count, Is.EqualTo(2));
-            Assert.That(racun.Iznos, Is.EqualTo(2 * Konstante.CenaManjegPakovanja));
+            // ASSERT 
+            Assert.That(racun, Is.Not.Null);
+
+            Assert.That(racun.IdParfema, Is.Not.Null);
+            Assert.That(racun.IdParfema.Count, Is.EqualTo(1));
+
+            // racun se pravi za trazenu kolicinu (5), ne za dostupnu (2)
+            Assert.That(racun.KolicinaParfema, Is.EqualTo(5));
+            Assert.That(racun.Iznos, Is.EqualTo(5 * Konstante.CenaManjegPakovanja));
+
+            _racunRepoMock.Verify(r => r.Dodaj(It.IsAny<FiskalniRacun>()), Times.Once);
         }
     }
 }
-

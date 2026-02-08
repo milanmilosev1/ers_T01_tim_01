@@ -15713,3 +15713,16 @@
 [INFO]: 07.02.2026 17:40 - Pakujem 12 parfema
 [INFO]: 07.02.2026 17:40 - Spakovao 12 parfema
 [INFO]: 07.02.2026 17:40 - Kreiran fiskalni racun a41851d2-c74c-4720-9623-64baf5392b45 za 12 parfema
+[INFO]: 08.02.2026 03:40 - Katalog parfema uspešno prikazan.
+[ERROR]: 08.02.2026 03:40 - Nema spakovanih ambalaza
+[INFO]: 08.02.2026 03:40 - Pakujem 4 parfema
+[INFO]: 08.02.2026 03:40 - Pakujem 4 parfema
+[INFO]: 08.02.2026 03:40 - Pakujem 4 parfema
+[INFO]: 08.02.2026 03:40 - Pakujem 4 parfema
+[INFO]: 08.02.2026 03:40 - Spakovao 4 parfema
+[INFO]: 08.02.2026 03:40 - Kreiran fiskalni racun b9197fce-6e77-4cef-a91e-4af1f441f325 za 4 parfema
+[INFO]: 08.02.2026 03:41 - Katalog parfema uspešno prikazan.
+[ERROR]: 08.02.2026 03:41 - Nema spakovanih ambalaza
+[INFO]: 08.02.2026 03:41 - Pakujem 1 parfema
+[INFO]: 08.02.2026 03:41 - Spakovao 1 parfema
+[INFO]: 08.02.2026 03:41 - Kreiran fiskalni racun ca6daa22-1e22-4161-a371-dd77fa7a5439 za 1 parfema
