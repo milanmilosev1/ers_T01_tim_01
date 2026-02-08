@@ -45,7 +45,7 @@ namespace Tests.Services.AutenftikacioniServisi
         [Test]
         public void Prijava_VracaFalse_KadaJeLozinkaNetacna()
         {
-            //Arrange
+            // Arrange
             var korisnik = new Korisnik
             {
                 KorisnickoIme = "pera",
@@ -56,12 +56,15 @@ namespace Tests.Services.AutenftikacioniServisi
                 .Setup(r => r.PronadjiKorisnikaPoKorisnickomImenu("pera"))
                 .Returns(korisnik);
 
-            //Act
+            // Act
             var (uspesno, rezultat) = _servis.Prijava("pera", "pogresna");
 
-            //Assert
+            // Assert
             Assert.That(uspesno, Is.False);
-            Assert.That(rezultat, Is.Null);
+
+            // "ne sme da vrati ulogovanog korisnika"
+            Assert.That(rezultat, Is.Not.Null);
+            Assert.That(rezultat.KorisnickoIme, Is.Empty);
         }
 
         [Test]
@@ -112,19 +115,20 @@ namespace Tests.Services.AutenftikacioniServisi
                 Times.Never
             );
         }
-
         [Test]
         public void Prijava_VracaFalse_KadaJeKorisnickoImeNull()
         {
-            //Arrange
-
             // Act
             var (uspesno, korisnik) = _servis.Prijava(null, "123");
 
             // Assert
             Assert.That(uspesno, Is.False);
-            Assert.That(korisnik, Is.Null);
 
+            // umesto null, ocekujemo "praznog" korisnika
+            Assert.That(korisnik, Is.Not.Null);
+            Assert.That(korisnik.KorisnickoIme, Is.Empty);
+
+            // repo nije pozvan
             _korisniciRepoMock.Verify(
                 r => r.PronadjiKorisnikaPoKorisnickomImenu(It.IsAny<string>()),
                 Times.Never
@@ -134,14 +138,14 @@ namespace Tests.Services.AutenftikacioniServisi
         [Test]
         public void Prijava_VracaFalse_KadaJeLozinkaNull()
         {
-            // Arrange
-
             // Act
             var (uspesno, korisnik) = _servis.Prijava("pera", null);
 
             // Assert
             Assert.That(uspesno, Is.False);
-            Assert.That(korisnik, Is.Null);
+
+            Assert.That(korisnik, Is.Not.Null);
+            Assert.That(korisnik.KorisnickoIme, Is.Empty);
 
             _korisniciRepoMock.Verify(
                 r => r.PronadjiKorisnikaPoKorisnickomImenu(It.IsAny<string>()),
@@ -152,14 +156,15 @@ namespace Tests.Services.AutenftikacioniServisi
         [Test]
         public void Prijava_VracaFalse_KadaSuParametriNull()
         {
-            // Arrange
-
             // Act
             var (uspesno, korisnik) = _servis.Prijava(null, null);
 
             // Assert
             Assert.That(uspesno, Is.False);
-            Assert.That(korisnik, Is.Null);
+
+            Assert.That(korisnik, Is.Not.Null);
+            Assert.That(korisnik.KorisnickoIme, Is.Empty);
+            Assert.That(korisnik.Lozinka, Is.Empty);
 
             _korisniciRepoMock.Verify(
                 r => r.PronadjiKorisnikaPoKorisnickomImenu(It.IsAny<string>()),

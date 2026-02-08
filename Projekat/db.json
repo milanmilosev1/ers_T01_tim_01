@@ -48,6 +48,13 @@
       "Lozinka": "123",
       "ImePrezime": "milan",
       "Uloga": 1
+    },
+    {
+      "Id": 1770518392,
+      "KorisnickoIme": "nikola",
+      "Lozinka": "nikola",
+      "ImePrezime": "Nikola Krsmanovic",
+      "Uloga": 0
     }
   ],
   "Ambalaze": [
@@ -364,6 +371,29 @@
         "8ce3e89e-2ece-4aa5-86db-112e75688896",
         "3c4cb41a-8b76-4c31-ad57-adcef3b401a8",
         "66f9d3e9-7465-4b71-9902-a54ffe96e944"
+      ]
+    },
+    {
+      "Id": "aa226047-f429-4bf5-b029-16ed5e0ca637",
+      "NazivAmbalaze": "",
+      "AdresaPosiljaoca": "",
+      "IdSkladista": "277a3178-d6c3-48e4-9a4a-1a4250a45fd8",
+      "StatusPosiljke": 1,
+      "IDParfemaLista": [
+        "c90da8f6-096b-4a3f-b1ac-52d32fad3a70",
+        "2b617167-4618-41cf-9c73-2a68a603b45a",
+        "0433182c-d55c-4c6d-b87f-c3cf8aeacd27",
+        "ec2cbfee-a5ad-4ea0-bfa1-779d449cb84a"
+      ]
+    },
+    {
+      "Id": "c8ed3cb9-f525-40ca-83f7-1ba620a0be8e",
+      "NazivAmbalaze": "",
+      "AdresaPosiljaoca": "",
+      "IdSkladista": "277a3178-d6c3-48e4-9a4a-1a4250a45fd8",
+      "StatusPosiljke": 1,
+      "IDParfemaLista": [
+        "c90da8f6-096b-4a3f-b1ac-52d32fad3a70"
       ]
     }
   ],
@@ -3379,15 +3409,6 @@
   ],
   "Parfemi": [
     {
-      "Id": "c90da8f6-096b-4a3f-b1ac-52d32fad3a70",
-      "Naziv": "Nana",
-      "TipParfema": 1,
-      "NetoKolicina": 250,
-      "SerijskiBroj": "PP-2025-c90da8f6-096b-4a3f-b1ac-52d32fad3a70",
-      "IdBiljke": "eaf4eb1e-54d0-4c80-9c8f-49c9da12e57f",
-      "RokTrajanja": "2029-09-06"
-    },
-    {
       "Id": "2b617167-4618-41cf-9c73-2a68a603b45a",
       "Naziv": "Neven",
       "TipParfema": 1,
@@ -4018,15 +4039,6 @@
       "RokTrajanja": "2027-03-07"
     },
     {
-      "Id": "bb4ecc16-5335-464e-b874-a4065405238c",
-      "Naziv": "Bosiljak",
-      "TipParfema": 0,
-      "NetoKolicina": 150,
-      "SerijskiBroj": "PP-2025-bb4ecc16-5335-464e-b874-a4065405238c",
-      "IdBiljke": "938923bc-3c92-4899-ae8c-2911bcee5c1e",
-      "RokTrajanja": "2029-01-07"
-    },
-    {
       "Id": "8a6dd13b-885b-45b3-ac3b-26d64e11c0da",
       "Naziv": "Matičnjak",
       "TipParfema": 0,
@@ -4205,6 +4217,28 @@
       "KolicinaParfema": 12,
       "Iznos": 36000.0,
       "CreatedAt": "2026-02-07T17:40:20.9918811+01:00"
+    },
+    {
+      "Id": "b9197fce-6e77-4cef-a91e-4af1f441f325",
+      "TipProdaje": 0,
+      "NacinPlacanja": 0,
+      "IdParfema": [
+        "bb4ecc16-5335-464e-b874-a4065405238c"
+      ],
+      "KolicinaParfema": 4,
+      "Iznos": 8000.0,
+      "CreatedAt": "2026-02-08T03:40:48.7976059+01:00"
+    },
+    {
+      "Id": "ca6daa22-1e22-4161-a371-dd77fa7a5439",
+      "TipProdaje": 1,
+      "NacinPlacanja": 1,
+      "IdParfema": [
+        "c90da8f6-096b-4a3f-b1ac-52d32fad3a70"
+      ],
+      "KolicinaParfema": 1,
+      "Iznos": 3000.0,
+      "CreatedAt": "2026-02-08T03:41:40.0244937+01:00"
     }
   ]
 }
